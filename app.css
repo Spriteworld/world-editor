@@ -1,0 +1,24 @@
+@import "tailwindcss";
+/* Tailwind scans the project for class names, skipping only .gitignore'd paths: keep it out of the
+   Rust build output (gigabytes) and the bundled Python, and out of worlds/ (the world repos as
+   submodules: tens of thousands of map and asset files, none of them the editor's own code). */
+@source not "./src-tauri";
+@source not "./dist";
+@source not "./worlds";
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    font-size: 18px;
+  }
+
+  html, body, #app {
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+}

@@ -1,0 +1,127 @@
+[
+  {
+    "name": "HARDY",
+    "increase": "ATTACK",
+    "decrease": "ATTACK"
+  },
+  {
+    "name": "LONELY",
+    "increase": "ATTACK",
+    "decrease": "DEFENSE"
+  },
+  {
+    "name": "BRAVE",
+    "increase": "ATTACK",
+    "decrease": "SPEED"
+  },
+  {
+    "name": "ADAMANT",
+    "increase": "ATTACK",
+    "decrease": "SPECIAL_ATTACK"
+  },
+  {
+    "name": "NAUGHTY",
+    "increase": "ATTACK",
+    "decrease": "SPECIAL_DEFENSE"
+  },
+  {
+    "name": "BOLD",
+    "increase": "DEFENSE",
+    "decrease": "ATTACK"
+  },
+  {
+    "name": "DOCILE",
+    "increase": "DEFENSE",
+    "decrease": "DEFENSE"
+  },
+  {
+    "name": "RELAXED",
+    "increase": "DEFENSE",
+    "decrease": "SPEED"
+  },
+  {
+    "name": "IMPISH",
+    "increase": "DEFENSE",
+    "decrease": "SPECIAL_ATTACK"
+  },
+  {
+    "name": "LAX",
+    "increase": "DEFENSE",
+    "decrease": "SPECIAL_DEFENSE"
+  },
+  {
+    "name": "TIMID",
+    "increase": "SPEED",
+    "decrease": "ATTACK"
+  },
+  {
+    "name": "HASTY",
+    "increase": "SPEED",
+    "decrease": "DEFENSE"
+  },
+  {
+    "name": "SERIOUS",
+    "increase": "SPEED",
+    "decrease": "SPEED"
+  },
+  {
+    "name": "JOLLY",
+    "increase": "SPEED",
+    "decrease": "SPECIAL_ATTACK"
+  },
+  {
+    "name": "NAIVE",
+    "increase": "SPEED",
+    "decrease": "SPECIAL_DEFENSE"
+  },
+  {
+    "name": "MODEST",
+    "increase": "SPECIAL_ATTACK",
+    "decrease": "ATTACK"
+  },
+  {
+    "name": "MILD",
+    "increase": "SPECIAL_ATTACK",
+    "decrease": "DEFENSE"
+  },
+  {
+    "name": "QUIET",
+    "increase": "SPECIAL_ATTACK",
+    "decrease": "SPEED"
+  },
+  {
+    "name": "BASHFUL",
+    "increase": "SPECIAL_ATTACK",
+    "decrease": "SPECIAL_ATTACK"
+  },
+  {
+    "name": "RASH",
+    "increase": "SPECIAL_ATTACK",
+    "decrease": "SPECIAL_DEFENSE"
+  },
+  {
+    "name": "CALM",
+    "increase": "SPECIAL_DEFENSE",
+    "decrease": "ATTACK"
+  },
+  {
+    "name": "GENTLE",
+    "increase": "SPECIAL_DEFENSE",
+    "decrease": "DEFENSE"
+  },
+  {
+    "name": "SASSY",
+    "increase": "SPECIAL_DEFENSE",
+    "decrease": "SPEED"
+  },
+  {
+    "name": "CAREFUL",
+    "increase": "SPECIAL_DEFENSE",
+    "decrease": "SPECIAL_ATTACK"
+  },
+  {
+    "name": "QUIRKY",
+    "increase": "SPECIAL_DEFENSE",
+    "decrease": "SPECIAL_DEFENSE"
+  }
+]

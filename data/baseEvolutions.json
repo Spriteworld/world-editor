@@ -1,0 +1,1266 @@
+{
+  "1": [
+    {
+      "method": "LEVEL",
+      "value": 16,
+      "target": 2
+    }
+  ],
+  "2": [
+    {
+      "method": "LEVEL",
+      "value": 32,
+      "target": 3
+    }
+  ],
+  "4": [
+    {
+      "method": "LEVEL",
+      "value": 16,
+      "target": 5
+    }
+  ],
+  "5": [
+    {
+      "method": "LEVEL",
+      "value": 36,
+      "target": 6
+    }
+  ],
+  "7": [
+    {
+      "method": "LEVEL",
+      "value": 16,
+      "target": 8
+    }
+  ],
+  "8": [
+    {
+      "method": "LEVEL",
+      "value": 36,
+      "target": 9
+    }
+  ],
+  "10": [
+    {
+      "method": "LEVEL",
+      "value": 7,
+      "target": 11
+    }
+  ],
+  "11": [
+    {
+      "method": "LEVEL",
+      "value": 10,
+      "target": 12
+    }
+  ],
+  "13": [
+    {
+      "method": "LEVEL",
+      "value": 7,
+      "target": 14
+    }
+  ],
+  "14": [
+    {
+      "method": "LEVEL",
+      "value": 10,
+      "target": 15
+    }
+  ],
+  "16": [
+    {
+      "method": "LEVEL",
+      "value": 18,
+      "target": 17
+    }
+  ],
+  "17": [
+    {
+      "method": "LEVEL",
+      "value": 36,
+      "target": 18
+    }
+  ],
+  "19": [
+    {
+      "method": "LEVEL",
+      "value": 20,
+      "target": 20
+    }
+  ],
+  "21": [
+    {
+      "method": "LEVEL",
+      "value": 20,
+      "target": 22
+    }
+  ],
+  "23": [
+    {
+      "method": "LEVEL",
+      "value": 22,
+      "target": 24
+    }
+  ],
+  "25": [
+    {
+      "method": "ITEM",
+      "value": "Thunder Stone",
+      "target": 26
+    }
+  ],
+  "27": [
+    {
+      "method": "LEVEL",
+      "value": 22,
+      "target": 28
+    }
+  ],
+  "29": [
+    {
+      "method": "LEVEL",
+      "value": 16,
+      "target": 30
+    }
+  ],
+  "30": [
+    {
+      "method": "ITEM",
+      "value": "Moon Stone",
+      "target": 31
+    }
+  ],
+  "32": [
+    {
+      "method": "LEVEL",
+      "value": 16,
+      "target": 33
+    }
+  ],
+  "33": [
+    {
+      "method": "ITEM",
+      "value": "Moon Stone",
+      "target": 34
+    }
+  ],
+  "35": [
+    {
+      "method": "ITEM",
+      "value": "Moon Stone",
+      "target": 36
+    }
+  ],
+  "37": [
+    {
+      "method": "ITEM",
+      "value": "Fire Stone",
+      "target": 38
+    }
+  ],
+  "39": [
+    {
+      "method": "ITEM",
+      "value": "Moon Stone",
+      "target": 40
+    }
+  ],
+  "41": [
+    {
+      "method": "LEVEL",
+      "value": 22,
+      "target": 42
+    }
+  ],
+  "42": [
+    {
+      "method": "FRIENDSHIP",
+      "value": null,
+      "target": 169
+    }
+  ],
+  "43": [
+    {
+      "method": "LEVEL",
+      "value": 21,
+      "target": 44
+    }
+  ],
+  "44": [
+    {
+      "method": "ITEM",
+      "value": "Leaf Stone",
+      "target": 45
+    },
+    {
+      "method": "ITEM",
+      "value": "Sun Stone",
+      "target": 182
+    }
+  ],
+  "46": [
+    {
+      "method": "LEVEL",
+      "value": 24,
+      "target": 47
+    }
+  ],
+  "48": [
+    {
+      "method": "LEVEL",
+      "value": 31,
+      "target": 49
+    }
+  ],
+  "50": [
+    {
+      "method": "LEVEL",
+      "value": 26,
+      "target": 51
+    }
+  ],
+  "52": [
+    {
+      "method": "LEVEL",
+      "value": 28,
+      "target": 53
+    }
+  ],
+  "54": [
+    {
+      "method": "LEVEL",
+      "value": 33,
+      "target": 55
+    }
+  ],
+  "56": [
+    {
+      "method": "LEVEL",
+      "value": 28,
+      "target": 57
+    }
+  ],
+  "58": [
+    {
+      "method": "ITEM",
+      "value": "Fire Stone",
+      "target": 59
+    }
+  ],
+  "60": [
+    {
+      "method": "LEVEL",
+      "value": 25,
+      "target": 61
+    }
+  ],
+  "61": [
+    {
+      "method": "ITEM",
+      "value": "Water Stone",
+      "target": 62
+    },
+    {
+      "method": "TRADE_ITEM",
+      "value": "King's Rock",
+      "target": 186
+    }
+  ],
+  "63": [
+    {
+      "method": "LEVEL",
+      "value": 16,
+      "target": 64
+    }
+  ],
+  "64": [
+    {
+      "method": "TRADE",
+      "value": null,
+      "target": 65
+    }
+  ],
+  "66": [
+    {
+      "method": "LEVEL",
+      "value": 28,
+      "target": 67
+    }
+  ],
+  "67": [
+    {
+      "method": "TRADE",
+      "value": null,
+      "target": 68
+    }
+  ],
+  "69": [
+    {
+      "method": "LEVEL",
+      "value": 21,
+      "target": 70
+    }
+  ],
+  "70": [
+    {
+      "method": "ITEM",
+      "value": "Leaf Stone",
+      "target": 71
+    }
+  ],
+  "72": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 73
+    }
+  ],
+  "74": [
+    {
+      "method": "LEVEL",
+      "value": 25,
+      "target": 75
+    }
+  ],
+  "75": [
+    {
+      "method": "TRADE",
+      "value": null,
+      "target": 76
+    }
+  ],
+  "77": [
+    {
+      "method": "LEVEL",
+      "value": 40,
+      "target": 78
+    }
+  ],
+  "79": [
+    {
+      "method": "LEVEL",
+      "value": 37,
+      "target": 80
+    },
+    {
+      "method": "TRADE_ITEM",
+      "value": "King's Rock",
+      "target": 199
+    }
+  ],
+  "81": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 82
+    }
+  ],
+  "84": [
+    {
+      "method": "LEVEL",
+      "value": 31,
+      "target": 85
+    }
+  ],
+  "86": [
+    {
+      "method": "LEVEL",
+      "value": 34,
+      "target": 87
+    }
+  ],
+  "88": [
+    {
+      "method": "LEVEL",
+      "value": 38,
+      "target": 89
+    }
+  ],
+  "90": [
+    {
+      "method": "ITEM",
+      "value": "Water Stone",
+      "target": 91
+    }
+  ],
+  "92": [
+    {
+      "method": "LEVEL",
+      "value": 25,
+      "target": 93
+    }
+  ],
+  "93": [
+    {
+      "method": "TRADE",
+      "value": null,
+      "target": 94
+    }
+  ],
+  "95": [
+    {
+      "method": "TRADE_ITEM",
+      "value": "Metal Coat",
+      "target": 208
+    }
+  ],
+  "96": [
+    {
+      "method": "LEVEL",
+      "value": 26,
+      "target": 97
+    }
+  ],
+  "98": [
+    {
+      "method": "LEVEL",
+      "value": 28,
+      "target": 99
+    }
+  ],
+  "100": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 101
+    }
+  ],
+  "102": [
+    {
+      "method": "ITEM",
+      "value": "Leaf Stone",
+      "target": 103
+    }
+  ],
+  "104": [
+    {
+      "method": "LEVEL",
+      "value": 28,
+      "target": 105
+    }
+  ],
+  "109": [
+    {
+      "method": "LEVEL",
+      "value": 35,
+      "target": 110
+    }
+  ],
+  "111": [
+    {
+      "method": "LEVEL",
+      "value": 42,
+      "target": 112
+    }
+  ],
+  "113": [
+    {
+      "method": "FRIENDSHIP",
+      "value": null,
+      "target": 242
+    }
+  ],
+  "116": [
+    {
+      "method": "LEVEL",
+      "value": 32,
+      "target": 117
+    }
+  ],
+  "117": [
+    {
+      "method": "TRADE_ITEM",
+      "value": "Dragon Scale",
+      "target": 230
+    }
+  ],
+  "118": [
+    {
+      "method": "LEVEL",
+      "value": 33,
+      "target": 119
+    }
+  ],
+  "120": [
+    {
+      "method": "ITEM",
+      "value": "Water Stone",
+      "target": 121
+    }
+  ],
+  "123": [
+    {
+      "method": "TRADE_ITEM",
+      "value": "Metal Coat",
+      "target": 212
+    }
+  ],
+  "129": [
+    {
+      "method": "LEVEL",
+      "value": 20,
+      "target": 130
+    }
+  ],
+  "133": [
+    {
+      "method": "ITEM",
+      "value": "Water Stone",
+      "target": 134
+    },
+    {
+      "method": "ITEM",
+      "value": "Thunder Stone",
+      "target": 135
+    },
+    {
+      "method": "ITEM",
+      "value": "Fire Stone",
+      "target": 136
+    },
+    {
+      "method": "FRIENDSHIP_DAY",
+      "value": null,
+      "target": 196
+    },
+    {
+      "method": "FRIENDSHIP_NIGHT",
+      "value": null,
+      "target": 197
+    }
+  ],
+  "137": [
+    {
+      "method": "TRADE_ITEM",
+      "value": "Up-Grade",
+      "target": 233
+    }
+  ],
+  "138": [
+    {
+      "method": "LEVEL",
+      "value": 40,
+      "target": 139
+    }
+  ],
+  "140": [
+    {
+      "method": "LEVEL",
+      "value": 40,
+      "target": 141
+    }
+  ],
+  "147": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 148
+    }
+  ],
+  "148": [
+    {
+      "method": "LEVEL",
+      "value": 55,
+      "target": 149
+    }
+  ],
+  "152": [
+    {
+      "method": "LEVEL",
+      "value": 16,
+      "target": 153
+    }
+  ],
+  "153": [
+    {
+      "method": "LEVEL",
+      "value": 32,
+      "target": 154
+    }
+  ],
+  "155": [
+    {
+      "method": "LEVEL",
+      "value": 14,
+      "target": 156
+    }
+  ],
+  "156": [
+    {
+      "method": "LEVEL",
+      "value": 36,
+      "target": 157
+    }
+  ],
+  "158": [
+    {
+      "method": "LEVEL",
+      "value": 18,
+      "target": 159
+    }
+  ],
+  "159": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 160
+    }
+  ],
+  "161": [
+    {
+      "method": "LEVEL",
+      "value": 15,
+      "target": 162
+    }
+  ],
+  "163": [
+    {
+      "method": "LEVEL",
+      "value": 20,
+      "target": 164
+    }
+  ],
+  "165": [
+    {
+      "method": "LEVEL",
+      "value": 18,
+      "target": 166
+    }
+  ],
+  "167": [
+    {
+      "method": "LEVEL",
+      "value": 22,
+      "target": 168
+    }
+  ],
+  "170": [
+    {
+      "method": "LEVEL",
+      "value": 27,
+      "target": 171
+    }
+  ],
+  "172": [
+    {
+      "method": "FRIENDSHIP",
+      "value": null,
+      "target": 25
+    }
+  ],
+  "173": [
+    {
+      "method": "FRIENDSHIP",
+      "value": null,
+      "target": 35
+    }
+  ],
+  "174": [
+    {
+      "method": "FRIENDSHIP",
+      "value": null,
+      "target": 39
+    }
+  ],
+  "175": [
+    {
+      "method": "FRIENDSHIP",
+      "value": null,
+      "target": 176
+    }
+  ],
+  "177": [
+    {
+      "method": "LEVEL",
+      "value": 25,
+      "target": 178
+    }
+  ],
+  "179": [
+    {
+      "method": "LEVEL",
+      "value": 15,
+      "target": 180
+    }
+  ],
+  "180": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 181
+    }
+  ],
+  "183": [
+    {
+      "method": "LEVEL",
+      "value": 18,
+      "target": 184
+    }
+  ],
+  "187": [
+    {
+      "method": "LEVEL",
+      "value": 18,
+      "target": 188
+    }
+  ],
+  "188": [
+    {
+      "method": "LEVEL",
+      "value": 27,
+      "target": 189
+    }
+  ],
+  "191": [
+    {
+      "method": "ITEM",
+      "value": "Sun Stone",
+      "target": 192
+    }
+  ],
+  "194": [
+    {
+      "method": "LEVEL",
+      "value": 20,
+      "target": 195
+    }
+  ],
+  "204": [
+    {
+      "method": "LEVEL",
+      "value": 31,
+      "target": 205
+    }
+  ],
+  "209": [
+    {
+      "method": "LEVEL",
+      "value": 23,
+      "target": 210
+    }
+  ],
+  "216": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 217
+    }
+  ],
+  "218": [
+    {
+      "method": "LEVEL",
+      "value": 38,
+      "target": 219
+    }
+  ],
+  "220": [
+    {
+      "method": "LEVEL",
+      "value": 33,
+      "target": 221
+    }
+  ],
+  "223": [
+    {
+      "method": "LEVEL",
+      "value": 25,
+      "target": 224
+    }
+  ],
+  "228": [
+    {
+      "method": "LEVEL",
+      "value": 24,
+      "target": 229
+    }
+  ],
+  "231": [
+    {
+      "method": "LEVEL",
+      "value": 25,
+      "target": 232
+    }
+  ],
+  "236": [
+    {
+      "method": "LEVEL_ATK_GT_DEF",
+      "value": 20,
+      "target": 106
+    },
+    {
+      "method": "LEVEL_ATK_LT_DEF",
+      "value": 20,
+      "target": 107
+    },
+    {
+      "method": "LEVEL_ATK_EQ_DEF",
+      "value": 20,
+      "target": 237
+    }
+  ],
+  "238": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 124
+    }
+  ],
+  "239": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 125
+    }
+  ],
+  "240": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 126
+    }
+  ],
+  "246": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 247
+    }
+  ],
+  "247": [
+    {
+      "method": "LEVEL",
+      "value": 55,
+      "target": 248
+    }
+  ],
+  "252": [
+    {
+      "method": "LEVEL",
+      "value": 16,
+      "target": 253
+    }
+  ],
+  "253": [
+    {
+      "method": "LEVEL",
+      "value": 36,
+      "target": 254
+    }
+  ],
+  "255": [
+    {
+      "method": "LEVEL",
+      "value": 16,
+      "target": 256
+    }
+  ],
+  "256": [
+    {
+      "method": "LEVEL",
+      "value": 36,
+      "target": 257
+    }
+  ],
+  "258": [
+    {
+      "method": "LEVEL",
+      "value": 16,
+      "target": 259
+    }
+  ],
+  "259": [
+    {
+      "method": "LEVEL",
+      "value": 36,
+      "target": 260
+    }
+  ],
+  "261": [
+    {
+      "method": "LEVEL",
+      "value": 18,
+      "target": 262
+    }
+  ],
+  "263": [
+    {
+      "method": "LEVEL",
+      "value": 20,
+      "target": 264
+    }
+  ],
+  "265": [
+    {
+      "method": "LEVEL_SILCOON",
+      "value": 7,
+      "target": 266
+    },
+    {
+      "method": "LEVEL_CASCOON",
+      "value": 7,
+      "target": 268
+    }
+  ],
+  "266": [
+    {
+      "method": "LEVEL",
+      "value": 10,
+      "target": 267
+    }
+  ],
+  "268": [
+    {
+      "method": "LEVEL",
+      "value": 10,
+      "target": 269
+    }
+  ],
+  "270": [
+    {
+      "method": "LEVEL",
+      "value": 14,
+      "target": 271
+    }
+  ],
+  "271": [
+    {
+      "method": "ITEM",
+      "value": "Water Stone",
+      "target": 272
+    }
+  ],
+  "273": [
+    {
+      "method": "LEVEL",
+      "value": 14,
+      "target": 274
+    }
+  ],
+  "274": [
+    {
+      "method": "ITEM",
+      "value": "Leaf Stone",
+      "target": 275
+    }
+  ],
+  "276": [
+    {
+      "method": "LEVEL",
+      "value": 22,
+      "target": 277
+    }
+  ],
+  "278": [
+    {
+      "method": "LEVEL",
+      "value": 25,
+      "target": 279
+    }
+  ],
+  "280": [
+    {
+      "method": "LEVEL",
+      "value": 20,
+      "target": 281
+    }
+  ],
+  "281": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 282
+    }
+  ],
+  "283": [
+    {
+      "method": "LEVEL",
+      "value": 22,
+      "target": 284
+    }
+  ],
+  "285": [
+    {
+      "method": "LEVEL",
+      "value": 23,
+      "target": 286
+    }
+  ],
+  "287": [
+    {
+      "method": "LEVEL",
+      "value": 18,
+      "target": 288
+    }
+  ],
+  "288": [
+    {
+      "method": "LEVEL",
+      "value": 36,
+      "target": 289
+    }
+  ],
+  "290": [
+    {
+      "method": "LEVEL_NINJASK",
+      "value": 20,
+      "target": 291
+    },
+    {
+      "method": "LEVEL_SHEDINJA",
+      "value": 20,
+      "target": 292
+    }
+  ],
+  "293": [
+    {
+      "method": "LEVEL",
+      "value": 20,
+      "target": 294
+    }
+  ],
+  "294": [
+    {
+      "method": "LEVEL",
+      "value": 40,
+      "target": 295
+    }
+  ],
+  "296": [
+    {
+      "method": "LEVEL",
+      "value": 24,
+      "target": 297
+    }
+  ],
+  "298": [
+    {
+      "method": "FRIENDSHIP",
+      "value": null,
+      "target": 183
+    }
+  ],
+  "300": [
+    {
+      "method": "ITEM",
+      "value": "Moon Stone",
+      "target": 301
+    }
+  ],
+  "304": [
+    {
+      "method": "LEVEL",
+      "value": 32,
+      "target": 305
+    }
+  ],
+  "305": [
+    {
+      "method": "LEVEL",
+      "value": 42,
+      "target": 306
+    }
+  ],
+  "307": [
+    {
+      "method": "LEVEL",
+      "value": 37,
+      "target": 308
+    }
+  ],
+  "309": [
+    {
+      "method": "LEVEL",
+      "value": 26,
+      "target": 310
+    }
+  ],
+  "316": [
+    {
+      "method": "LEVEL",
+      "value": 26,
+      "target": 317
+    }
+  ],
+  "318": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 319
+    }
+  ],
+  "320": [
+    {
+      "method": "LEVEL",
+      "value": 40,
+      "target": 321
+    }
+  ],
+  "322": [
+    {
+      "method": "LEVEL",
+      "value": 33,
+      "target": 323
+    }
+  ],
+  "325": [
+    {
+      "method": "LEVEL",
+      "value": 32,
+      "target": 326
+    }
+  ],
+  "328": [
+    {
+      "method": "LEVEL",
+      "value": 35,
+      "target": 329
+    }
+  ],
+  "329": [
+    {
+      "method": "LEVEL",
+      "value": 45,
+      "target": 330
+    }
+  ],
+  "331": [
+    {
+      "method": "LEVEL",
+      "value": 32,
+      "target": 332
+    }
+  ],
+  "333": [
+    {
+      "method": "LEVEL",
+      "value": 35,
+      "target": 334
+    }
+  ],
+  "339": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 340
+    }
+  ],
+  "341": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 342
+    }
+  ],
+  "343": [
+    {
+      "method": "LEVEL",
+      "value": 36,
+      "target": 344
+    }
+  ],
+  "345": [
+    {
+      "method": "LEVEL",
+      "value": 40,
+      "target": 346
+    }
+  ],
+  "347": [
+    {
+      "method": "LEVEL",
+      "value": 40,
+      "target": 348
+    }
+  ],
+  "349": [
+    {
+      "method": "BEAUTY",
+      "value": 170,
+      "target": 350
+    }
+  ],
+  "353": [
+    {
+      "method": "LEVEL",
+      "value": 37,
+      "target": 354
+    }
+  ],
+  "355": [
+    {
+      "method": "LEVEL",
+      "value": 37,
+      "target": 356
+    }
+  ],
+  "360": [
+    {
+      "method": "LEVEL",
+      "value": 15,
+      "target": 202
+    }
+  ],
+  "361": [
+    {
+      "method": "LEVEL",
+      "value": 42,
+      "target": 362
+    }
+  ],
+  "363": [
+    {
+      "method": "LEVEL",
+      "value": 32,
+      "target": 364
+    }
+  ],
+  "364": [
+    {
+      "method": "LEVEL",
+      "value": 44,
+      "target": 365
+    }
+  ],
+  "366": [
+    {
+      "method": "TRADE_ITEM",
+      "value": "Deep Sea Tooth",
+      "target": 367
+    },
+    {
+      "method": "TRADE_ITEM",
+      "value": "Deep Sea Scale",
+      "target": 368
+    }
+  ],
+  "371": [
+    {
+      "method": "LEVEL",
+      "value": 30,
+      "target": 372
+    }
+  ],
+  "372": [
+    {
+      "method": "LEVEL",
+      "value": 50,
+      "target": 373
+    }
+  ],
+  "374": [
+    {
+      "method": "LEVEL",
+      "value": 20,
+      "target": 375
+    }
+  ],
+  "375": [
+    {
+      "method": "LEVEL",
+      "value": 45,
+      "target": 376
+    }
+  ]
+}

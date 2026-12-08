@@ -1,0 +1,832 @@
+[
+  {
+    "cls": "Antidote",
+    "id": "antidote",
+    "idKey": "ANTIDOTE",
+    "name": "Antidote",
+    "price": 100,
+    "description": "Cures a poisoned Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "Awakening",
+    "id": "awakening",
+    "idKey": "AWAKENING",
+    "name": "Awakening",
+    "price": 250,
+    "description": "Wakes up a sleeping Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "BerryJuice",
+    "id": "berry_juice",
+    "idKey": "BERRY_JUICE",
+    "name": "Berry Juice",
+    "price": 100,
+    "description": "Restores 20 HP to a Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "Bicycle",
+    "id": "bicycle",
+    "idKey": "BICYCLE",
+    "name": "Bicycle",
+    "price": 0,
+    "description": "A folding bike that enables faster travel.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "BurnHeal",
+    "id": "burn_heal",
+    "idKey": "BURN_HEAL",
+    "name": "Burn Heal",
+    "price": 250,
+    "description": "Cures a burned Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "Calcium",
+    "id": "calcium",
+    "idKey": "CALCIUM",
+    "name": "Calcium",
+    "price": 9800,
+    "description": "Raises the base Sp. Atk of a Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "Carbos",
+    "id": "carbos",
+    "idKey": "CARBOS",
+    "name": "Carbos",
+    "price": 9800,
+    "description": "Raises the base Speed of a Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "CoinCase",
+    "id": "coin_case",
+    "idKey": "COIN_CASE",
+    "name": "Coin Case",
+    "price": 0,
+    "description": "A case for holding coins obtained at the Game Corner.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "HM01Cut",
+    "id": "hm01_cut",
+    "idKey": "HM01_CUT",
+    "name": "Cut (HM01)",
+    "price": 0,
+    "description": "Teaches a Pokémon the move Cut. Usable outside of battle.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "DireHit",
+    "id": "dire_hit",
+    "idKey": "DIRE_HIT",
+    "name": "Dire Hit",
+    "price": 650,
+    "description": "Raises critical-hit ratio in battle.",
+    "rawCategory": "battle",
+    "category": "Battle Items"
+  },
+  {
+    "cls": "DiveBall",
+    "id": "dive_ball",
+    "idKey": "DIVE_BALL",
+    "name": "Dive Ball",
+    "price": 1000,
+    "description": "Works well on Pokémon encountered while diving.",
+    "rawCategory": "balls",
+    "category": "Poké Balls"
+  },
+  {
+    "cls": "DomeFossil",
+    "id": "dome_fossil",
+    "idKey": "DOME_FOSSIL",
+    "name": "Dome Fossil",
+    "price": 0,
+    "description": "A fossil of a prehistoric Pokémon that lived on land.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "Elixir",
+    "id": "elixir",
+    "idKey": "ELIXIR",
+    "name": "Elixir",
+    "price": 3000,
+    "description": "Restores 10 PP to all moves.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "EscapeRope",
+    "id": "escape_rope",
+    "idKey": "ESCAPE_ROPE",
+    "name": "Escape Rope",
+    "price": 550,
+    "description": "Escape instantly from a cave.",
+    "rawCategory": "other",
+    "category": "Items"
+  },
+  {
+    "cls": "Ether",
+    "id": "ether",
+    "idKey": "ETHER",
+    "name": "Ether",
+    "price": 1200,
+    "description": "Restores the PP of one move by 10.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "FireStone",
+    "id": "fire_stone",
+    "idKey": "FIRE_STONE",
+    "name": "Fire Stone",
+    "price": 2100,
+    "description": "Evolves certain Pokémon. It has a fiery orange pattern.",
+    "rawCategory": "other",
+    "category": "Items"
+  },
+  {
+    "cls": "HM05Flash",
+    "id": "hm05_flash",
+    "idKey": "HM05_FLASH",
+    "name": "Flash (HM05)",
+    "price": 0,
+    "description": "Teaches a Pokémon the move Flash. Usable outside of battle.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "FluffyTail",
+    "id": "fluffy_tail",
+    "idKey": "FLUFFY_TAIL",
+    "name": "Fluffy Tail",
+    "price": 1000,
+    "description": "Use to flee from any wild Pokémon encounter.",
+    "rawCategory": "battle",
+    "category": "Battle Items"
+  },
+  {
+    "cls": "HM02Fly",
+    "id": "hm02_fly",
+    "idKey": "HM02_FLY",
+    "name": "Fly (HM02)",
+    "price": 0,
+    "description": "Teaches a Pokémon the move Fly. Usable outside of battle.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "FreshWater",
+    "id": "fresh_water",
+    "idKey": "FRESH_WATER",
+    "name": "Fresh Water",
+    "price": 200,
+    "description": "Restores 50 HP to a Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "FullHeal",
+    "id": "full_heal",
+    "idKey": "FULL_HEAL",
+    "name": "Full Heal",
+    "price": 600,
+    "description": "Cures all status problems.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "FullRestore",
+    "id": "full_restore",
+    "idKey": "FULL_RESTORE",
+    "name": "Full Restore",
+    "price": 3000,
+    "description": "Fully restores the HP of a Pokémon and heals any status conditions.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "GoodRod",
+    "id": "good_rod",
+    "idKey": "GOOD_ROD",
+    "name": "Good Rod",
+    "price": 0,
+    "description": "A new, good-quality fishing rod. Use by any body of water.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "GreatBall",
+    "id": "great_ball",
+    "idKey": "GREAT_BALL",
+    "name": "Great Ball",
+    "price": 600,
+    "description": "A good-quality Ball with a higher catch rate than a standard Poké Ball.",
+    "rawCategory": "balls",
+    "category": "Poké Balls"
+  },
+  {
+    "cls": "GuardSpec",
+    "id": "guard_spec",
+    "idKey": "GUARD_SPEC",
+    "name": "Guard Spec.",
+    "price": 700,
+    "description": "Prevents stat reduction for 5 turns in battle.",
+    "rawCategory": "battle",
+    "category": "Battle Items"
+  },
+  {
+    "cls": "HelixFossil",
+    "id": "helix_fossil",
+    "idKey": "HELIX_FOSSIL",
+    "name": "Helix Fossil",
+    "price": 0,
+    "description": "A fossil of a prehistoric Pokémon that lived in the sea.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "HPUp",
+    "id": "hp_up",
+    "idKey": "HP_UP",
+    "name": "HP Up",
+    "price": 9800,
+    "description": "Raises the base HP of a Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "HyperPotion",
+    "id": "hyper_potion",
+    "idKey": "HYPER_POTION",
+    "name": "Hyper Potion",
+    "price": 1200,
+    "description": "Restores 200 HP to a Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "IceHeal",
+    "id": "ice_heal",
+    "idKey": "ICE_HEAL",
+    "name": "Ice Heal",
+    "price": 250,
+    "description": "Cures a frozen Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "Iron",
+    "id": "iron",
+    "idKey": "IRON",
+    "name": "Iron",
+    "price": 9800,
+    "description": "Raises the base Defense of a Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "Itemfinder",
+    "id": "itemfinder",
+    "idKey": "ITEMFINDER",
+    "name": "Itemfinder",
+    "price": 0,
+    "description": "A device that signals when there is a hidden item nearby.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "LavaCookie",
+    "id": "lava_cookie",
+    "idKey": "LAVA_COOKIE",
+    "name": "Lava Cookie",
+    "price": 200,
+    "description": "A local specialty from Lavaridge. Cures all status problems.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "LeafStone",
+    "id": "leaf_stone",
+    "idKey": "LEAF_STONE",
+    "name": "Leaf Stone",
+    "price": 2100,
+    "description": "Evolves certain Pokémon. It has a leafy green pattern.",
+    "rawCategory": "other",
+    "category": "Items"
+  },
+  {
+    "cls": "Lemonade",
+    "id": "lemonade",
+    "idKey": "LEMONADE",
+    "name": "Lemonade",
+    "price": 350,
+    "description": "Restores 80 HP to a Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "LuxuryBall",
+    "id": "luxury_ball",
+    "idKey": "LUXURY_BALL",
+    "name": "Luxury Ball",
+    "price": 1000,
+    "description": "A comfortable Ball that makes a Pokémon more friendly.",
+    "rawCategory": "balls",
+    "category": "Poké Balls"
+  },
+  {
+    "cls": "MasterBall",
+    "id": "master_ball",
+    "idKey": "MASTER_BALL",
+    "name": "Master Ball",
+    "price": 0,
+    "description": "The best Poké Ball with a perfect catch rate. It will never fail.",
+    "rawCategory": "balls",
+    "category": "Poké Balls"
+  },
+  {
+    "cls": "MaxElixir",
+    "id": "max_elixir",
+    "idKey": "MAX_ELIXIR",
+    "name": "Max Elixir",
+    "price": 4500,
+    "description": "Fully restores the PP of all moves.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "MaxEther",
+    "id": "max_ether",
+    "idKey": "MAX_ETHER",
+    "name": "Max Ether",
+    "price": 2000,
+    "description": "Fully restores the PP of one move.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "MaxPotion",
+    "id": "max_potion",
+    "idKey": "MAX_POTION",
+    "name": "Max Potion",
+    "price": 2500,
+    "description": "Fully restores the HP of a Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "MaxRepel",
+    "id": "max_repel",
+    "idKey": "MAX_REPEL",
+    "name": "Max Repel",
+    "price": 700,
+    "description": "Repels weak Pokémon for 250 steps.",
+    "rawCategory": "other",
+    "category": "Items"
+  },
+  {
+    "cls": "MaxRevive",
+    "id": "max_revive",
+    "idKey": "MAX_REVIVE",
+    "name": "Max Revive",
+    "price": 4000,
+    "description": "Revives a fainted Pokémon to full HP.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "MoomooMilk",
+    "id": "moomoo_milk",
+    "idKey": "MOOMOO_MILK",
+    "name": "Moomoo Milk",
+    "price": 500,
+    "description": "Restores 100 HP to a Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "MoonStone",
+    "id": "moon_stone",
+    "idKey": "MOON_STONE",
+    "name": "Moon Stone",
+    "price": 0,
+    "description": "Evolves certain Pokémon. It is as black as the night sky.",
+    "rawCategory": "other",
+    "category": "Items"
+  },
+  {
+    "cls": "NestBall",
+    "id": "nest_ball",
+    "idKey": "NEST_BALL",
+    "name": "Nest Ball",
+    "price": 1000,
+    "description": "Works well on weaker Pokémon.",
+    "rawCategory": "balls",
+    "category": "Poké Balls"
+  },
+  {
+    "cls": "NetBall",
+    "id": "net_ball",
+    "idKey": "NET_BALL",
+    "name": "Net Ball",
+    "price": 1000,
+    "description": "Works well on Water- and Bug-type Pokémon.",
+    "rawCategory": "balls",
+    "category": "Poké Balls"
+  },
+  {
+    "cls": "OldAmber",
+    "id": "old_amber",
+    "idKey": "OLD_AMBER",
+    "name": "Old Amber",
+    "price": 0,
+    "description": "A piece of amber containing the genes of a prehistoric Pokémon.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "OldRod",
+    "id": "old_rod",
+    "idKey": "OLD_ROD",
+    "name": "Old Rod",
+    "price": 0,
+    "description": "An old and beat-up fishing rod. Use by any body of water.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "ParlyzHeal",
+    "id": "parlyz_heal",
+    "idKey": "PARLYZ_HEAL",
+    "name": "Parlyz Heal",
+    "price": 200,
+    "description": "Cures a paralyzed Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "Pokeball",
+    "id": "poke_ball",
+    "idKey": "POKE_BALL",
+    "name": "Poké Ball",
+    "price": 200,
+    "description": "A device for catching wild Pokémon.",
+    "rawCategory": "balls",
+    "category": "Poké Balls"
+  },
+  {
+    "cls": "PokeDoll",
+    "id": "poke_doll",
+    "idKey": "POKE_DOLL",
+    "name": "Poké Doll",
+    "price": 1000,
+    "description": "Use to flee from any wild Pokémon encounter.",
+    "rawCategory": "battle",
+    "category": "Battle Items"
+  },
+  {
+    "cls": "PokeFlute",
+    "id": "poke_flute",
+    "idKey": "POKE_FLUTE",
+    "name": "Poké Flute",
+    "price": 0,
+    "description": "A flute that awakens sleeping Pokémon.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "Potion",
+    "id": "potion",
+    "idKey": "POTION",
+    "name": "Potion",
+    "price": 300,
+    "description": "Restores 20 HP to a Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "PPMax",
+    "id": "pp_max",
+    "idKey": "PP_MAX",
+    "name": "PP Max",
+    "price": 9800,
+    "description": "Raises the PP of a move to its maximum points.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "PPUp",
+    "id": "pp_up",
+    "idKey": "PP_UP",
+    "name": "PP Up",
+    "price": 9800,
+    "description": "Raises the maximum PP of a selected move.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "PremierBall",
+    "id": "premier_ball",
+    "idKey": "PREMIER_BALL",
+    "name": "Premier Ball",
+    "price": 200,
+    "description": "A somewhat rare Ball made to commemorate an event.",
+    "rawCategory": "balls",
+    "category": "Poké Balls"
+  },
+  {
+    "cls": "Protein",
+    "id": "protein",
+    "idKey": "PROTEIN",
+    "name": "Protein",
+    "price": 9800,
+    "description": "Raises the base Attack of a Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "RageCandyBar",
+    "id": "rage_candy_bar",
+    "idKey": "RAGE_CANDY_BAR",
+    "name": "RageCandyBar",
+    "price": 300,
+    "description": "A famous candy bar in Mahogany Town. Restores 20 HP.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "RareCandy",
+    "id": "rare_candy",
+    "idKey": "RARE_CANDY",
+    "name": "Rare Candy",
+    "price": 4800,
+    "description": "Raises a Pokémon's level by one.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "RepeatBall",
+    "id": "repeat_ball",
+    "idKey": "REPEAT_BALL",
+    "name": "Repeat Ball",
+    "price": 1000,
+    "description": "Works well on Pokémon you've caught before.",
+    "rawCategory": "balls",
+    "category": "Poké Balls"
+  },
+  {
+    "cls": "Repel",
+    "id": "repel",
+    "idKey": "REPEL",
+    "name": "Repel",
+    "price": 350,
+    "description": "Repels weak Pokémon for 100 steps.",
+    "rawCategory": "other",
+    "category": "Items"
+  },
+  {
+    "cls": "Revive",
+    "id": "revive",
+    "idKey": "REVIVE",
+    "name": "Revive",
+    "price": 1500,
+    "description": "Revives a fainted Pokémon to half its max HP.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "HM06RockSmash",
+    "id": "hm06_rock_smash",
+    "idKey": "HM06_ROCK_SMASH",
+    "name": "Rock Smash (HM06)",
+    "price": 0,
+    "description": "Teaches a Pokémon the move Rock Smash. Usable outside of battle.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "SacredAsh",
+    "id": "sacred_ash",
+    "idKey": "SACRED_ASH",
+    "name": "Sacred Ash",
+    "price": 0,
+    "description": "Revives all fainted Pokémon to full HP.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "SodaPop",
+    "id": "soda_pop",
+    "idKey": "SODA_POP",
+    "name": "Soda Pop",
+    "price": 300,
+    "description": "Restores 60 HP to a Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "HM04Strength",
+    "id": "hm04_strength",
+    "idKey": "HM04_STRENGTH",
+    "name": "Strength (HM04)",
+    "price": 0,
+    "description": "Teaches a Pokémon the move Strength. Usable outside of battle.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "SunStone",
+    "id": "sun_stone",
+    "idKey": "SUN_STONE",
+    "name": "Sun Stone",
+    "price": 0,
+    "description": "Evolves certain Pokémon. It burns as red as the sun.",
+    "rawCategory": "other",
+    "category": "Items"
+  },
+  {
+    "cls": "SuperPotion",
+    "id": "super_potion",
+    "idKey": "SUPER_POTION",
+    "name": "Super Potion",
+    "price": 700,
+    "description": "Restores 50 HP to a Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  },
+  {
+    "cls": "SuperRepel",
+    "id": "super_repel",
+    "idKey": "SUPER_REPEL",
+    "name": "Super Repel",
+    "price": 500,
+    "description": "Repels weak Pokémon for 200 steps.",
+    "rawCategory": "other",
+    "category": "Items"
+  },
+  {
+    "cls": "SuperRod",
+    "id": "super_rod",
+    "idKey": "SUPER_ROD",
+    "name": "Super Rod",
+    "price": 0,
+    "description": "An awesome, high-tech fishing rod. Use by any body of water.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "HM03Surf",
+    "id": "hm03_surf",
+    "idKey": "HM03_SURF",
+    "name": "Surf (HM03)",
+    "price": 0,
+    "description": "Teaches a Pokémon the move Surf. Usable outside of battle.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "ThunderStone",
+    "id": "thunder_stone",
+    "idKey": "THUNDER_STONE",
+    "name": "Thunder Stone",
+    "price": 2100,
+    "description": "Evolves certain Pokémon. It has a thunderbolt pattern.",
+    "rawCategory": "other",
+    "category": "Items"
+  },
+  {
+    "cls": "TimerBall",
+    "id": "timer_ball",
+    "idKey": "TIMER_BALL",
+    "name": "Timer Ball",
+    "price": 1000,
+    "description": "Works well the more turns that have passed in battle.",
+    "rawCategory": "balls",
+    "category": "Poké Balls"
+  },
+  {
+    "cls": "TownMap",
+    "id": "town_map",
+    "idKey": "TOWN_MAP",
+    "name": "Town Map",
+    "price": 0,
+    "description": "A very convenient map that can be viewed anytime.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "UltraBall",
+    "id": "ultra_ball",
+    "idKey": "ULTRA_BALL",
+    "name": "Ultra Ball",
+    "price": 1200,
+    "description": "An ultra-performance Ball with a much higher catch rate.",
+    "rawCategory": "balls",
+    "category": "Poké Balls"
+  },
+  {
+    "cls": "VsSeeker",
+    "id": "vs_seeker",
+    "idKey": "VS_SEEKER",
+    "name": "VS Seeker",
+    "price": 0,
+    "description": "A rechargeable device that finds Trainers who want to battle.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "WaterStone",
+    "id": "water_stone",
+    "idKey": "WATER_STONE",
+    "name": "Water Stone",
+    "price": 2100,
+    "description": "Evolves certain Pokémon. It has a clear blue pattern.",
+    "rawCategory": "other",
+    "category": "Items"
+  },
+  {
+    "cls": "HM07Waterfall",
+    "id": "hm07_waterfall",
+    "idKey": "HM07_WATERFALL",
+    "name": "Waterfall (HM07)",
+    "price": 0,
+    "description": "Teaches a Pokémon the move Waterfall. Usable outside of battle.",
+    "rawCategory": "key",
+    "category": "Key Items"
+  },
+  {
+    "cls": "XAccuracy",
+    "id": "x_accuracy",
+    "idKey": "X_ACCURACY",
+    "name": "X Accuracy",
+    "price": 950,
+    "description": "Raises Accuracy in battle. Wears off if switched out.",
+    "rawCategory": "battle",
+    "category": "Battle Items"
+  },
+  {
+    "cls": "XAttack",
+    "id": "x_attack",
+    "idKey": "X_ATTACK",
+    "name": "X Attack",
+    "price": 500,
+    "description": "Raises Attack in battle. Wears off if switched out.",
+    "rawCategory": "battle",
+    "category": "Battle Items"
+  },
+  {
+    "cls": "XDefend",
+    "id": "x_defend",
+    "idKey": "X_DEFEND",
+    "name": "X Defend",
+    "price": 550,
+    "description": "Raises Defense in battle. Wears off if switched out.",
+    "rawCategory": "battle",
+    "category": "Battle Items"
+  },
+  {
+    "cls": "XSpecial",
+    "id": "x_special",
+    "idKey": "X_SPECIAL",
+    "name": "X Special",
+    "price": 350,
+    "description": "Raises Sp. Atk in battle. Wears off if switched out.",
+    "rawCategory": "battle",
+    "category": "Battle Items"
+  },
+  {
+    "cls": "XSpeed",
+    "id": "x_speed",
+    "idKey": "X_SPEED",
+    "name": "X Speed",
+    "price": 350,
+    "description": "Raises Speed in battle. Wears off if switched out.",
+    "rawCategory": "battle",
+    "category": "Battle Items"
+  },
+  {
+    "cls": "Zinc",
+    "id": "zinc",
+    "idKey": "ZINC",
+    "name": "Zinc",
+    "price": 9800,
+    "description": "Raises the base Sp. Def of a Pokémon.",
+    "rawCategory": "medicine",
+    "category": "Medicine"
+  }
+]

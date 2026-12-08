@@ -1,0 +1,5963 @@
+[
+  {
+    "nat_dex_id": 1,
+    "species": "bulbasaur",
+    "types": [
+      "GRASS",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 49,
+      "defense": 49,
+      "special_attack": 65,
+      "special_defense": 65,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 2,
+    "species": "ivysaur",
+    "types": [
+      "GRASS",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 62,
+      "defense": 63,
+      "special_attack": 80,
+      "special_defense": 80,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 3,
+    "species": "venusaur",
+    "types": [
+      "GRASS",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 82,
+      "defense": 83,
+      "special_attack": 100,
+      "special_defense": 100,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 4,
+    "species": "charmander",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 39,
+      "attack": 52,
+      "defense": 43,
+      "special_attack": 60,
+      "special_defense": 50,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 5,
+    "species": "charmeleon",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 58,
+      "attack": 64,
+      "defense": 58,
+      "special_attack": 80,
+      "special_defense": 65,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 6,
+    "species": "charizard",
+    "types": [
+      "FIRE",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 78,
+      "attack": 84,
+      "defense": 78,
+      "special_attack": 109,
+      "special_defense": 85,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 7,
+    "species": "squirtle",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 44,
+      "attack": 48,
+      "defense": 65,
+      "special_attack": 50,
+      "special_defense": 64,
+      "speed": 43
+    }
+  },
+  {
+    "nat_dex_id": 8,
+    "species": "wartortle",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 59,
+      "attack": 63,
+      "defense": 80,
+      "special_attack": 65,
+      "special_defense": 80,
+      "speed": 58
+    }
+  },
+  {
+    "nat_dex_id": 9,
+    "species": "blastoise",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 79,
+      "attack": 83,
+      "defense": 100,
+      "special_attack": 85,
+      "special_defense": 105,
+      "speed": 78
+    }
+  },
+  {
+    "nat_dex_id": 10,
+    "species": "caterpie",
+    "types": [
+      "BUG"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 30,
+      "defense": 35,
+      "special_attack": 20,
+      "special_defense": 20,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 11,
+    "species": "metapod",
+    "types": [
+      "BUG"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 20,
+      "defense": 55,
+      "special_attack": 25,
+      "special_defense": 25,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 12,
+    "species": "butterfree",
+    "types": [
+      "BUG",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 45,
+      "defense": 50,
+      "special_attack": 80,
+      "special_defense": 80,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 13,
+    "species": "weedle",
+    "types": [
+      "BUG",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 35,
+      "defense": 30,
+      "special_attack": 20,
+      "special_defense": 20,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 14,
+    "species": "kakuna",
+    "types": [
+      "BUG",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 25,
+      "defense": 50,
+      "special_attack": 25,
+      "special_defense": 25,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 15,
+    "species": "beedrill",
+    "types": [
+      "BUG",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 80,
+      "defense": 40,
+      "special_attack": 45,
+      "special_defense": 80,
+      "speed": 75
+    }
+  },
+  {
+    "nat_dex_id": 16,
+    "species": "pidgey",
+    "types": [
+      "NORMAL",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 40,
+      "special_attack": 35,
+      "special_defense": 35,
+      "speed": 56
+    }
+  },
+  {
+    "nat_dex_id": 17,
+    "species": "pidgeotto",
+    "types": [
+      "NORMAL",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 63,
+      "attack": 60,
+      "defense": 55,
+      "special_attack": 50,
+      "special_defense": 50,
+      "speed": 71
+    }
+  },
+  {
+    "nat_dex_id": 18,
+    "species": "pidgeot",
+    "types": [
+      "NORMAL",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 83,
+      "attack": 80,
+      "defense": 75,
+      "special_attack": 70,
+      "special_defense": 70,
+      "speed": 91
+    }
+  },
+  {
+    "nat_dex_id": 19,
+    "species": "rattata",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 56,
+      "defense": 35,
+      "special_attack": 25,
+      "special_defense": 35,
+      "speed": 72
+    }
+  },
+  {
+    "nat_dex_id": 20,
+    "species": "raticate",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 81,
+      "defense": 60,
+      "special_attack": 50,
+      "special_defense": 70,
+      "speed": 97
+    }
+  },
+  {
+    "nat_dex_id": 21,
+    "species": "spearow",
+    "types": [
+      "NORMAL",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 60,
+      "defense": 30,
+      "special_attack": 31,
+      "special_defense": 31,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 22,
+    "species": "fearow",
+    "types": [
+      "NORMAL",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 65,
+      "special_attack": 61,
+      "special_defense": 61,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 23,
+    "species": "ekans",
+    "types": [
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 60,
+      "defense": 44,
+      "special_attack": 40,
+      "special_defense": 54,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 24,
+    "species": "arbok",
+    "types": [
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 85,
+      "defense": 69,
+      "special_attack": 65,
+      "special_defense": 79,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 25,
+    "species": "pikachu",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 55,
+      "defense": 30,
+      "special_attack": 50,
+      "special_defense": 40,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 26,
+    "species": "raichu",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 90,
+      "defense": 55,
+      "special_attack": 90,
+      "special_defense": 80,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 27,
+    "species": "sandshrew",
+    "types": [
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 85,
+      "special_attack": 20,
+      "special_defense": 30,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 28,
+    "species": "sandslash",
+    "types": [
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 100,
+      "defense": 110,
+      "special_attack": 45,
+      "special_defense": 55,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 29,
+    "species": "nidoran_f",
+    "types": [
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 47,
+      "defense": 52,
+      "special_attack": 40,
+      "special_defense": 40,
+      "speed": 41
+    }
+  },
+  {
+    "nat_dex_id": 30,
+    "species": "nidorina",
+    "types": [
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 62,
+      "defense": 67,
+      "special_attack": 55,
+      "special_defense": 55,
+      "speed": 56
+    }
+  },
+  {
+    "nat_dex_id": 31,
+    "species": "nidoqueen",
+    "types": [
+      "POISON",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 82,
+      "defense": 87,
+      "special_attack": 75,
+      "special_defense": 85,
+      "speed": 76
+    }
+  },
+  {
+    "nat_dex_id": 32,
+    "species": "nidoran_m",
+    "types": [
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 46,
+      "attack": 57,
+      "defense": 40,
+      "special_attack": 40,
+      "special_defense": 40,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 33,
+    "species": "nidorino",
+    "types": [
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 61,
+      "attack": 72,
+      "defense": 57,
+      "special_attack": 55,
+      "special_defense": 55,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 34,
+    "species": "nidoking",
+    "types": [
+      "POISON",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 81,
+      "attack": 92,
+      "defense": 77,
+      "special_attack": 85,
+      "special_defense": 75,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 35,
+    "species": "clefairy",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 45,
+      "defense": 48,
+      "special_attack": 60,
+      "special_defense": 65,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 36,
+    "species": "clefable",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 95,
+      "attack": 70,
+      "defense": 73,
+      "special_attack": 85,
+      "special_defense": 90,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 37,
+    "species": "vulpix",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 38,
+      "attack": 41,
+      "defense": 40,
+      "special_attack": 50,
+      "special_defense": 65,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 38,
+    "species": "ninetales",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 73,
+      "attack": 76,
+      "defense": 75,
+      "special_attack": 81,
+      "special_defense": 100,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 39,
+    "species": "jigglypuff",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 115,
+      "attack": 45,
+      "defense": 20,
+      "special_attack": 45,
+      "special_defense": 25,
+      "speed": 20
+    }
+  },
+  {
+    "nat_dex_id": 40,
+    "species": "wigglytuff",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 140,
+      "attack": 70,
+      "defense": 45,
+      "special_attack": 75,
+      "special_defense": 50,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 41,
+    "species": "zubat",
+    "types": [
+      "POISON",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 35,
+      "special_attack": 30,
+      "special_defense": 40,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 42,
+    "species": "golbat",
+    "types": [
+      "POISON",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 70,
+      "special_attack": 65,
+      "special_defense": 75,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 43,
+    "species": "oddish",
+    "types": [
+      "GRASS",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 50,
+      "defense": 55,
+      "special_attack": 75,
+      "special_defense": 65,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 44,
+    "species": "gloom",
+    "types": [
+      "GRASS",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 70,
+      "special_attack": 85,
+      "special_defense": 75,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 45,
+    "species": "vileplume",
+    "types": [
+      "GRASS",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 85,
+      "special_attack": 100,
+      "special_defense": 90,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 46,
+    "species": "paras",
+    "types": [
+      "BUG",
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 70,
+      "defense": 55,
+      "special_attack": 45,
+      "special_defense": 55,
+      "speed": 25
+    }
+  },
+  {
+    "nat_dex_id": 47,
+    "species": "parasect",
+    "types": [
+      "BUG",
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 95,
+      "defense": 80,
+      "special_attack": 60,
+      "special_defense": 80,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 48,
+    "species": "venonat",
+    "types": [
+      "BUG",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 55,
+      "defense": 50,
+      "special_attack": 40,
+      "special_defense": 55,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 49,
+    "species": "venomoth",
+    "types": [
+      "BUG",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 65,
+      "defense": 60,
+      "special_attack": 90,
+      "special_defense": 75,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 50,
+    "species": "diglett",
+    "types": [
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 10,
+      "attack": 55,
+      "defense": 25,
+      "special_attack": 35,
+      "special_defense": 45,
+      "speed": 95
+    }
+  },
+  {
+    "nat_dex_id": 51,
+    "species": "dugtrio",
+    "types": [
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 80,
+      "defense": 50,
+      "special_attack": 50,
+      "special_defense": 70,
+      "speed": 120
+    }
+  },
+  {
+    "nat_dex_id": 52,
+    "species": "meowth",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 35,
+      "special_attack": 40,
+      "special_defense": 40,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 53,
+    "species": "persian",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 70,
+      "defense": 60,
+      "special_attack": 65,
+      "special_defense": 65,
+      "speed": 115
+    }
+  },
+  {
+    "nat_dex_id": 54,
+    "species": "psyduck",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 52,
+      "defense": 48,
+      "special_attack": 65,
+      "special_defense": 50,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 55,
+    "species": "golduck",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 82,
+      "defense": 78,
+      "special_attack": 95,
+      "special_defense": 80,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 56,
+    "species": "mankey",
+    "types": [
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 80,
+      "defense": 35,
+      "special_attack": 35,
+      "special_defense": 45,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 57,
+    "species": "primeape",
+    "types": [
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 105,
+      "defense": 60,
+      "special_attack": 60,
+      "special_defense": 70,
+      "speed": 95
+    }
+  },
+  {
+    "nat_dex_id": 58,
+    "species": "growlithe",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 70,
+      "defense": 45,
+      "special_attack": 70,
+      "special_defense": 50,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 59,
+    "species": "arcanine",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 110,
+      "defense": 80,
+      "special_attack": 100,
+      "special_defense": 80,
+      "speed": 95
+    }
+  },
+  {
+    "nat_dex_id": 60,
+    "species": "poliwag",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 50,
+      "defense": 40,
+      "special_attack": 40,
+      "special_defense": 40,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 61,
+    "species": "poliwhirl",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 65,
+      "defense": 65,
+      "special_attack": 50,
+      "special_defense": 50,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 62,
+    "species": "poliwrath",
+    "types": [
+      "WATER",
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 85,
+      "defense": 95,
+      "special_attack": 70,
+      "special_defense": 90,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 63,
+    "species": "abra",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 25,
+      "attack": 20,
+      "defense": 15,
+      "special_attack": 105,
+      "special_defense": 55,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 64,
+    "species": "kadabra",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 35,
+      "defense": 30,
+      "special_attack": 120,
+      "special_defense": 70,
+      "speed": 105
+    }
+  },
+  {
+    "nat_dex_id": 65,
+    "species": "alakazam",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 50,
+      "defense": 45,
+      "special_attack": 135,
+      "special_defense": 85,
+      "speed": 120
+    }
+  },
+  {
+    "nat_dex_id": 66,
+    "species": "machop",
+    "types": [
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 80,
+      "defense": 50,
+      "special_attack": 35,
+      "special_defense": 35,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 67,
+    "species": "machoke",
+    "types": [
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 70,
+      "special_attack": 50,
+      "special_defense": 60,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 68,
+    "species": "machamp",
+    "types": [
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 130,
+      "defense": 80,
+      "special_attack": 65,
+      "special_defense": 85,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 69,
+    "species": "bellsprout",
+    "types": [
+      "GRASS",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 35,
+      "special_attack": 70,
+      "special_defense": 30,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 70,
+    "species": "weepinbell",
+    "types": [
+      "GRASS",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 50,
+      "special_attack": 85,
+      "special_defense": 45,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 71,
+    "species": "victreebel",
+    "types": [
+      "GRASS",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 105,
+      "defense": 65,
+      "special_attack": 100,
+      "special_defense": 60,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 72,
+    "species": "tentacool",
+    "types": [
+      "WATER",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 35,
+      "special_attack": 50,
+      "special_defense": 100,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 73,
+    "species": "tentacruel",
+    "types": [
+      "WATER",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 70,
+      "defense": 65,
+      "special_attack": 80,
+      "special_defense": 120,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 74,
+    "species": "geodude",
+    "types": [
+      "ROCK",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 80,
+      "defense": 100,
+      "special_attack": 30,
+      "special_defense": 30,
+      "speed": 20
+    }
+  },
+  {
+    "nat_dex_id": 75,
+    "species": "graveler",
+    "types": [
+      "ROCK",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 95,
+      "defense": 115,
+      "special_attack": 45,
+      "special_defense": 45,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 76,
+    "species": "golem",
+    "types": [
+      "ROCK",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 110,
+      "defense": 130,
+      "special_attack": 55,
+      "special_defense": 65,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 77,
+    "species": "ponyta",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 85,
+      "defense": 55,
+      "special_attack": 65,
+      "special_defense": 65,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 78,
+    "species": "rapidash",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 100,
+      "defense": 70,
+      "special_attack": 80,
+      "special_defense": 80,
+      "speed": 105
+    }
+  },
+  {
+    "nat_dex_id": 79,
+    "species": "slowpoke",
+    "types": [
+      "WATER",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 65,
+      "defense": 65,
+      "special_attack": 40,
+      "special_defense": 40,
+      "speed": 15
+    }
+  },
+  {
+    "nat_dex_id": 80,
+    "species": "slowbro",
+    "types": [
+      "WATER",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 95,
+      "attack": 75,
+      "defense": 110,
+      "special_attack": 100,
+      "special_defense": 80,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 81,
+    "species": "magnemite",
+    "types": [
+      "ELECTRIC",
+      "STEEL"
+    ],
+    "base_stats": {
+      "hp": 25,
+      "attack": 35,
+      "defense": 70,
+      "special_attack": 95,
+      "special_defense": 55,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 82,
+    "species": "magneton",
+    "types": [
+      "ELECTRIC",
+      "STEEL"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 60,
+      "defense": 95,
+      "special_attack": 120,
+      "special_defense": 70,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 83,
+    "species": "farfetchd",
+    "types": [
+      "NORMAL",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "attack": 65,
+      "defense": 55,
+      "special_attack": 58,
+      "special_defense": 62,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 84,
+    "species": "doduo",
+    "types": [
+      "NORMAL",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 85,
+      "defense": 45,
+      "special_attack": 35,
+      "special_defense": 35,
+      "speed": 75
+    }
+  },
+  {
+    "nat_dex_id": 85,
+    "species": "dodrio",
+    "types": [
+      "NORMAL",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 110,
+      "defense": 70,
+      "special_attack": 60,
+      "special_defense": 60,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 86,
+    "species": "seel",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 45,
+      "defense": 55,
+      "special_attack": 45,
+      "special_defense": 70,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 87,
+    "species": "dewgong",
+    "types": [
+      "WATER",
+      "ICE"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 70,
+      "defense": 80,
+      "special_attack": 70,
+      "special_defense": 95,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 88,
+    "species": "grimer",
+    "types": [
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 80,
+      "defense": 50,
+      "special_attack": 40,
+      "special_defense": 50,
+      "speed": 25
+    }
+  },
+  {
+    "nat_dex_id": 89,
+    "species": "muk",
+    "types": [
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 105,
+      "attack": 105,
+      "defense": 75,
+      "special_attack": 65,
+      "special_defense": 100,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 90,
+    "species": "shellder",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 65,
+      "defense": 100,
+      "special_attack": 45,
+      "special_defense": 25,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 91,
+    "species": "cloyster",
+    "types": [
+      "WATER",
+      "ICE"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 95,
+      "defense": 180,
+      "special_attack": 85,
+      "special_defense": 45,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 92,
+    "species": "gastly",
+    "types": [
+      "GHOST",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 35,
+      "defense": 30,
+      "special_attack": 100,
+      "special_defense": 35,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 93,
+    "species": "haunter",
+    "types": [
+      "GHOST",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 50,
+      "defense": 45,
+      "special_attack": 115,
+      "special_defense": 55,
+      "speed": 95
+    }
+  },
+  {
+    "nat_dex_id": 94,
+    "species": "gengar",
+    "types": [
+      "GHOST",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 60,
+      "special_attack": 130,
+      "special_defense": 75,
+      "speed": 110
+    }
+  },
+  {
+    "nat_dex_id": 95,
+    "species": "onix",
+    "types": [
+      "ROCK",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 45,
+      "defense": 160,
+      "special_attack": 30,
+      "special_defense": 45,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 96,
+    "species": "drowzee",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 48,
+      "defense": 45,
+      "special_attack": 43,
+      "special_defense": 90,
+      "speed": 42
+    }
+  },
+  {
+    "nat_dex_id": 97,
+    "species": "hypno",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 85,
+      "attack": 73,
+      "defense": 70,
+      "special_attack": 73,
+      "special_defense": 115,
+      "speed": 67
+    }
+  },
+  {
+    "nat_dex_id": 98,
+    "species": "krabby",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 105,
+      "defense": 90,
+      "special_attack": 25,
+      "special_defense": 25,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 99,
+    "species": "kingler",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 130,
+      "defense": 115,
+      "special_attack": 50,
+      "special_defense": 50,
+      "speed": 75
+    }
+  },
+  {
+    "nat_dex_id": 100,
+    "species": "voltorb",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 50,
+      "special_attack": 55,
+      "special_defense": 55,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 101,
+    "species": "electrode",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 70,
+      "special_attack": 80,
+      "special_defense": 80,
+      "speed": 140
+    }
+  },
+  {
+    "nat_dex_id": 102,
+    "species": "exeggcute",
+    "types": [
+      "GRASS",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 40,
+      "defense": 80,
+      "special_attack": 60,
+      "special_defense": 45,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 103,
+    "species": "exeggutor",
+    "types": [
+      "GRASS",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 95,
+      "attack": 95,
+      "defense": 85,
+      "special_attack": 125,
+      "special_defense": 65,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 104,
+    "species": "cubone",
+    "types": [
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 95,
+      "special_attack": 40,
+      "special_defense": 50,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 105,
+    "species": "marowak",
+    "types": [
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 80,
+      "defense": 110,
+      "special_attack": 50,
+      "special_defense": 80,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 106,
+    "species": "hitmonlee",
+    "types": [
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 120,
+      "defense": 53,
+      "special_attack": 35,
+      "special_defense": 110,
+      "speed": 87
+    }
+  },
+  {
+    "nat_dex_id": 107,
+    "species": "hitmonchan",
+    "types": [
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 105,
+      "defense": 79,
+      "special_attack": 35,
+      "special_defense": 110,
+      "speed": 76
+    }
+  },
+  {
+    "nat_dex_id": 108,
+    "species": "lickitung",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 55,
+      "defense": 75,
+      "special_attack": 60,
+      "special_defense": 75,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 109,
+    "species": "koffing",
+    "types": [
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 65,
+      "defense": 95,
+      "special_attack": 60,
+      "special_defense": 45,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 110,
+    "species": "weezing",
+    "types": [
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 120,
+      "special_attack": 85,
+      "special_defense": 70,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 111,
+    "species": "rhyhorn",
+    "types": [
+      "GROUND",
+      "ROCK"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 85,
+      "defense": 95,
+      "special_attack": 30,
+      "special_defense": 30,
+      "speed": 25
+    }
+  },
+  {
+    "nat_dex_id": 112,
+    "species": "rhydon",
+    "types": [
+      "GROUND",
+      "ROCK"
+    ],
+    "base_stats": {
+      "hp": 105,
+      "attack": 130,
+      "defense": 120,
+      "special_attack": 45,
+      "special_defense": 45,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 113,
+    "species": "chansey",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 250,
+      "attack": 5,
+      "defense": 5,
+      "special_attack": 35,
+      "special_defense": 105,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 114,
+    "species": "tangela",
+    "types": [
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 55,
+      "defense": 115,
+      "special_attack": 100,
+      "special_defense": 40,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 115,
+    "species": "kangaskhan",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 105,
+      "attack": 95,
+      "defense": 80,
+      "special_attack": 40,
+      "special_defense": 80,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 116,
+    "species": "horsea",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 40,
+      "defense": 70,
+      "special_attack": 70,
+      "special_defense": 25,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 117,
+    "species": "seadra",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 65,
+      "defense": 95,
+      "special_attack": 95,
+      "special_defense": 45,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 118,
+    "species": "goldeen",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 67,
+      "defense": 60,
+      "special_attack": 35,
+      "special_defense": 50,
+      "speed": 63
+    }
+  },
+  {
+    "nat_dex_id": 119,
+    "species": "seaking",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 92,
+      "defense": 65,
+      "special_attack": 65,
+      "special_defense": 80,
+      "speed": 68
+    }
+  },
+  {
+    "nat_dex_id": 120,
+    "species": "staryu",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 45,
+      "defense": 55,
+      "special_attack": 70,
+      "special_defense": 55,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 121,
+    "species": "starmie",
+    "types": [
+      "WATER",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 75,
+      "defense": 85,
+      "special_attack": 100,
+      "special_defense": 85,
+      "speed": 115
+    }
+  },
+  {
+    "nat_dex_id": 122,
+    "species": "mr_mime",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 65,
+      "special_attack": 100,
+      "special_defense": 120,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 123,
+    "species": "scyther",
+    "types": [
+      "BUG",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 80,
+      "special_attack": 55,
+      "special_defense": 80,
+      "speed": 105
+    }
+  },
+  {
+    "nat_dex_id": 124,
+    "species": "jynx",
+    "types": [
+      "ICE",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 50,
+      "defense": 35,
+      "special_attack": 115,
+      "special_defense": 95,
+      "speed": 95
+    }
+  },
+  {
+    "nat_dex_id": 125,
+    "species": "electabuzz",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 83,
+      "defense": 57,
+      "special_attack": 95,
+      "special_defense": 85,
+      "speed": 105
+    }
+  },
+  {
+    "nat_dex_id": 126,
+    "species": "magmar",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 95,
+      "defense": 57,
+      "special_attack": 100,
+      "special_defense": 85,
+      "speed": 93
+    }
+  },
+  {
+    "nat_dex_id": 127,
+    "species": "pinsir",
+    "types": [
+      "BUG"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 125,
+      "defense": 100,
+      "special_attack": 55,
+      "special_defense": 70,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 128,
+    "species": "tauros",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 100,
+      "defense": 95,
+      "special_attack": 40,
+      "special_defense": 70,
+      "speed": 110
+    }
+  },
+  {
+    "nat_dex_id": 129,
+    "species": "magikarp",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "attack": 10,
+      "defense": 55,
+      "special_attack": 15,
+      "special_defense": 20,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 130,
+    "species": "gyarados",
+    "types": [
+      "WATER",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 95,
+      "attack": 125,
+      "defense": 79,
+      "special_attack": 60,
+      "special_defense": 100,
+      "speed": 81
+    }
+  },
+  {
+    "nat_dex_id": 131,
+    "species": "lapras",
+    "types": [
+      "WATER",
+      "ICE"
+    ],
+    "base_stats": {
+      "hp": 130,
+      "attack": 85,
+      "defense": 80,
+      "special_attack": 85,
+      "special_defense": 95,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 132,
+    "species": "ditto",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 48,
+      "attack": 48,
+      "defense": 48,
+      "special_attack": 48,
+      "special_defense": 48,
+      "speed": 48
+    }
+  },
+  {
+    "nat_dex_id": 133,
+    "species": "eevee",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 50,
+      "special_attack": 45,
+      "special_defense": 65,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 134,
+    "species": "vaporeon",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 130,
+      "attack": 65,
+      "defense": 60,
+      "special_attack": 110,
+      "special_defense": 95,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 135,
+    "species": "jolteon",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 65,
+      "defense": 60,
+      "special_attack": 110,
+      "special_defense": 95,
+      "speed": 130
+    }
+  },
+  {
+    "nat_dex_id": 136,
+    "species": "flareon",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 130,
+      "defense": 60,
+      "special_attack": 95,
+      "special_defense": 110,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 137,
+    "species": "porygon",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 70,
+      "special_attack": 85,
+      "special_defense": 75,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 138,
+    "species": "omanyte",
+    "types": [
+      "ROCK",
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 40,
+      "defense": 100,
+      "special_attack": 90,
+      "special_defense": 55,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 139,
+    "species": "omastar",
+    "types": [
+      "ROCK",
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 60,
+      "defense": 125,
+      "special_attack": 115,
+      "special_defense": 70,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 140,
+    "species": "kabuto",
+    "types": [
+      "ROCK",
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 80,
+      "defense": 90,
+      "special_attack": 55,
+      "special_defense": 45,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 141,
+    "species": "kabutops",
+    "types": [
+      "ROCK",
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 115,
+      "defense": 105,
+      "special_attack": 65,
+      "special_defense": 70,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 142,
+    "species": "aerodactyl",
+    "types": [
+      "ROCK",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 105,
+      "defense": 65,
+      "special_attack": 60,
+      "special_defense": 75,
+      "speed": 130
+    }
+  },
+  {
+    "nat_dex_id": 143,
+    "species": "snorlax",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 160,
+      "attack": 110,
+      "defense": 65,
+      "special_attack": 65,
+      "special_defense": 110,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 144,
+    "species": "articuno",
+    "types": [
+      "ICE",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 85,
+      "defense": 100,
+      "special_attack": 95,
+      "special_defense": 125,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 145,
+    "species": "zapdos",
+    "types": [
+      "ELECTRIC",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 90,
+      "defense": 85,
+      "special_attack": 125,
+      "special_defense": 90,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 146,
+    "species": "moltres",
+    "types": [
+      "FIRE",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 100,
+      "defense": 90,
+      "special_attack": 125,
+      "special_defense": 85,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 147,
+    "species": "dratini",
+    "types": [
+      "DRAGON"
+    ],
+    "base_stats": {
+      "hp": 41,
+      "attack": 64,
+      "defense": 45,
+      "special_attack": 50,
+      "special_defense": 50,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 148,
+    "species": "dragonair",
+    "types": [
+      "DRAGON"
+    ],
+    "base_stats": {
+      "hp": 61,
+      "attack": 84,
+      "defense": 65,
+      "special_attack": 70,
+      "special_defense": 70,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 149,
+    "species": "dragonite",
+    "types": [
+      "DRAGON",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 91,
+      "attack": 134,
+      "defense": 95,
+      "special_attack": 100,
+      "special_defense": 100,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 150,
+    "species": "mewtwo",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 106,
+      "attack": 110,
+      "defense": 90,
+      "special_attack": 154,
+      "special_defense": 90,
+      "speed": 130
+    }
+  },
+  {
+    "nat_dex_id": 151,
+    "species": "mew",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 100,
+      "special_attack": 100,
+      "special_defense": 100,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 152,
+    "species": "chikorita",
+    "types": [
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 49,
+      "defense": 65,
+      "special_attack": 49,
+      "special_defense": 65,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 153,
+    "species": "bayleef",
+    "types": [
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 62,
+      "defense": 80,
+      "special_attack": 63,
+      "special_defense": 80,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 154,
+    "species": "meganium",
+    "types": [
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 82,
+      "defense": 100,
+      "special_attack": 83,
+      "special_defense": 100,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 155,
+    "species": "cyndaquil",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 39,
+      "attack": 52,
+      "defense": 43,
+      "special_attack": 60,
+      "special_defense": 50,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 156,
+    "species": "quilava",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 58,
+      "attack": 64,
+      "defense": 58,
+      "special_attack": 80,
+      "special_defense": 65,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 157,
+    "species": "typhlosion",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 78,
+      "attack": 84,
+      "defense": 78,
+      "special_attack": 109,
+      "special_defense": 85,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 158,
+    "species": "totodile",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 64,
+      "special_attack": 44,
+      "special_defense": 48,
+      "speed": 43
+    }
+  },
+  {
+    "nat_dex_id": 159,
+    "species": "croconaw",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 80,
+      "defense": 80,
+      "special_attack": 59,
+      "special_defense": 63,
+      "speed": 58
+    }
+  },
+  {
+    "nat_dex_id": 160,
+    "species": "feraligatr",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 85,
+      "attack": 105,
+      "defense": 100,
+      "special_attack": 79,
+      "special_defense": 83,
+      "speed": 78
+    }
+  },
+  {
+    "nat_dex_id": 161,
+    "species": "sentret",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 46,
+      "defense": 34,
+      "special_attack": 35,
+      "special_defense": 45,
+      "speed": 20
+    }
+  },
+  {
+    "nat_dex_id": 162,
+    "species": "furret",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 85,
+      "attack": 76,
+      "defense": 64,
+      "special_attack": 45,
+      "special_defense": 55,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 163,
+    "species": "hoothoot",
+    "types": [
+      "NORMAL",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 30,
+      "defense": 30,
+      "special_attack": 36,
+      "special_defense": 56,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 164,
+    "species": "noctowl",
+    "types": [
+      "NORMAL",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "attack": 50,
+      "defense": 50,
+      "special_attack": 76,
+      "special_defense": 96,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 165,
+    "species": "ledyba",
+    "types": [
+      "BUG",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 20,
+      "defense": 30,
+      "special_attack": 40,
+      "special_defense": 80,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 166,
+    "species": "ledian",
+    "types": [
+      "BUG",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 35,
+      "defense": 50,
+      "special_attack": 55,
+      "special_defense": 110,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 167,
+    "species": "spinarak",
+    "types": [
+      "BUG",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 60,
+      "defense": 40,
+      "special_attack": 40,
+      "special_defense": 40,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 168,
+    "species": "ariados",
+    "types": [
+      "BUG",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 90,
+      "defense": 70,
+      "special_attack": 60,
+      "special_defense": 60,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 169,
+    "species": "crobat",
+    "types": [
+      "POISON",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 85,
+      "attack": 90,
+      "defense": 80,
+      "special_attack": 70,
+      "special_defense": 80,
+      "speed": 130
+    }
+  },
+  {
+    "nat_dex_id": 170,
+    "species": "chinchou",
+    "types": [
+      "WATER",
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 38,
+      "defense": 38,
+      "special_attack": 56,
+      "special_defense": 56,
+      "speed": 67
+    }
+  },
+  {
+    "nat_dex_id": 171,
+    "species": "lanturn",
+    "types": [
+      "WATER",
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 125,
+      "attack": 58,
+      "defense": 58,
+      "special_attack": 76,
+      "special_defense": 76,
+      "speed": 67
+    }
+  },
+  {
+    "nat_dex_id": 172,
+    "species": "pichu",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "attack": 40,
+      "defense": 15,
+      "special_attack": 35,
+      "special_defense": 35,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 173,
+    "species": "cleffa",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 25,
+      "defense": 28,
+      "special_attack": 45,
+      "special_defense": 55,
+      "speed": 15
+    }
+  },
+  {
+    "nat_dex_id": 174,
+    "species": "igglybuff",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 30,
+      "defense": 15,
+      "special_attack": 40,
+      "special_defense": 20,
+      "speed": 15
+    }
+  },
+  {
+    "nat_dex_id": 175,
+    "species": "togepi",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 20,
+      "defense": 65,
+      "special_attack": 40,
+      "special_defense": 65,
+      "speed": 20
+    }
+  },
+  {
+    "nat_dex_id": 176,
+    "species": "togetic",
+    "types": [
+      "NORMAL",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 40,
+      "defense": 85,
+      "special_attack": 80,
+      "special_defense": 105,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 177,
+    "species": "natu",
+    "types": [
+      "PSYCHIC",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 50,
+      "defense": 45,
+      "special_attack": 70,
+      "special_defense": 45,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 178,
+    "species": "xatu",
+    "types": [
+      "PSYCHIC",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 75,
+      "defense": 70,
+      "special_attack": 95,
+      "special_defense": 70,
+      "speed": 95
+    }
+  },
+  {
+    "nat_dex_id": 179,
+    "species": "mareep",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 40,
+      "defense": 40,
+      "special_attack": 65,
+      "special_defense": 45,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 180,
+    "species": "flaaffy",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 55,
+      "defense": 55,
+      "special_attack": 80,
+      "special_defense": 60,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 181,
+    "species": "ampharos",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 75,
+      "defense": 75,
+      "special_attack": 115,
+      "special_defense": 90,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 182,
+    "species": "bellossom",
+    "types": [
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 85,
+      "special_attack": 90,
+      "special_defense": 100,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 183,
+    "species": "marill",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 20,
+      "defense": 50,
+      "special_attack": 20,
+      "special_defense": 50,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 184,
+    "species": "azumarill",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "attack": 50,
+      "defense": 80,
+      "special_attack": 50,
+      "special_defense": 80,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 185,
+    "species": "sudowoodo",
+    "types": [
+      "ROCK"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 100,
+      "defense": 115,
+      "special_attack": 30,
+      "special_defense": 65,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 186,
+    "species": "politoed",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 75,
+      "defense": 75,
+      "special_attack": 90,
+      "special_defense": 100,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 187,
+    "species": "hoppip",
+    "types": [
+      "GRASS",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 35,
+      "defense": 40,
+      "special_attack": 35,
+      "special_defense": 55,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 188,
+    "species": "skiploom",
+    "types": [
+      "GRASS",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 45,
+      "defense": 50,
+      "special_attack": 45,
+      "special_defense": 65,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 189,
+    "species": "jumpluff",
+    "types": [
+      "GRASS",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 55,
+      "defense": 70,
+      "special_attack": 55,
+      "special_defense": 85,
+      "speed": 110
+    }
+  },
+  {
+    "nat_dex_id": 190,
+    "species": "aipom",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 70,
+      "defense": 55,
+      "special_attack": 40,
+      "special_defense": 55,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 191,
+    "species": "sunkern",
+    "types": [
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 30,
+      "defense": 30,
+      "special_attack": 30,
+      "special_defense": 30,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 192,
+    "species": "sunflora",
+    "types": [
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 75,
+      "defense": 55,
+      "special_attack": 105,
+      "special_defense": 85,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 193,
+    "species": "yanma",
+    "types": [
+      "BUG",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 65,
+      "defense": 45,
+      "special_attack": 75,
+      "special_defense": 45,
+      "speed": 95
+    }
+  },
+  {
+    "nat_dex_id": 194,
+    "species": "wooper",
+    "types": [
+      "WATER",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 45,
+      "defense": 45,
+      "special_attack": 25,
+      "special_defense": 25,
+      "speed": 15
+    }
+  },
+  {
+    "nat_dex_id": 195,
+    "species": "quagsire",
+    "types": [
+      "WATER",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 95,
+      "attack": 85,
+      "defense": 85,
+      "special_attack": 65,
+      "special_defense": 65,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 196,
+    "species": "espeon",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 65,
+      "defense": 60,
+      "special_attack": 130,
+      "special_defense": 95,
+      "speed": 110
+    }
+  },
+  {
+    "nat_dex_id": 197,
+    "species": "umbreon",
+    "types": [
+      "DARK"
+    ],
+    "base_stats": {
+      "hp": 95,
+      "attack": 65,
+      "defense": 110,
+      "special_attack": 60,
+      "special_defense": 130,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 198,
+    "species": "murkrow",
+    "types": [
+      "DARK",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 85,
+      "defense": 42,
+      "special_attack": 85,
+      "special_defense": 42,
+      "speed": 91
+    }
+  },
+  {
+    "nat_dex_id": 199,
+    "species": "slowking",
+    "types": [
+      "WATER",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 95,
+      "attack": 75,
+      "defense": 80,
+      "special_attack": 100,
+      "special_defense": 110,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 200,
+    "species": "misdreavus",
+    "types": [
+      "GHOST"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 60,
+      "special_attack": 85,
+      "special_defense": 85,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 201,
+    "species": "unown",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 48,
+      "attack": 72,
+      "defense": 48,
+      "special_attack": 72,
+      "special_defense": 48,
+      "speed": 48
+    }
+  },
+  {
+    "nat_dex_id": 202,
+    "species": "wobbuffet",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 190,
+      "attack": 33,
+      "defense": 58,
+      "special_attack": 33,
+      "special_defense": 58,
+      "speed": 33
+    }
+  },
+  {
+    "nat_dex_id": 203,
+    "species": "girafarig",
+    "types": [
+      "NORMAL",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 80,
+      "defense": 65,
+      "special_attack": 90,
+      "special_defense": 65,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 204,
+    "species": "pineco",
+    "types": [
+      "BUG"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 90,
+      "special_attack": 35,
+      "special_defense": 35,
+      "speed": 15
+    }
+  },
+  {
+    "nat_dex_id": 205,
+    "species": "forretress",
+    "types": [
+      "BUG",
+      "STEEL"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 90,
+      "defense": 140,
+      "special_attack": 60,
+      "special_defense": 60,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 206,
+    "species": "dunsparce",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "attack": 70,
+      "defense": 70,
+      "special_attack": 65,
+      "special_defense": 65,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 207,
+    "species": "gligar",
+    "types": [
+      "GROUND",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 75,
+      "defense": 105,
+      "special_attack": 35,
+      "special_defense": 65,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 208,
+    "species": "steelix",
+    "types": [
+      "STEEL",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 85,
+      "defense": 200,
+      "special_attack": 55,
+      "special_defense": 65,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 209,
+    "species": "snubbull",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 80,
+      "defense": 50,
+      "special_attack": 40,
+      "special_defense": 40,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 210,
+    "species": "granbull",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 120,
+      "defense": 75,
+      "special_attack": 60,
+      "special_defense": 60,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 211,
+    "species": "qwilfish",
+    "types": [
+      "WATER",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 95,
+      "defense": 75,
+      "special_attack": 55,
+      "special_defense": 55,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 212,
+    "species": "scizor",
+    "types": [
+      "BUG",
+      "STEEL"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 130,
+      "defense": 100,
+      "special_attack": 55,
+      "special_defense": 80,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 213,
+    "species": "shuckle",
+    "types": [
+      "BUG",
+      "ROCK"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "attack": 10,
+      "defense": 230,
+      "special_attack": 10,
+      "special_defense": 230,
+      "speed": 5
+    }
+  },
+  {
+    "nat_dex_id": 214,
+    "species": "heracross",
+    "types": [
+      "BUG",
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 125,
+      "defense": 75,
+      "special_attack": 40,
+      "special_defense": 95,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 215,
+    "species": "sneasel",
+    "types": [
+      "DARK",
+      "ICE"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 95,
+      "defense": 55,
+      "special_attack": 35,
+      "special_defense": 75,
+      "speed": 115
+    }
+  },
+  {
+    "nat_dex_id": 216,
+    "species": "teddiursa",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 80,
+      "defense": 50,
+      "special_attack": 50,
+      "special_defense": 50,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 217,
+    "species": "ursaring",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 130,
+      "defense": 75,
+      "special_attack": 75,
+      "special_defense": 75,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 218,
+    "species": "slugma",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 40,
+      "special_attack": 70,
+      "special_defense": 40,
+      "speed": 20
+    }
+  },
+  {
+    "nat_dex_id": 219,
+    "species": "magcargo",
+    "types": [
+      "FIRE",
+      "ROCK"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 120,
+      "special_attack": 80,
+      "special_defense": 80,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 220,
+    "species": "swinub",
+    "types": [
+      "ICE",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 40,
+      "special_attack": 30,
+      "special_defense": 30,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 221,
+    "species": "piloswine",
+    "types": [
+      "ICE",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 80,
+      "special_attack": 60,
+      "special_defense": 60,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 222,
+    "species": "corsola",
+    "types": [
+      "WATER",
+      "ROCK"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 85,
+      "special_attack": 65,
+      "special_defense": 85,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 223,
+    "species": "remoraid",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 65,
+      "defense": 35,
+      "special_attack": 65,
+      "special_defense": 35,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 224,
+    "species": "octillery",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 105,
+      "defense": 75,
+      "special_attack": 105,
+      "special_defense": 75,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 225,
+    "species": "delibird",
+    "types": [
+      "ICE",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 55,
+      "defense": 45,
+      "special_attack": 65,
+      "special_defense": 45,
+      "speed": 75
+    }
+  },
+  {
+    "nat_dex_id": 226,
+    "species": "mantine",
+    "types": [
+      "WATER",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 40,
+      "defense": 70,
+      "special_attack": 80,
+      "special_defense": 140,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 227,
+    "species": "skarmory",
+    "types": [
+      "STEEL",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 80,
+      "defense": 140,
+      "special_attack": 40,
+      "special_defense": 70,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 228,
+    "species": "houndour",
+    "types": [
+      "DARK",
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 60,
+      "defense": 30,
+      "special_attack": 80,
+      "special_defense": 50,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 229,
+    "species": "houndoom",
+    "types": [
+      "DARK",
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 90,
+      "defense": 50,
+      "special_attack": 110,
+      "special_defense": 80,
+      "speed": 95
+    }
+  },
+  {
+    "nat_dex_id": 230,
+    "species": "kingdra",
+    "types": [
+      "WATER",
+      "DRAGON"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 95,
+      "defense": 95,
+      "special_attack": 95,
+      "special_defense": 95,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 231,
+    "species": "phanpy",
+    "types": [
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 60,
+      "defense": 60,
+      "special_attack": 40,
+      "special_defense": 40,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 232,
+    "species": "donphan",
+    "types": [
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 120,
+      "defense": 120,
+      "special_attack": 60,
+      "special_defense": 60,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 233,
+    "species": "porygon2",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 85,
+      "attack": 80,
+      "defense": 90,
+      "special_attack": 105,
+      "special_defense": 95,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 234,
+    "species": "stantler",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 73,
+      "attack": 95,
+      "defense": 62,
+      "special_attack": 85,
+      "special_defense": 65,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 235,
+    "species": "smeargle",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 20,
+      "defense": 35,
+      "special_attack": 20,
+      "special_defense": 45,
+      "speed": 75
+    }
+  },
+  {
+    "nat_dex_id": 236,
+    "species": "tyrogue",
+    "types": [
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 35,
+      "defense": 35,
+      "special_attack": 35,
+      "special_defense": 35,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 237,
+    "species": "hitmontop",
+    "types": [
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 95,
+      "defense": 95,
+      "special_attack": 35,
+      "special_defense": 110,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 238,
+    "species": "smoochum",
+    "types": [
+      "ICE",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 30,
+      "defense": 15,
+      "special_attack": 85,
+      "special_defense": 65,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 239,
+    "species": "elekid",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 63,
+      "defense": 37,
+      "special_attack": 65,
+      "special_defense": 55,
+      "speed": 95
+    }
+  },
+  {
+    "nat_dex_id": 240,
+    "species": "magby",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 75,
+      "defense": 37,
+      "special_attack": 70,
+      "special_defense": 55,
+      "speed": 83
+    }
+  },
+  {
+    "nat_dex_id": 241,
+    "species": "miltank",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 95,
+      "attack": 80,
+      "defense": 105,
+      "special_attack": 40,
+      "special_defense": 70,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 242,
+    "species": "blissey",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 255,
+      "attack": 10,
+      "defense": 10,
+      "special_attack": 75,
+      "special_defense": 135,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 243,
+    "species": "raikou",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 85,
+      "defense": 75,
+      "special_attack": 115,
+      "special_defense": 100,
+      "speed": 115
+    }
+  },
+  {
+    "nat_dex_id": 244,
+    "species": "entei",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 115,
+      "attack": 115,
+      "defense": 85,
+      "special_attack": 90,
+      "special_defense": 75,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 245,
+    "species": "suicune",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "attack": 75,
+      "defense": 115,
+      "special_attack": 90,
+      "special_defense": 115,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 246,
+    "species": "larvitar",
+    "types": [
+      "ROCK",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 64,
+      "defense": 50,
+      "special_attack": 45,
+      "special_defense": 50,
+      "speed": 41
+    }
+  },
+  {
+    "nat_dex_id": 247,
+    "species": "pupitar",
+    "types": [
+      "ROCK",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 84,
+      "defense": 70,
+      "special_attack": 65,
+      "special_defense": 70,
+      "speed": 51
+    }
+  },
+  {
+    "nat_dex_id": 248,
+    "species": "tyranitar",
+    "types": [
+      "ROCK",
+      "DARK"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "attack": 134,
+      "defense": 110,
+      "special_attack": 95,
+      "special_defense": 100,
+      "speed": 61
+    }
+  },
+  {
+    "nat_dex_id": 249,
+    "species": "lugia",
+    "types": [
+      "PSYCHIC",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 106,
+      "attack": 90,
+      "defense": 130,
+      "special_attack": 90,
+      "special_defense": 154,
+      "speed": 110
+    }
+  },
+  {
+    "nat_dex_id": 250,
+    "species": "ho_oh",
+    "types": [
+      "FIRE",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 106,
+      "attack": 130,
+      "defense": 90,
+      "special_attack": 110,
+      "special_defense": 154,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 251,
+    "species": "celebi",
+    "types": [
+      "PSYCHIC",
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 100,
+      "special_attack": 100,
+      "special_defense": 100,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 252,
+    "species": "treecko",
+    "types": [
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 35,
+      "special_attack": 65,
+      "special_defense": 55,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 253,
+    "species": "grovyle",
+    "types": [
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 45,
+      "special_attack": 85,
+      "special_defense": 65,
+      "speed": 95
+    }
+  },
+  {
+    "nat_dex_id": 254,
+    "species": "sceptile",
+    "types": [
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 65,
+      "special_attack": 105,
+      "special_defense": 85,
+      "speed": 120
+    }
+  },
+  {
+    "nat_dex_id": 255,
+    "species": "torchic",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 60,
+      "defense": 40,
+      "special_attack": 70,
+      "special_defense": 50,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 256,
+    "species": "combusken",
+    "types": [
+      "FIRE",
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 85,
+      "defense": 60,
+      "special_attack": 85,
+      "special_defense": 60,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 257,
+    "species": "blaziken",
+    "types": [
+      "FIRE",
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 70,
+      "special_attack": 110,
+      "special_defense": 70,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 258,
+    "species": "mudkip",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 70,
+      "defense": 50,
+      "special_attack": 50,
+      "special_defense": 50,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 259,
+    "species": "marshtomp",
+    "types": [
+      "WATER",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 70,
+      "special_attack": 60,
+      "special_defense": 70,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 260,
+    "species": "swampert",
+    "types": [
+      "WATER",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "attack": 110,
+      "defense": 90,
+      "special_attack": 85,
+      "special_defense": 90,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 261,
+    "species": "poochyena",
+    "types": [
+      "DARK"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 55,
+      "defense": 35,
+      "special_attack": 30,
+      "special_defense": 30,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 262,
+    "species": "mightyena",
+    "types": [
+      "DARK"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 90,
+      "defense": 70,
+      "special_attack": 60,
+      "special_defense": 60,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 263,
+    "species": "zigzagoon",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 38,
+      "attack": 30,
+      "defense": 41,
+      "special_attack": 30,
+      "special_defense": 41,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 264,
+    "species": "linoone",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 78,
+      "attack": 70,
+      "defense": 61,
+      "special_attack": 50,
+      "special_defense": 61,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 265,
+    "species": "wurmple",
+    "types": [
+      "BUG"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 45,
+      "defense": 35,
+      "special_attack": 20,
+      "special_defense": 30,
+      "speed": 20
+    }
+  },
+  {
+    "nat_dex_id": 266,
+    "species": "silcoon",
+    "types": [
+      "BUG"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 35,
+      "defense": 55,
+      "special_attack": 25,
+      "special_defense": 25,
+      "speed": 15
+    }
+  },
+  {
+    "nat_dex_id": 267,
+    "species": "beautifly",
+    "types": [
+      "BUG",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 70,
+      "defense": 50,
+      "special_attack": 90,
+      "special_defense": 50,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 268,
+    "species": "cascoon",
+    "types": [
+      "BUG"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 35,
+      "defense": 55,
+      "special_attack": 25,
+      "special_defense": 25,
+      "speed": 15
+    }
+  },
+  {
+    "nat_dex_id": 269,
+    "species": "dustox",
+    "types": [
+      "BUG",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 70,
+      "special_attack": 50,
+      "special_defense": 90,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 270,
+    "species": "lotad",
+    "types": [
+      "WATER",
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 30,
+      "special_attack": 40,
+      "special_defense": 50,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 271,
+    "species": "lombre",
+    "types": [
+      "WATER",
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 50,
+      "special_attack": 60,
+      "special_defense": 70,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 272,
+    "species": "ludicolo",
+    "types": [
+      "WATER",
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 70,
+      "defense": 70,
+      "special_attack": 90,
+      "special_defense": 100,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 273,
+    "species": "seedot",
+    "types": [
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 50,
+      "special_attack": 30,
+      "special_defense": 30,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 274,
+    "species": "nuzleaf",
+    "types": [
+      "GRASS",
+      "DARK"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 70,
+      "defense": 40,
+      "special_attack": 60,
+      "special_defense": 40,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 275,
+    "species": "shiftry",
+    "types": [
+      "GRASS",
+      "DARK"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 100,
+      "defense": 60,
+      "special_attack": 90,
+      "special_defense": 60,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 276,
+    "species": "taillow",
+    "types": [
+      "NORMAL",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 55,
+      "defense": 30,
+      "special_attack": 30,
+      "special_defense": 30,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 277,
+    "species": "swellow",
+    "types": [
+      "NORMAL",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 85,
+      "defense": 60,
+      "special_attack": 50,
+      "special_defense": 50,
+      "speed": 125
+    }
+  },
+  {
+    "nat_dex_id": 278,
+    "species": "wingull",
+    "types": [
+      "WATER",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 30,
+      "special_attack": 55,
+      "special_defense": 30,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 279,
+    "species": "pelipper",
+    "types": [
+      "WATER",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 100,
+      "special_attack": 85,
+      "special_defense": 70,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 280,
+    "species": "ralts",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 28,
+      "attack": 25,
+      "defense": 25,
+      "special_attack": 45,
+      "special_defense": 35,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 281,
+    "species": "kirlia",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 38,
+      "attack": 35,
+      "defense": 35,
+      "special_attack": 65,
+      "special_defense": 55,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 282,
+    "species": "gardevoir",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 68,
+      "attack": 65,
+      "defense": 65,
+      "special_attack": 125,
+      "special_defense": 115,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 283,
+    "species": "surskit",
+    "types": [
+      "BUG",
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 32,
+      "special_attack": 50,
+      "special_defense": 52,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 284,
+    "species": "masquerain",
+    "types": [
+      "BUG",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 60,
+      "defense": 62,
+      "special_attack": 80,
+      "special_defense": 82,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 285,
+    "species": "shroomish",
+    "types": [
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 40,
+      "defense": 60,
+      "special_attack": 40,
+      "special_defense": 60,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 286,
+    "species": "breloom",
+    "types": [
+      "GRASS",
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 130,
+      "defense": 80,
+      "special_attack": 60,
+      "special_defense": 60,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 287,
+    "species": "slakoth",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 60,
+      "special_attack": 35,
+      "special_defense": 35,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 288,
+    "species": "vigoroth",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 80,
+      "defense": 80,
+      "special_attack": 55,
+      "special_defense": 55,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 289,
+    "species": "slaking",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 150,
+      "attack": 160,
+      "defense": 100,
+      "special_attack": 95,
+      "special_defense": 65,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 290,
+    "species": "nincada",
+    "types": [
+      "BUG",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 31,
+      "attack": 45,
+      "defense": 90,
+      "special_attack": 30,
+      "special_defense": 30,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 291,
+    "species": "ninjask",
+    "types": [
+      "BUG",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 61,
+      "attack": 90,
+      "defense": 45,
+      "special_attack": 50,
+      "special_defense": 50,
+      "speed": 160
+    }
+  },
+  {
+    "nat_dex_id": 292,
+    "species": "shedinja",
+    "types": [
+      "BUG",
+      "GHOST"
+    ],
+    "base_stats": {
+      "hp": 1,
+      "attack": 90,
+      "defense": 45,
+      "special_attack": 30,
+      "special_defense": 30,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 293,
+    "species": "whismur",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 64,
+      "attack": 51,
+      "defense": 23,
+      "special_attack": 51,
+      "special_defense": 23,
+      "speed": 28
+    }
+  },
+  {
+    "nat_dex_id": 294,
+    "species": "loudred",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 84,
+      "attack": 71,
+      "defense": 43,
+      "special_attack": 71,
+      "special_defense": 43,
+      "speed": 48
+    }
+  },
+  {
+    "nat_dex_id": 295,
+    "species": "exploud",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 104,
+      "attack": 91,
+      "defense": 63,
+      "special_attack": 91,
+      "special_defense": 63,
+      "speed": 68
+    }
+  },
+  {
+    "nat_dex_id": 296,
+    "species": "makuhita",
+    "types": [
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 72,
+      "attack": 60,
+      "defense": 30,
+      "special_attack": 20,
+      "special_defense": 30,
+      "speed": 25
+    }
+  },
+  {
+    "nat_dex_id": 297,
+    "species": "hariyama",
+    "types": [
+      "FIGHTING"
+    ],
+    "base_stats": {
+      "hp": 144,
+      "attack": 120,
+      "defense": 60,
+      "special_attack": 40,
+      "special_defense": 60,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 298,
+    "species": "azurill",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 20,
+      "defense": 40,
+      "special_attack": 20,
+      "special_defense": 40,
+      "speed": 20
+    }
+  },
+  {
+    "nat_dex_id": 299,
+    "species": "nosepass",
+    "types": [
+      "ROCK"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 45,
+      "defense": 135,
+      "special_attack": 45,
+      "special_defense": 90,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 300,
+    "species": "skitty",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 45,
+      "defense": 45,
+      "special_attack": 35,
+      "special_defense": 35,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 301,
+    "species": "delcatty",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 65,
+      "defense": 65,
+      "special_attack": 55,
+      "special_defense": 55,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 302,
+    "species": "sableye",
+    "types": [
+      "DARK",
+      "GHOST"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 75,
+      "special_attack": 65,
+      "special_defense": 65,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 303,
+    "species": "mawile",
+    "types": [
+      "STEEL"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 85,
+      "defense": 85,
+      "special_attack": 55,
+      "special_defense": 55,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 304,
+    "species": "aron",
+    "types": [
+      "STEEL",
+      "ROCK"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 70,
+      "defense": 100,
+      "special_attack": 40,
+      "special_defense": 40,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 305,
+    "species": "lairon",
+    "types": [
+      "STEEL",
+      "ROCK"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 90,
+      "defense": 140,
+      "special_attack": 50,
+      "special_defense": 50,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 306,
+    "species": "aggron",
+    "types": [
+      "STEEL",
+      "ROCK"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 180,
+      "special_attack": 60,
+      "special_defense": 60,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 307,
+    "species": "meditite",
+    "types": [
+      "FIGHTING",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "attack": 40,
+      "defense": 55,
+      "special_attack": 40,
+      "special_defense": 55,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 308,
+    "species": "medicham",
+    "types": [
+      "FIGHTING",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 75,
+      "special_attack": 60,
+      "special_defense": 75,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 309,
+    "species": "electrike",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 40,
+      "special_attack": 65,
+      "special_defense": 40,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 310,
+    "species": "manectric",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 75,
+      "defense": 60,
+      "special_attack": 105,
+      "special_defense": 60,
+      "speed": 105
+    }
+  },
+  {
+    "nat_dex_id": 311,
+    "species": "plusle",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 40,
+      "special_attack": 85,
+      "special_defense": 75,
+      "speed": 95
+    }
+  },
+  {
+    "nat_dex_id": 312,
+    "species": "minun",
+    "types": [
+      "ELECTRIC"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 40,
+      "defense": 50,
+      "special_attack": 75,
+      "special_defense": 85,
+      "speed": 95
+    }
+  },
+  {
+    "nat_dex_id": 313,
+    "species": "volbeat",
+    "types": [
+      "BUG"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 73,
+      "defense": 55,
+      "special_attack": 47,
+      "special_defense": 75,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 314,
+    "species": "illumise",
+    "types": [
+      "BUG"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 47,
+      "defense": 55,
+      "special_attack": 73,
+      "special_defense": 75,
+      "speed": 85
+    }
+  },
+  {
+    "nat_dex_id": 315,
+    "species": "roselia",
+    "types": [
+      "GRASS",
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 60,
+      "defense": 45,
+      "special_attack": 100,
+      "special_defense": 80,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 316,
+    "species": "gulpin",
+    "types": [
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 43,
+      "defense": 53,
+      "special_attack": 43,
+      "special_defense": 53,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 317,
+    "species": "swalot",
+    "types": [
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "attack": 73,
+      "defense": 83,
+      "special_attack": 73,
+      "special_defense": 83,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 318,
+    "species": "carvanha",
+    "types": [
+      "WATER",
+      "DARK"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 90,
+      "defense": 20,
+      "special_attack": 65,
+      "special_defense": 20,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 319,
+    "species": "sharpedo",
+    "types": [
+      "WATER",
+      "DARK"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 120,
+      "defense": 40,
+      "special_attack": 95,
+      "special_defense": 40,
+      "speed": 95
+    }
+  },
+  {
+    "nat_dex_id": 320,
+    "species": "wailmer",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 130,
+      "attack": 70,
+      "defense": 35,
+      "special_attack": 70,
+      "special_defense": 35,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 321,
+    "species": "wailord",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 170,
+      "attack": 90,
+      "defense": 45,
+      "special_attack": 90,
+      "special_defense": 45,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 322,
+    "species": "numel",
+    "types": [
+      "FIRE",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 40,
+      "special_attack": 65,
+      "special_defense": 45,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 323,
+    "species": "camerupt",
+    "types": [
+      "FIRE",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 100,
+      "defense": 70,
+      "special_attack": 105,
+      "special_defense": 75,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 324,
+    "species": "torkoal",
+    "types": [
+      "FIRE"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 140,
+      "special_attack": 85,
+      "special_defense": 70,
+      "speed": 20
+    }
+  },
+  {
+    "nat_dex_id": 325,
+    "species": "spoink",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 25,
+      "defense": 35,
+      "special_attack": 70,
+      "special_defense": 80,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 326,
+    "species": "grumpig",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 45,
+      "defense": 65,
+      "special_attack": 90,
+      "special_defense": 110,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 327,
+    "species": "spinda",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 60,
+      "special_attack": 60,
+      "special_defense": 60,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 328,
+    "species": "trapinch",
+    "types": [
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 100,
+      "defense": 45,
+      "special_attack": 45,
+      "special_defense": 45,
+      "speed": 10
+    }
+  },
+  {
+    "nat_dex_id": 329,
+    "species": "vibrava",
+    "types": [
+      "GROUND",
+      "DRAGON"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 70,
+      "defense": 50,
+      "special_attack": 50,
+      "special_defense": 50,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 330,
+    "species": "flygon",
+    "types": [
+      "GROUND",
+      "DRAGON"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 80,
+      "special_attack": 80,
+      "special_defense": 80,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 331,
+    "species": "cacnea",
+    "types": [
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 85,
+      "defense": 40,
+      "special_attack": 85,
+      "special_defense": 40,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 332,
+    "species": "cacturne",
+    "types": [
+      "GRASS",
+      "DARK"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 115,
+      "defense": 60,
+      "special_attack": 115,
+      "special_defense": 60,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 333,
+    "species": "swablu",
+    "types": [
+      "NORMAL",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 40,
+      "defense": 60,
+      "special_attack": 40,
+      "special_defense": 75,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 334,
+    "species": "altaria",
+    "types": [
+      "DRAGON",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 70,
+      "defense": 90,
+      "special_attack": 70,
+      "special_defense": 105,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 335,
+    "species": "zangoose",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 73,
+      "attack": 115,
+      "defense": 60,
+      "special_attack": 60,
+      "special_defense": 60,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 336,
+    "species": "seviper",
+    "types": [
+      "POISON"
+    ],
+    "base_stats": {
+      "hp": 73,
+      "attack": 100,
+      "defense": 60,
+      "special_attack": 100,
+      "special_defense": 60,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 337,
+    "species": "lunatone",
+    "types": [
+      "ROCK",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 55,
+      "defense": 65,
+      "special_attack": 95,
+      "special_defense": 85,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 338,
+    "species": "solrock",
+    "types": [
+      "ROCK",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 95,
+      "defense": 85,
+      "special_attack": 55,
+      "special_defense": 65,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 339,
+    "species": "barboach",
+    "types": [
+      "WATER",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 48,
+      "defense": 43,
+      "special_attack": 46,
+      "special_defense": 41,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 340,
+    "species": "whiscash",
+    "types": [
+      "WATER",
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 110,
+      "attack": 78,
+      "defense": 73,
+      "special_attack": 76,
+      "special_defense": 71,
+      "speed": 60
+    }
+  },
+  {
+    "nat_dex_id": 341,
+    "species": "corphish",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 43,
+      "attack": 80,
+      "defense": 65,
+      "special_attack": 50,
+      "special_defense": 35,
+      "speed": 35
+    }
+  },
+  {
+    "nat_dex_id": 342,
+    "species": "crawdaunt",
+    "types": [
+      "WATER",
+      "DARK"
+    ],
+    "base_stats": {
+      "hp": 63,
+      "attack": 120,
+      "defense": 85,
+      "special_attack": 90,
+      "special_defense": 55,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 343,
+    "species": "baltoy",
+    "types": [
+      "GROUND",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 55,
+      "special_attack": 40,
+      "special_defense": 70,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 344,
+    "species": "claydol",
+    "types": [
+      "GROUND",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 70,
+      "defense": 105,
+      "special_attack": 70,
+      "special_defense": 120,
+      "speed": 75
+    }
+  },
+  {
+    "nat_dex_id": 345,
+    "species": "lileep",
+    "types": [
+      "ROCK",
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 66,
+      "attack": 41,
+      "defense": 77,
+      "special_attack": 61,
+      "special_defense": 87,
+      "speed": 23
+    }
+  },
+  {
+    "nat_dex_id": 346,
+    "species": "cradily",
+    "types": [
+      "ROCK",
+      "GRASS"
+    ],
+    "base_stats": {
+      "hp": 86,
+      "attack": 81,
+      "defense": 97,
+      "special_attack": 81,
+      "special_defense": 107,
+      "speed": 43
+    }
+  },
+  {
+    "nat_dex_id": 347,
+    "species": "anorith",
+    "types": [
+      "ROCK",
+      "BUG"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 95,
+      "defense": 50,
+      "special_attack": 40,
+      "special_defense": 50,
+      "speed": 75
+    }
+  },
+  {
+    "nat_dex_id": 348,
+    "species": "armaldo",
+    "types": [
+      "ROCK",
+      "BUG"
+    ],
+    "base_stats": {
+      "hp": 75,
+      "attack": 125,
+      "defense": 100,
+      "special_attack": 70,
+      "special_defense": 80,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 349,
+    "species": "feebas",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "attack": 15,
+      "defense": 20,
+      "special_attack": 10,
+      "special_defense": 55,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 350,
+    "species": "milotic",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 95,
+      "attack": 60,
+      "defense": 79,
+      "special_attack": 100,
+      "special_defense": 125,
+      "speed": 81
+    }
+  },
+  {
+    "nat_dex_id": 351,
+    "species": "castform",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 70,
+      "defense": 70,
+      "special_attack": 70,
+      "special_defense": 70,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 352,
+    "species": "kecleon",
+    "types": [
+      "NORMAL"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 90,
+      "defense": 70,
+      "special_attack": 60,
+      "special_defense": 120,
+      "speed": 40
+    }
+  },
+  {
+    "nat_dex_id": 353,
+    "species": "shuppet",
+    "types": [
+      "GHOST"
+    ],
+    "base_stats": {
+      "hp": 44,
+      "attack": 75,
+      "defense": 35,
+      "special_attack": 63,
+      "special_defense": 33,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 354,
+    "species": "banette",
+    "types": [
+      "GHOST"
+    ],
+    "base_stats": {
+      "hp": 64,
+      "attack": 115,
+      "defense": 65,
+      "special_attack": 83,
+      "special_defense": 63,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 355,
+    "species": "duskull",
+    "types": [
+      "GHOST"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "attack": 40,
+      "defense": 90,
+      "special_attack": 30,
+      "special_defense": 90,
+      "speed": 25
+    }
+  },
+  {
+    "nat_dex_id": 356,
+    "species": "dusclops",
+    "types": [
+      "GHOST"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 70,
+      "defense": 130,
+      "special_attack": 60,
+      "special_defense": 130,
+      "speed": 25
+    }
+  },
+  {
+    "nat_dex_id": 357,
+    "species": "tropius",
+    "types": [
+      "GRASS",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 99,
+      "attack": 68,
+      "defense": 83,
+      "special_attack": 72,
+      "special_defense": 87,
+      "speed": 51
+    }
+  },
+  {
+    "nat_dex_id": 358,
+    "species": "chimecho",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 50,
+      "defense": 70,
+      "special_attack": 95,
+      "special_defense": 80,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 359,
+    "species": "absol",
+    "types": [
+      "DARK"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 130,
+      "defense": 60,
+      "special_attack": 75,
+      "special_defense": 60,
+      "speed": 75
+    }
+  },
+  {
+    "nat_dex_id": 360,
+    "species": "wynaut",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 95,
+      "attack": 23,
+      "defense": 48,
+      "special_attack": 23,
+      "special_defense": 48,
+      "speed": 23
+    }
+  },
+  {
+    "nat_dex_id": 361,
+    "species": "snorunt",
+    "types": [
+      "ICE"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 50,
+      "special_attack": 50,
+      "special_defense": 50,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 362,
+    "species": "glalie",
+    "types": [
+      "ICE"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 80,
+      "defense": 80,
+      "special_attack": 80,
+      "special_defense": 80,
+      "speed": 80
+    }
+  },
+  {
+    "nat_dex_id": 363,
+    "species": "spheal",
+    "types": [
+      "ICE",
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "attack": 40,
+      "defense": 50,
+      "special_attack": 55,
+      "special_defense": 50,
+      "speed": 25
+    }
+  },
+  {
+    "nat_dex_id": 364,
+    "species": "sealeo",
+    "types": [
+      "ICE",
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 90,
+      "attack": 60,
+      "defense": 70,
+      "special_attack": 75,
+      "special_defense": 70,
+      "speed": 45
+    }
+  },
+  {
+    "nat_dex_id": 365,
+    "species": "walrein",
+    "types": [
+      "ICE",
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 110,
+      "attack": 80,
+      "defense": 90,
+      "special_attack": 95,
+      "special_defense": 90,
+      "speed": 65
+    }
+  },
+  {
+    "nat_dex_id": 366,
+    "species": "clamperl",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 35,
+      "attack": 64,
+      "defense": 85,
+      "special_attack": 74,
+      "special_defense": 55,
+      "speed": 32
+    }
+  },
+  {
+    "nat_dex_id": 367,
+    "species": "huntail",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 104,
+      "defense": 105,
+      "special_attack": 94,
+      "special_defense": 75,
+      "speed": 52
+    }
+  },
+  {
+    "nat_dex_id": 368,
+    "species": "gorebyss",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 55,
+      "attack": 84,
+      "defense": 105,
+      "special_attack": 114,
+      "special_defense": 75,
+      "speed": 52
+    }
+  },
+  {
+    "nat_dex_id": 369,
+    "species": "relicanth",
+    "types": [
+      "WATER",
+      "ROCK"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "attack": 90,
+      "defense": 130,
+      "special_attack": 45,
+      "special_defense": 65,
+      "speed": 55
+    }
+  },
+  {
+    "nat_dex_id": 370,
+    "species": "luvdisc",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 43,
+      "attack": 30,
+      "defense": 55,
+      "special_attack": 40,
+      "special_defense": 65,
+      "speed": 97
+    }
+  },
+  {
+    "nat_dex_id": 371,
+    "species": "bagon",
+    "types": [
+      "DRAGON"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "attack": 75,
+      "defense": 60,
+      "special_attack": 40,
+      "special_defense": 30,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 372,
+    "species": "shelgon",
+    "types": [
+      "DRAGON"
+    ],
+    "base_stats": {
+      "hp": 65,
+      "attack": 95,
+      "defense": 100,
+      "special_attack": 60,
+      "special_defense": 50,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 373,
+    "species": "salamence",
+    "types": [
+      "DRAGON",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 95,
+      "attack": 135,
+      "defense": 80,
+      "special_attack": 110,
+      "special_defense": 80,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 374,
+    "species": "beldum",
+    "types": [
+      "STEEL",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 40,
+      "attack": 55,
+      "defense": 80,
+      "special_attack": 35,
+      "special_defense": 60,
+      "speed": 30
+    }
+  },
+  {
+    "nat_dex_id": 375,
+    "species": "metang",
+    "types": [
+      "STEEL",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 75,
+      "defense": 100,
+      "special_attack": 55,
+      "special_defense": 80,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 376,
+    "species": "metagross",
+    "types": [
+      "STEEL",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 135,
+      "defense": 130,
+      "special_attack": 95,
+      "special_defense": 90,
+      "speed": 70
+    }
+  },
+  {
+    "nat_dex_id": 377,
+    "species": "regirock",
+    "types": [
+      "ROCK"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 200,
+      "special_attack": 50,
+      "special_defense": 100,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 378,
+    "species": "regice",
+    "types": [
+      "ICE"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 50,
+      "defense": 100,
+      "special_attack": 100,
+      "special_defense": 200,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 379,
+    "species": "registeel",
+    "types": [
+      "STEEL"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 75,
+      "defense": 150,
+      "special_attack": 75,
+      "special_defense": 150,
+      "speed": 50
+    }
+  },
+  {
+    "nat_dex_id": 380,
+    "species": "latias",
+    "types": [
+      "DRAGON",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 80,
+      "defense": 90,
+      "special_attack": 110,
+      "special_defense": 130,
+      "speed": 110
+    }
+  },
+  {
+    "nat_dex_id": 381,
+    "species": "latios",
+    "types": [
+      "DRAGON",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 90,
+      "defense": 80,
+      "special_attack": 130,
+      "special_defense": 110,
+      "speed": 110
+    }
+  },
+  {
+    "nat_dex_id": 382,
+    "species": "kyogre",
+    "types": [
+      "WATER"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 90,
+      "special_attack": 150,
+      "special_defense": 140,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 383,
+    "species": "groudon",
+    "types": [
+      "GROUND"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "attack": 150,
+      "defense": 140,
+      "special_attack": 100,
+      "special_defense": 90,
+      "speed": 90
+    }
+  },
+  {
+    "nat_dex_id": 384,
+    "species": "rayquaza",
+    "types": [
+      "DRAGON",
+      "FLYING"
+    ],
+    "base_stats": {
+      "hp": 105,
+      "attack": 150,
+      "defense": 90,
+      "special_attack": 150,
+      "special_defense": 90,
+      "speed": 95
+    }
+  },
+  {
+    "nat_dex_id": 385,
+    "species": "jirachi",
+    "types": [
+      "STEEL",
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 100,
+      "special_attack": 100,
+      "special_defense": 100,
+      "speed": 100
+    }
+  },
+  {
+    "nat_dex_id": 386,
+    "species": "deoxys",
+    "types": [
+      "PSYCHIC"
+    ],
+    "base_stats": {
+      "hp": 50,
+      "attack": 150,
+      "defense": 50,
+      "special_attack": 150,
+      "special_defense": 50,
+      "speed": 150
+    }
+  }
+]

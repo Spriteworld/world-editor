@@ -1,0 +1,6172 @@
+{
+  "BULBASAUR": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      7,
+      "leech seed"
+    ],
+    [
+      13,
+      "vine whip"
+    ],
+    [
+      20,
+      "poison powder"
+    ],
+    [
+      22,
+      "razor leaf"
+    ],
+    [
+      29,
+      "growth"
+    ],
+    [
+      38,
+      "sleep powder"
+    ],
+    [
+      46,
+      "solar beam"
+    ]
+  ],
+  "IVYSAUR": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "leech seed"
+    ],
+    [
+      13,
+      "vine whip"
+    ],
+    [
+      20,
+      "poison powder"
+    ],
+    [
+      22,
+      "razor leaf"
+    ],
+    [
+      29,
+      "growth"
+    ],
+    [
+      38,
+      "sleep powder"
+    ],
+    [
+      46,
+      "solar beam"
+    ]
+  ],
+  "VENUSAUR": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "leech seed"
+    ],
+    [
+      1,
+      "vine whip"
+    ],
+    [
+      22,
+      "razor leaf"
+    ],
+    [
+      29,
+      "growth"
+    ],
+    [
+      38,
+      "sleep powder"
+    ],
+    [
+      46,
+      "solar beam"
+    ]
+  ],
+  "CHARMANDER": [
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      7,
+      "ember"
+    ],
+    [
+      13,
+      "metal claw"
+    ],
+    [
+      19,
+      "smokescreen"
+    ],
+    [
+      25,
+      "dragon rage"
+    ],
+    [
+      31,
+      "scary face"
+    ],
+    [
+      37,
+      "flamethrower"
+    ],
+    [
+      43,
+      "slash"
+    ]
+  ],
+  "CHARMELEON": [
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "ember"
+    ],
+    [
+      1,
+      "metal claw"
+    ],
+    [
+      17,
+      "smokescreen"
+    ],
+    [
+      23,
+      "dragon rage"
+    ],
+    [
+      29,
+      "scary face"
+    ],
+    [
+      35,
+      "flamethrower"
+    ],
+    [
+      41,
+      "slash"
+    ],
+    [
+      47,
+      "dragon claw"
+    ]
+  ],
+  "CHARIZARD": [
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "ember"
+    ],
+    [
+      1,
+      "metal claw"
+    ],
+    [
+      1,
+      "smokescreen"
+    ],
+    [
+      36,
+      "scary face"
+    ],
+    [
+      44,
+      "slash"
+    ],
+    [
+      54,
+      "dragon claw"
+    ],
+    [
+      61,
+      "fire spin"
+    ]
+  ],
+  "SQUIRTLE": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      7,
+      "bubble"
+    ],
+    [
+      13,
+      "withdraw"
+    ],
+    [
+      20,
+      "water gun"
+    ],
+    [
+      27,
+      "bite"
+    ],
+    [
+      34,
+      "rapid spin"
+    ],
+    [
+      41,
+      "protect"
+    ],
+    [
+      48,
+      "rain dance"
+    ],
+    [
+      55,
+      "skull bash"
+    ]
+  ],
+  "WARTORTLE": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "bubble"
+    ],
+    [
+      13,
+      "withdraw"
+    ],
+    [
+      20,
+      "water gun"
+    ],
+    [
+      27,
+      "bite"
+    ],
+    [
+      34,
+      "rapid spin"
+    ],
+    [
+      41,
+      "protect"
+    ],
+    [
+      48,
+      "rain dance"
+    ],
+    [
+      55,
+      "skull bash"
+    ]
+  ],
+  "BLASTOISE": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "bubble"
+    ],
+    [
+      1,
+      "withdraw"
+    ],
+    [
+      1,
+      "water gun"
+    ],
+    [
+      36,
+      "bite"
+    ],
+    [
+      46,
+      "protect"
+    ],
+    [
+      52,
+      "rain dance"
+    ],
+    [
+      58,
+      "skull bash"
+    ],
+    [
+      68,
+      "hydro pump"
+    ]
+  ],
+  "CATERPIE": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "string shot"
+    ]
+  ],
+  "METAPOD": [
+    [
+      1,
+      "harden"
+    ]
+  ],
+  "BUTTERFREE": [
+    [
+      1,
+      "confusion"
+    ],
+    [
+      12,
+      "poison powder"
+    ],
+    [
+      15,
+      "stun spore"
+    ],
+    [
+      16,
+      "sleep powder"
+    ],
+    [
+      19,
+      "supersonic"
+    ],
+    [
+      23,
+      "whirlwind"
+    ],
+    [
+      28,
+      "psybeam"
+    ],
+    [
+      34,
+      "silver wind"
+    ]
+  ],
+  "WEEDLE": [
+    [
+      1,
+      "poison sting"
+    ],
+    [
+      1,
+      "string shot"
+    ]
+  ],
+  "KAKUNA": [
+    [
+      1,
+      "harden"
+    ]
+  ],
+  "BEEDRILL": [
+    [
+      1,
+      "fury attack"
+    ],
+    [
+      20,
+      "twineedle"
+    ],
+    [
+      25,
+      "pin missile"
+    ],
+    [
+      30,
+      "agility"
+    ],
+    [
+      35,
+      "focus energy"
+    ],
+    [
+      40,
+      "rage"
+    ]
+  ],
+  "PIDGEY": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "sand attack"
+    ],
+    [
+      9,
+      "gust"
+    ],
+    [
+      14,
+      "quick attack"
+    ],
+    [
+      20,
+      "whirlwind"
+    ],
+    [
+      25,
+      "wing attack"
+    ],
+    [
+      31,
+      "agility"
+    ],
+    [
+      38,
+      "mirror move"
+    ]
+  ],
+  "PIDGEOTTO": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "sand attack"
+    ],
+    [
+      1,
+      "gust"
+    ],
+    [
+      9,
+      "quick attack"
+    ],
+    [
+      20,
+      "whirlwind"
+    ],
+    [
+      27,
+      "wing attack"
+    ],
+    [
+      34,
+      "agility"
+    ],
+    [
+      42,
+      "mirror move"
+    ]
+  ],
+  "PIDGEOT": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "sand attack"
+    ],
+    [
+      1,
+      "gust"
+    ],
+    [
+      1,
+      "quick attack"
+    ],
+    [
+      1,
+      "whirlwind"
+    ],
+    [
+      38,
+      "wing attack"
+    ],
+    [
+      44,
+      "agility"
+    ],
+    [
+      54,
+      "mirror move"
+    ]
+  ],
+  "RATTATA": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      7,
+      "quick attack"
+    ],
+    [
+      13,
+      "hyper fang"
+    ],
+    [
+      20,
+      "focus energy"
+    ],
+    [
+      27,
+      "super fang"
+    ],
+    [
+      34,
+      "screech"
+    ]
+  ],
+  "RATICATE": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "quick attack"
+    ],
+    [
+      1,
+      "hyper fang"
+    ],
+    [
+      21,
+      "scary face"
+    ],
+    [
+      28,
+      "super fang"
+    ],
+    [
+      35,
+      "screech"
+    ],
+    [
+      42,
+      "hyper beam"
+    ]
+  ],
+  "SPEAROW": [
+    [
+      1,
+      "peck"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      9,
+      "leer"
+    ],
+    [
+      15,
+      "fury attack"
+    ],
+    [
+      22,
+      "mirror move"
+    ],
+    [
+      29,
+      "drill peck"
+    ],
+    [
+      36,
+      "agility"
+    ]
+  ],
+  "FEAROW": [
+    [
+      1,
+      "peck"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "fury attack"
+    ],
+    [
+      25,
+      "mirror move"
+    ],
+    [
+      34,
+      "drill peck"
+    ],
+    [
+      43,
+      "agility"
+    ]
+  ],
+  "EKANS": [
+    [
+      1,
+      "wrap"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      9,
+      "poison sting"
+    ],
+    [
+      15,
+      "bite"
+    ],
+    [
+      23,
+      "glare"
+    ],
+    [
+      30,
+      "screech"
+    ],
+    [
+      38,
+      "acid"
+    ]
+  ],
+  "ARBOK": [
+    [
+      1,
+      "wrap"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "poison sting"
+    ],
+    [
+      1,
+      "bite"
+    ],
+    [
+      22,
+      "glare"
+    ],
+    [
+      27,
+      "screech"
+    ],
+    [
+      36,
+      "acid"
+    ],
+    [
+      40,
+      "earthquake"
+    ]
+  ],
+  "PIKACHU": [
+    [
+      1,
+      "thunder shock"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      6,
+      "tail whip"
+    ],
+    [
+      8,
+      "thunder wave"
+    ],
+    [
+      11,
+      "quick attack"
+    ],
+    [
+      15,
+      "double team"
+    ],
+    [
+      20,
+      "slam"
+    ],
+    [
+      26,
+      "thunderbolt"
+    ],
+    [
+      33,
+      "agility"
+    ],
+    [
+      41,
+      "thunder"
+    ],
+    [
+      50,
+      "light screen"
+    ]
+  ],
+  "RAICHU": [
+    [
+      1,
+      "thunder shock"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "thunder wave"
+    ],
+    [
+      1,
+      "quick attack"
+    ],
+    [
+      1,
+      "double team"
+    ],
+    [
+      26,
+      "slam"
+    ],
+    [
+      26,
+      "thunderbolt"
+    ],
+    [
+      33,
+      "agility"
+    ],
+    [
+      41,
+      "thunder"
+    ],
+    [
+      50,
+      "light screen"
+    ]
+  ],
+  "SANDSHREW": [
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "defense curl"
+    ],
+    [
+      11,
+      "sand attack"
+    ],
+    [
+      17,
+      "poison sting"
+    ],
+    [
+      23,
+      "slash"
+    ],
+    [
+      31,
+      "swift"
+    ],
+    [
+      38,
+      "fury swipes"
+    ],
+    [
+      45,
+      "sand tomb"
+    ]
+  ],
+  "SANDSLASH": [
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "defense curl"
+    ],
+    [
+      1,
+      "sand attack"
+    ],
+    [
+      1,
+      "poison sting"
+    ],
+    [
+      27,
+      "slash"
+    ],
+    [
+      36,
+      "swift"
+    ],
+    [
+      43,
+      "fury swipes"
+    ],
+    [
+      52,
+      "sand tomb"
+    ]
+  ],
+  "NIDORAN_F": [
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "scratch"
+    ],
+    [
+      8,
+      "tail whip"
+    ],
+    [
+      12,
+      "double kick"
+    ],
+    [
+      17,
+      "poison sting"
+    ],
+    [
+      23,
+      "focus energy"
+    ],
+    [
+      30,
+      "bite"
+    ],
+    [
+      38,
+      "fury swipes"
+    ],
+    [
+      44,
+      "scratch"
+    ]
+  ],
+  "NIDORINA": [
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "double kick"
+    ],
+    [
+      1,
+      "poison sting"
+    ],
+    [
+      23,
+      "focus energy"
+    ],
+    [
+      30,
+      "bite"
+    ],
+    [
+      38,
+      "fury swipes"
+    ],
+    [
+      44,
+      "scratch"
+    ]
+  ],
+  "NIDOQUEEN": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "double kick"
+    ],
+    [
+      1,
+      "poison sting"
+    ],
+    [
+      1,
+      "focus energy"
+    ],
+    [
+      38,
+      "bite"
+    ],
+    [
+      44,
+      "fury swipes"
+    ],
+    [
+      50,
+      "horn drill"
+    ]
+  ],
+  "NIDORAN_M": [
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "scratch"
+    ],
+    [
+      8,
+      "focus energy"
+    ],
+    [
+      12,
+      "double kick"
+    ],
+    [
+      17,
+      "poison sting"
+    ],
+    [
+      23,
+      "leer"
+    ],
+    [
+      30,
+      "bite"
+    ],
+    [
+      38,
+      "fury swipes"
+    ],
+    [
+      44,
+      "horn attack"
+    ]
+  ],
+  "NIDORINO": [
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "focus energy"
+    ],
+    [
+      1,
+      "double kick"
+    ],
+    [
+      1,
+      "poison sting"
+    ],
+    [
+      23,
+      "leer"
+    ],
+    [
+      30,
+      "bite"
+    ],
+    [
+      38,
+      "fury swipes"
+    ],
+    [
+      44,
+      "horn attack"
+    ]
+  ],
+  "NIDOKING": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "double kick"
+    ],
+    [
+      1,
+      "poison sting"
+    ],
+    [
+      1,
+      "focus energy"
+    ],
+    [
+      38,
+      "bite"
+    ],
+    [
+      44,
+      "fury swipes"
+    ],
+    [
+      50,
+      "horn drill"
+    ]
+  ],
+  "CLEFAIRY": [
+    [
+      1,
+      "pound"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      5,
+      "encore"
+    ],
+    [
+      9,
+      "sing"
+    ],
+    [
+      13,
+      "double slap"
+    ],
+    [
+      17,
+      "minimize"
+    ],
+    [
+      21,
+      "metronome"
+    ],
+    [
+      25,
+      "defense curl"
+    ],
+    [
+      29,
+      "soft-boiled"
+    ],
+    [
+      33,
+      "body slam"
+    ],
+    [
+      37,
+      "double-edge"
+    ]
+  ],
+  "CLEFABLE": [
+    [
+      1,
+      "pound"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "encore"
+    ],
+    [
+      1,
+      "sing"
+    ],
+    [
+      1,
+      "double slap"
+    ],
+    [
+      1,
+      "minimize"
+    ],
+    [
+      1,
+      "metronome"
+    ],
+    [
+      1,
+      "defense curl"
+    ],
+    [
+      1,
+      "soft-boiled"
+    ],
+    [
+      33,
+      "body slam"
+    ],
+    [
+      39,
+      "double-edge"
+    ],
+    [
+      44,
+      "hyper beam"
+    ]
+  ],
+  "VULPIX": [
+    [
+      1,
+      "ember"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      7,
+      "roar"
+    ],
+    [
+      13,
+      "quick attack"
+    ],
+    [
+      19,
+      "will-o-wisp"
+    ],
+    [
+      25,
+      "confuse ray"
+    ],
+    [
+      31,
+      "fire spin"
+    ],
+    [
+      37,
+      "flamethrower"
+    ]
+  ],
+  "NINETALES": [
+    [
+      1,
+      "ember"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "roar"
+    ],
+    [
+      1,
+      "quick attack"
+    ],
+    [
+      1,
+      "will-o-wisp"
+    ],
+    [
+      25,
+      "confuse ray"
+    ],
+    [
+      31,
+      "fire spin"
+    ],
+    [
+      37,
+      "flamethrower"
+    ]
+  ],
+  "JIGGLYPUFF": [
+    [
+      1,
+      "sing"
+    ],
+    [
+      1,
+      "defense curl"
+    ],
+    [
+      4,
+      "pound"
+    ],
+    [
+      9,
+      "disable"
+    ],
+    [
+      14,
+      "rollout"
+    ],
+    [
+      19,
+      "double slap"
+    ],
+    [
+      24,
+      "rest"
+    ],
+    [
+      29,
+      "body slam"
+    ],
+    [
+      34,
+      "double-edge"
+    ],
+    [
+      39,
+      "mimic"
+    ]
+  ],
+  "WIGGLYTUFF": [
+    [
+      1,
+      "sing"
+    ],
+    [
+      1,
+      "defense curl"
+    ],
+    [
+      1,
+      "pound"
+    ],
+    [
+      1,
+      "disable"
+    ],
+    [
+      1,
+      "rollout"
+    ],
+    [
+      1,
+      "double slap"
+    ],
+    [
+      1,
+      "rest"
+    ],
+    [
+      1,
+      "body slam"
+    ],
+    [
+      39,
+      "double-edge"
+    ],
+    [
+      44,
+      "mimic"
+    ],
+    [
+      49,
+      "hyper beam"
+    ]
+  ],
+  "ZUBAT": [
+    [
+      1,
+      "leech life"
+    ],
+    [
+      1,
+      "supersonic"
+    ],
+    [
+      9,
+      "astonish"
+    ],
+    [
+      15,
+      "bite"
+    ],
+    [
+      21,
+      "wing attack"
+    ],
+    [
+      28,
+      "confuse ray"
+    ],
+    [
+      35,
+      "air cutter"
+    ],
+    [
+      42,
+      "mean look"
+    ],
+    [
+      50,
+      "haze"
+    ]
+  ],
+  "GOLBAT": [
+    [
+      1,
+      "leech life"
+    ],
+    [
+      1,
+      "supersonic"
+    ],
+    [
+      1,
+      "astonish"
+    ],
+    [
+      1,
+      "bite"
+    ],
+    [
+      23,
+      "wing attack"
+    ],
+    [
+      32,
+      "confuse ray"
+    ],
+    [
+      39,
+      "air cutter"
+    ],
+    [
+      46,
+      "mean look"
+    ],
+    [
+      54,
+      "haze"
+    ]
+  ],
+  "ODDISH": [
+    [
+      1,
+      "absorb"
+    ],
+    [
+      1,
+      "sweet scent"
+    ],
+    [
+      7,
+      "acid"
+    ],
+    [
+      13,
+      "poison powder"
+    ],
+    [
+      15,
+      "stun spore"
+    ],
+    [
+      17,
+      "sleep powder"
+    ],
+    [
+      21,
+      "mega drain"
+    ],
+    [
+      27,
+      "lucky chant"
+    ],
+    [
+      33,
+      "natural gift"
+    ],
+    [
+      39,
+      "moonlight"
+    ],
+    [
+      45,
+      "petal dance"
+    ]
+  ],
+  "GLOOM": [
+    [
+      1,
+      "absorb"
+    ],
+    [
+      1,
+      "sweet scent"
+    ],
+    [
+      1,
+      "acid"
+    ],
+    [
+      1,
+      "poison powder"
+    ],
+    [
+      1,
+      "stun spore"
+    ],
+    [
+      1,
+      "sleep powder"
+    ],
+    [
+      1,
+      "mega drain"
+    ],
+    [
+      27,
+      "lucky chant"
+    ],
+    [
+      33,
+      "natural gift"
+    ],
+    [
+      39,
+      "moonlight"
+    ],
+    [
+      45,
+      "petal dance"
+    ]
+  ],
+  "VILEPLUME": [
+    [
+      1,
+      "absorb"
+    ],
+    [
+      1,
+      "sweet scent"
+    ],
+    [
+      1,
+      "acid"
+    ],
+    [
+      1,
+      "poison powder"
+    ],
+    [
+      1,
+      "stun spore"
+    ],
+    [
+      1,
+      "sleep powder"
+    ],
+    [
+      1,
+      "mega drain"
+    ],
+    [
+      1,
+      "petal dance"
+    ]
+  ],
+  "PARAS": [
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "stun spore"
+    ],
+    [
+      7,
+      "leech life"
+    ],
+    [
+      17,
+      "poison powder"
+    ],
+    [
+      22,
+      "slash"
+    ],
+    [
+      27,
+      "growth"
+    ],
+    [
+      32,
+      "giga drain"
+    ],
+    [
+      39,
+      "aromatherapy"
+    ]
+  ],
+  "PARASECT": [
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "stun spore"
+    ],
+    [
+      1,
+      "leech life"
+    ],
+    [
+      1,
+      "poison powder"
+    ],
+    [
+      24,
+      "slash"
+    ],
+    [
+      29,
+      "growth"
+    ],
+    [
+      38,
+      "giga drain"
+    ],
+    [
+      45,
+      "aromatherapy"
+    ]
+  ],
+  "VENONAT": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "disable"
+    ],
+    [
+      1,
+      "foresight"
+    ],
+    [
+      9,
+      "supersonic"
+    ],
+    [
+      13,
+      "confusion"
+    ],
+    [
+      17,
+      "poison powder"
+    ],
+    [
+      21,
+      "leech life"
+    ],
+    [
+      25,
+      "stun spore"
+    ],
+    [
+      29,
+      "psybeam"
+    ],
+    [
+      33,
+      "sleep powder"
+    ],
+    [
+      37,
+      "signal beam"
+    ],
+    [
+      41,
+      "zen headbutt"
+    ]
+  ],
+  "VENOMOTH": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "disable"
+    ],
+    [
+      1,
+      "foresight"
+    ],
+    [
+      1,
+      "supersonic"
+    ],
+    [
+      1,
+      "confusion"
+    ],
+    [
+      1,
+      "poison powder"
+    ],
+    [
+      1,
+      "leech life"
+    ],
+    [
+      1,
+      "stun spore"
+    ],
+    [
+      31,
+      "psybeam"
+    ],
+    [
+      35,
+      "sleep powder"
+    ],
+    [
+      39,
+      "signal beam"
+    ],
+    [
+      43,
+      "zen headbutt"
+    ]
+  ],
+  "DIGLETT": [
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      5,
+      "astonish"
+    ],
+    [
+      9,
+      "mud-slap"
+    ],
+    [
+      17,
+      "magnitude"
+    ],
+    [
+      25,
+      "dig"
+    ],
+    [
+      33,
+      "feint attack"
+    ],
+    [
+      41,
+      "sand tomb"
+    ],
+    [
+      49,
+      "earthquake"
+    ],
+    [
+      57,
+      "fissure"
+    ]
+  ],
+  "DUGTRIO": [
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "astonish"
+    ],
+    [
+      1,
+      "mud-slap"
+    ],
+    [
+      1,
+      "magnitude"
+    ],
+    [
+      19,
+      "dig"
+    ],
+    [
+      27,
+      "feint attack"
+    ],
+    [
+      35,
+      "sand tomb"
+    ],
+    [
+      43,
+      "earthquake"
+    ],
+    [
+      55,
+      "fissure"
+    ]
+  ],
+  "MEOWTH": [
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      7,
+      "tail whip"
+    ],
+    [
+      13,
+      "sand attack"
+    ],
+    [
+      19,
+      "fury swipes"
+    ],
+    [
+      25,
+      "screech"
+    ],
+    [
+      31,
+      "slash"
+    ],
+    [
+      37,
+      "pay day"
+    ],
+    [
+      43,
+      "bite"
+    ]
+  ],
+  "PERSIAN": [
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "sand attack"
+    ],
+    [
+      1,
+      "fury swipes"
+    ],
+    [
+      1,
+      "screech"
+    ],
+    [
+      31,
+      "slash"
+    ],
+    [
+      37,
+      "pay day"
+    ],
+    [
+      43,
+      "bite"
+    ],
+    [
+      51,
+      "hyper beam"
+    ]
+  ],
+  "PSYDUCK": [
+    [
+      1,
+      "water sport"
+    ],
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      5,
+      "water gun"
+    ],
+    [
+      11,
+      "disable"
+    ],
+    [
+      16,
+      "confusion"
+    ],
+    [
+      21,
+      "water pulse"
+    ],
+    [
+      27,
+      "fury swipes"
+    ],
+    [
+      33,
+      "screech"
+    ],
+    [
+      40,
+      "psych up"
+    ],
+    [
+      45,
+      "amnesia"
+    ],
+    [
+      52,
+      "psychic"
+    ],
+    [
+      58,
+      "future sight"
+    ]
+  ],
+  "GOLDUCK": [
+    [
+      1,
+      "water sport"
+    ],
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "water gun"
+    ],
+    [
+      1,
+      "disable"
+    ],
+    [
+      1,
+      "confusion"
+    ],
+    [
+      1,
+      "water pulse"
+    ],
+    [
+      28,
+      "fury swipes"
+    ],
+    [
+      34,
+      "screech"
+    ],
+    [
+      41,
+      "psych up"
+    ],
+    [
+      46,
+      "amnesia"
+    ],
+    [
+      53,
+      "psychic"
+    ],
+    [
+      59,
+      "future sight"
+    ]
+  ],
+  "MANKEY": [
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "focus energy"
+    ],
+    [
+      7,
+      "fury swipes"
+    ],
+    [
+      15,
+      "karate chop"
+    ],
+    [
+      21,
+      "seismic toss"
+    ],
+    [
+      27,
+      "screech"
+    ],
+    [
+      33,
+      "cross chop"
+    ],
+    [
+      40,
+      "swagger"
+    ],
+    [
+      45,
+      "thrash"
+    ]
+  ],
+  "PRIMEAPE": [
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "focus energy"
+    ],
+    [
+      1,
+      "fury swipes"
+    ],
+    [
+      1,
+      "karate chop"
+    ],
+    [
+      1,
+      "seismic toss"
+    ],
+    [
+      27,
+      "screech"
+    ],
+    [
+      33,
+      "cross chop"
+    ],
+    [
+      40,
+      "swagger"
+    ],
+    [
+      45,
+      "thrash"
+    ],
+    [
+      60,
+      "hyper beam"
+    ]
+  ],
+  "GROWLITHE": [
+    [
+      1,
+      "bite"
+    ],
+    [
+      1,
+      "roar"
+    ],
+    [
+      7,
+      "ember"
+    ],
+    [
+      13,
+      "leer"
+    ],
+    [
+      19,
+      "take down"
+    ],
+    [
+      25,
+      "flame wheel"
+    ],
+    [
+      31,
+      "agility"
+    ],
+    [
+      39,
+      "flamethrower"
+    ],
+    [
+      50,
+      "fire blast"
+    ]
+  ],
+  "ARCANINE": [
+    [
+      1,
+      "bite"
+    ],
+    [
+      1,
+      "roar"
+    ],
+    [
+      1,
+      "ember"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "take down"
+    ],
+    [
+      1,
+      "flame wheel"
+    ],
+    [
+      1,
+      "agility"
+    ],
+    [
+      39,
+      "flamethrower"
+    ],
+    [
+      50,
+      "fire blast"
+    ]
+  ],
+  "POLIWAG": [
+    [
+      1,
+      "water sport"
+    ],
+    [
+      1,
+      "water gun"
+    ],
+    [
+      7,
+      "hypnosis"
+    ],
+    [
+      16,
+      "bubble beam"
+    ],
+    [
+      19,
+      "double slap"
+    ],
+    [
+      24,
+      "rain dance"
+    ],
+    [
+      31,
+      "body slam"
+    ],
+    [
+      39,
+      "amnesia"
+    ],
+    [
+      48,
+      "hydro pump"
+    ]
+  ],
+  "POLIWHIRL": [
+    [
+      1,
+      "water sport"
+    ],
+    [
+      1,
+      "water gun"
+    ],
+    [
+      1,
+      "hypnosis"
+    ],
+    [
+      1,
+      "bubble beam"
+    ],
+    [
+      1,
+      "double slap"
+    ],
+    [
+      1,
+      "rain dance"
+    ],
+    [
+      33,
+      "body slam"
+    ],
+    [
+      41,
+      "amnesia"
+    ],
+    [
+      52,
+      "hydro pump"
+    ]
+  ],
+  "POLIWRATH": [
+    [
+      1,
+      "water sport"
+    ],
+    [
+      1,
+      "water gun"
+    ],
+    [
+      1,
+      "hypnosis"
+    ],
+    [
+      1,
+      "bubble beam"
+    ],
+    [
+      1,
+      "double slap"
+    ],
+    [
+      1,
+      "rain dance"
+    ],
+    [
+      1,
+      "body slam"
+    ],
+    [
+      1,
+      "amnesia"
+    ],
+    [
+      1,
+      "hydro pump"
+    ]
+  ],
+  "ABRA": [
+    [
+      1,
+      "teleport"
+    ]
+  ],
+  "KADABRA": [
+    [
+      1,
+      "teleport"
+    ],
+    [
+      1,
+      "kinesis"
+    ],
+    [
+      16,
+      "confusion"
+    ],
+    [
+      20,
+      "disable"
+    ],
+    [
+      27,
+      "psybeam"
+    ],
+    [
+      31,
+      "recover"
+    ],
+    [
+      38,
+      "psychic"
+    ],
+    [
+      42,
+      "reflect"
+    ],
+    [
+      48,
+      "trick"
+    ]
+  ],
+  "ALAKAZAM": [
+    [
+      1,
+      "teleport"
+    ],
+    [
+      1,
+      "kinesis"
+    ],
+    [
+      1,
+      "confusion"
+    ],
+    [
+      1,
+      "disable"
+    ],
+    [
+      1,
+      "psybeam"
+    ],
+    [
+      1,
+      "recover"
+    ],
+    [
+      1,
+      "psychic"
+    ],
+    [
+      1,
+      "reflect"
+    ],
+    [
+      1,
+      "trick"
+    ]
+  ],
+  "MACHOP": [
+    [
+      1,
+      "low kick"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      7,
+      "focus energy"
+    ],
+    [
+      13,
+      "karate chop"
+    ],
+    [
+      19,
+      "seismic toss"
+    ],
+    [
+      25,
+      "foresight"
+    ],
+    [
+      31,
+      "revenge"
+    ],
+    [
+      37,
+      "vital throw"
+    ],
+    [
+      43,
+      "submission"
+    ],
+    [
+      49,
+      "cross chop"
+    ],
+    [
+      55,
+      "scary face"
+    ],
+    [
+      61,
+      "dynamic punch"
+    ]
+  ],
+  "MACHOKE": [
+    [
+      1,
+      "low kick"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "focus energy"
+    ],
+    [
+      1,
+      "karate chop"
+    ],
+    [
+      1,
+      "seismic toss"
+    ],
+    [
+      1,
+      "foresight"
+    ],
+    [
+      28,
+      "revenge"
+    ],
+    [
+      34,
+      "vital throw"
+    ],
+    [
+      40,
+      "submission"
+    ],
+    [
+      46,
+      "cross chop"
+    ],
+    [
+      52,
+      "scary face"
+    ],
+    [
+      58,
+      "dynamic punch"
+    ]
+  ],
+  "MACHAMP": [
+    [
+      1,
+      "low kick"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "focus energy"
+    ],
+    [
+      1,
+      "karate chop"
+    ],
+    [
+      1,
+      "seismic toss"
+    ],
+    [
+      1,
+      "foresight"
+    ],
+    [
+      1,
+      "revenge"
+    ],
+    [
+      1,
+      "vital throw"
+    ],
+    [
+      1,
+      "submission"
+    ],
+    [
+      1,
+      "cross chop"
+    ],
+    [
+      1,
+      "scary face"
+    ],
+    [
+      1,
+      "dynamic punch"
+    ]
+  ],
+  "BELLSPROUT": [
+    [
+      1,
+      "vine whip"
+    ],
+    [
+      1,
+      "growth"
+    ],
+    [
+      7,
+      "wrap"
+    ],
+    [
+      13,
+      "sleep powder"
+    ],
+    [
+      15,
+      "poison powder"
+    ],
+    [
+      21,
+      "stun spore"
+    ],
+    [
+      26,
+      "acid"
+    ],
+    [
+      33,
+      "knock off"
+    ],
+    [
+      39,
+      "sweet scent"
+    ],
+    [
+      45,
+      "razor leaf"
+    ],
+    [
+      51,
+      "slam"
+    ]
+  ],
+  "WEEPINBELL": [
+    [
+      1,
+      "vine whip"
+    ],
+    [
+      1,
+      "growth"
+    ],
+    [
+      1,
+      "wrap"
+    ],
+    [
+      1,
+      "sleep powder"
+    ],
+    [
+      1,
+      "poison powder"
+    ],
+    [
+      1,
+      "stun spore"
+    ],
+    [
+      29,
+      "acid"
+    ],
+    [
+      35,
+      "knock off"
+    ],
+    [
+      41,
+      "sweet scent"
+    ],
+    [
+      47,
+      "razor leaf"
+    ],
+    [
+      53,
+      "slam"
+    ]
+  ],
+  "VICTREEBEL": [
+    [
+      1,
+      "vine whip"
+    ],
+    [
+      1,
+      "growth"
+    ],
+    [
+      1,
+      "wrap"
+    ],
+    [
+      1,
+      "sleep powder"
+    ],
+    [
+      1,
+      "poison powder"
+    ],
+    [
+      1,
+      "stun spore"
+    ],
+    [
+      1,
+      "acid"
+    ],
+    [
+      1,
+      "knock off"
+    ],
+    [
+      1,
+      "sweet scent"
+    ],
+    [
+      1,
+      "razor leaf"
+    ],
+    [
+      1,
+      "slam"
+    ]
+  ],
+  "TENTACOOL": [
+    [
+      1,
+      "poison sting"
+    ],
+    [
+      1,
+      "supersonic"
+    ],
+    [
+      7,
+      "constrict"
+    ],
+    [
+      13,
+      "acid"
+    ],
+    [
+      19,
+      "toxic spikes"
+    ],
+    [
+      25,
+      "water pulse"
+    ],
+    [
+      30,
+      "wrap"
+    ],
+    [
+      35,
+      "bubble beam"
+    ],
+    [
+      39,
+      "barrier"
+    ],
+    [
+      44,
+      "screech"
+    ],
+    [
+      48,
+      "hydro pump"
+    ],
+    [
+      54,
+      "sludge bomb"
+    ]
+  ],
+  "TENTACRUEL": [
+    [
+      1,
+      "poison sting"
+    ],
+    [
+      1,
+      "supersonic"
+    ],
+    [
+      1,
+      "constrict"
+    ],
+    [
+      1,
+      "acid"
+    ],
+    [
+      1,
+      "toxic spikes"
+    ],
+    [
+      1,
+      "water pulse"
+    ],
+    [
+      1,
+      "wrap"
+    ],
+    [
+      30,
+      "bubble beam"
+    ],
+    [
+      35,
+      "barrier"
+    ],
+    [
+      40,
+      "screech"
+    ],
+    [
+      47,
+      "hydro pump"
+    ],
+    [
+      56,
+      "sludge bomb"
+    ]
+  ],
+  "GEODUDE": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "defense curl"
+    ],
+    [
+      11,
+      "rock throw"
+    ],
+    [
+      16,
+      "magnitude"
+    ],
+    [
+      21,
+      "self-destruct"
+    ],
+    [
+      26,
+      "rock slide"
+    ],
+    [
+      31,
+      "rollout"
+    ],
+    [
+      36,
+      "rock blast"
+    ],
+    [
+      41,
+      "earthquake"
+    ],
+    [
+      46,
+      "explosion"
+    ]
+  ],
+  "GRAVELER": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "defense curl"
+    ],
+    [
+      1,
+      "rock throw"
+    ],
+    [
+      1,
+      "magnitude"
+    ],
+    [
+      1,
+      "self-destruct"
+    ],
+    [
+      26,
+      "rock slide"
+    ],
+    [
+      31,
+      "rollout"
+    ],
+    [
+      36,
+      "rock blast"
+    ],
+    [
+      41,
+      "earthquake"
+    ],
+    [
+      46,
+      "explosion"
+    ]
+  ],
+  "GOLEM": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "defense curl"
+    ],
+    [
+      1,
+      "rock throw"
+    ],
+    [
+      1,
+      "magnitude"
+    ],
+    [
+      1,
+      "self-destruct"
+    ],
+    [
+      1,
+      "rock slide"
+    ],
+    [
+      1,
+      "rollout"
+    ],
+    [
+      1,
+      "earthquake"
+    ],
+    [
+      1,
+      "explosion"
+    ]
+  ],
+  "PONYTA": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      7,
+      "tail whip"
+    ],
+    [
+      13,
+      "ember"
+    ],
+    [
+      19,
+      "stomp"
+    ],
+    [
+      25,
+      "flame wheel"
+    ],
+    [
+      31,
+      "fire spin"
+    ],
+    [
+      38,
+      "take down"
+    ],
+    [
+      45,
+      "agility"
+    ],
+    [
+      51,
+      "bounce"
+    ],
+    [
+      55,
+      "flamethrower"
+    ],
+    [
+      60,
+      "fire blast"
+    ]
+  ],
+  "RAPIDASH": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "ember"
+    ],
+    [
+      1,
+      "stomp"
+    ],
+    [
+      1,
+      "flame wheel"
+    ],
+    [
+      1,
+      "fire spin"
+    ],
+    [
+      38,
+      "take down"
+    ],
+    [
+      45,
+      "agility"
+    ],
+    [
+      51,
+      "bounce"
+    ],
+    [
+      55,
+      "flamethrower"
+    ],
+    [
+      62,
+      "fire blast"
+    ]
+  ],
+  "SLOWPOKE": [
+    [
+      1,
+      "curse"
+    ],
+    [
+      1,
+      "yawn"
+    ],
+    [
+      1,
+      "tackle"
+    ],
+    [
+      5,
+      "growl"
+    ],
+    [
+      15,
+      "water gun"
+    ],
+    [
+      17,
+      "confusion"
+    ],
+    [
+      23,
+      "disable"
+    ],
+    [
+      29,
+      "headbutt"
+    ],
+    [
+      33,
+      "water pulse"
+    ],
+    [
+      37,
+      "zen headbutt"
+    ],
+    [
+      43,
+      "slack off"
+    ],
+    [
+      50,
+      "amnesia"
+    ],
+    [
+      55,
+      "psychic"
+    ]
+  ],
+  "SLOWBRO": [
+    [
+      1,
+      "curse"
+    ],
+    [
+      1,
+      "yawn"
+    ],
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "water gun"
+    ],
+    [
+      1,
+      "confusion"
+    ],
+    [
+      1,
+      "disable"
+    ],
+    [
+      1,
+      "headbutt"
+    ],
+    [
+      1,
+      "water pulse"
+    ],
+    [
+      1,
+      "zen headbutt"
+    ],
+    [
+      1,
+      "slack off"
+    ],
+    [
+      1,
+      "amnesia"
+    ],
+    [
+      1,
+      "psychic"
+    ]
+  ],
+  "MAGNEMITE": [
+    [
+      1,
+      "metal sound"
+    ],
+    [
+      1,
+      "tackle"
+    ],
+    [
+      6,
+      "thunder shock"
+    ],
+    [
+      11,
+      "supersonic"
+    ],
+    [
+      16,
+      "sonic boom"
+    ],
+    [
+      21,
+      "thunder wave"
+    ],
+    [
+      26,
+      "spark"
+    ],
+    [
+      31,
+      "lock-on"
+    ],
+    [
+      36,
+      "swift"
+    ],
+    [
+      41,
+      "screech"
+    ],
+    [
+      46,
+      "zap cannon"
+    ]
+  ],
+  "MAGNETON": [
+    [
+      1,
+      "metal sound"
+    ],
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "thunder shock"
+    ],
+    [
+      1,
+      "supersonic"
+    ],
+    [
+      1,
+      "sonic boom"
+    ],
+    [
+      1,
+      "thunder wave"
+    ],
+    [
+      1,
+      "spark"
+    ],
+    [
+      31,
+      "lock-on"
+    ],
+    [
+      36,
+      "swift"
+    ],
+    [
+      41,
+      "screech"
+    ],
+    [
+      46,
+      "zap cannon"
+    ]
+  ],
+  "FARFETCHD": [
+    [
+      1,
+      "peck"
+    ],
+    [
+      1,
+      "sand attack"
+    ],
+    [
+      7,
+      "leer"
+    ],
+    [
+      13,
+      "fury attack"
+    ],
+    [
+      17,
+      "swords dance"
+    ],
+    [
+      25,
+      "cut"
+    ],
+    [
+      31,
+      "slash"
+    ],
+    [
+      39,
+      "agility"
+    ],
+    [
+      44,
+      "false swipe"
+    ]
+  ],
+  "DODUO": [
+    [
+      1,
+      "peck"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      13,
+      "quick attack"
+    ],
+    [
+      19,
+      "rage"
+    ],
+    [
+      25,
+      "fury attack"
+    ],
+    [
+      31,
+      "pursuit"
+    ],
+    [
+      37,
+      "tri attack"
+    ],
+    [
+      43,
+      "agility"
+    ],
+    [
+      48,
+      "drill peck"
+    ],
+    [
+      54,
+      "hyper beam"
+    ]
+  ],
+  "DODRIO": [
+    [
+      1,
+      "peck"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "quick attack"
+    ],
+    [
+      1,
+      "rage"
+    ],
+    [
+      1,
+      "fury attack"
+    ],
+    [
+      31,
+      "pursuit"
+    ],
+    [
+      38,
+      "tri attack"
+    ],
+    [
+      45,
+      "agility"
+    ],
+    [
+      51,
+      "drill peck"
+    ],
+    [
+      58,
+      "hyper beam"
+    ]
+  ],
+  "SEEL": [
+    [
+      1,
+      "headbutt"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      7,
+      "water sport"
+    ],
+    [
+      13,
+      "icy wind"
+    ],
+    [
+      19,
+      "encore"
+    ],
+    [
+      25,
+      "ice shard"
+    ],
+    [
+      31,
+      "rest"
+    ],
+    [
+      37,
+      "take down"
+    ],
+    [
+      44,
+      "aurora beam"
+    ],
+    [
+      50,
+      "safeguard"
+    ],
+    [
+      57,
+      "hail"
+    ]
+  ],
+  "DEWGONG": [
+    [
+      1,
+      "headbutt"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "water sport"
+    ],
+    [
+      1,
+      "icy wind"
+    ],
+    [
+      1,
+      "encore"
+    ],
+    [
+      1,
+      "ice shard"
+    ],
+    [
+      1,
+      "rest"
+    ],
+    [
+      1,
+      "take down"
+    ],
+    [
+      44,
+      "aurora beam"
+    ],
+    [
+      50,
+      "safeguard"
+    ],
+    [
+      57,
+      "blizzard"
+    ]
+  ],
+  "GRIMER": [
+    [
+      1,
+      "pound"
+    ],
+    [
+      1,
+      "harden"
+    ],
+    [
+      1,
+      "disable"
+    ],
+    [
+      6,
+      "poison gas"
+    ],
+    [
+      11,
+      "minimize"
+    ],
+    [
+      16,
+      "sludge"
+    ],
+    [
+      21,
+      "screech"
+    ],
+    [
+      26,
+      "mud bomb"
+    ],
+    [
+      31,
+      "acid armor"
+    ],
+    [
+      36,
+      "sludge bomb"
+    ],
+    [
+      41,
+      "memento"
+    ]
+  ],
+  "MUK": [
+    [
+      1,
+      "pound"
+    ],
+    [
+      1,
+      "harden"
+    ],
+    [
+      1,
+      "disable"
+    ],
+    [
+      1,
+      "poison gas"
+    ],
+    [
+      1,
+      "minimize"
+    ],
+    [
+      1,
+      "sludge"
+    ],
+    [
+      1,
+      "screech"
+    ],
+    [
+      1,
+      "mud bomb"
+    ],
+    [
+      1,
+      "acid armor"
+    ],
+    [
+      1,
+      "sludge bomb"
+    ],
+    [
+      1,
+      "memento"
+    ]
+  ],
+  "SHELLDER": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "withdraw"
+    ],
+    [
+      9,
+      "supersonic"
+    ],
+    [
+      14,
+      "icicle spear"
+    ],
+    [
+      19,
+      "protect"
+    ],
+    [
+      24,
+      "leer"
+    ],
+    [
+      29,
+      "clamp"
+    ],
+    [
+      34,
+      "aurora beam"
+    ],
+    [
+      39,
+      "whirlpool"
+    ],
+    [
+      44,
+      "ice beam"
+    ],
+    [
+      49,
+      "blizzard"
+    ]
+  ],
+  "CLOYSTER": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "withdraw"
+    ],
+    [
+      1,
+      "supersonic"
+    ],
+    [
+      1,
+      "icicle spear"
+    ],
+    [
+      1,
+      "protect"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "clamp"
+    ],
+    [
+      1,
+      "aurora beam"
+    ],
+    [
+      1,
+      "whirlpool"
+    ],
+    [
+      1,
+      "ice beam"
+    ],
+    [
+      1,
+      "blizzard"
+    ],
+    [
+      1,
+      "spike cannon"
+    ]
+  ],
+  "GASTLY": [
+    [
+      1,
+      "hypnosis"
+    ],
+    [
+      1,
+      "lick"
+    ],
+    [
+      1,
+      "spite"
+    ],
+    [
+      8,
+      "mean look"
+    ],
+    [
+      11,
+      "curse"
+    ],
+    [
+      15,
+      "night shade"
+    ],
+    [
+      18,
+      "confuse ray"
+    ],
+    [
+      22,
+      "sucker punch"
+    ],
+    [
+      29,
+      "shadow ball"
+    ],
+    [
+      36,
+      "dream eater"
+    ],
+    [
+      43,
+      "destiny bond"
+    ]
+  ],
+  "HAUNTER": [
+    [
+      1,
+      "hypnosis"
+    ],
+    [
+      1,
+      "lick"
+    ],
+    [
+      1,
+      "spite"
+    ],
+    [
+      1,
+      "mean look"
+    ],
+    [
+      1,
+      "curse"
+    ],
+    [
+      1,
+      "night shade"
+    ],
+    [
+      1,
+      "confuse ray"
+    ],
+    [
+      1,
+      "sucker punch"
+    ],
+    [
+      29,
+      "shadow ball"
+    ],
+    [
+      36,
+      "dream eater"
+    ],
+    [
+      43,
+      "destiny bond"
+    ]
+  ],
+  "GENGAR": [
+    [
+      1,
+      "hypnosis"
+    ],
+    [
+      1,
+      "lick"
+    ],
+    [
+      1,
+      "spite"
+    ],
+    [
+      1,
+      "mean look"
+    ],
+    [
+      1,
+      "curse"
+    ],
+    [
+      1,
+      "night shade"
+    ],
+    [
+      1,
+      "confuse ray"
+    ],
+    [
+      1,
+      "sucker punch"
+    ],
+    [
+      1,
+      "shadow ball"
+    ],
+    [
+      1,
+      "dream eater"
+    ],
+    [
+      1,
+      "destiny bond"
+    ]
+  ],
+  "ONIX": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "screech"
+    ],
+    [
+      1,
+      "bind"
+    ],
+    [
+      9,
+      "rock throw"
+    ],
+    [
+      19,
+      "rage"
+    ],
+    [
+      25,
+      "slam"
+    ],
+    [
+      33,
+      "rock slide"
+    ],
+    [
+      43,
+      "dig"
+    ],
+    [
+      52,
+      "iron tail"
+    ]
+  ],
+  "DROWZEE": [
+    [
+      1,
+      "pound"
+    ],
+    [
+      1,
+      "hypnosis"
+    ],
+    [
+      1,
+      "disable"
+    ],
+    [
+      7,
+      "confusion"
+    ],
+    [
+      11,
+      "headbutt"
+    ],
+    [
+      17,
+      "poison gas"
+    ],
+    [
+      21,
+      "meditate"
+    ],
+    [
+      27,
+      "psybeam"
+    ],
+    [
+      31,
+      "psych up"
+    ],
+    [
+      37,
+      "psychic"
+    ],
+    [
+      41,
+      "future sight"
+    ],
+    [
+      47,
+      "nasty plot"
+    ]
+  ],
+  "HYPNO": [
+    [
+      1,
+      "pound"
+    ],
+    [
+      1,
+      "hypnosis"
+    ],
+    [
+      1,
+      "disable"
+    ],
+    [
+      1,
+      "confusion"
+    ],
+    [
+      1,
+      "headbutt"
+    ],
+    [
+      1,
+      "poison gas"
+    ],
+    [
+      1,
+      "meditate"
+    ],
+    [
+      1,
+      "psybeam"
+    ],
+    [
+      1,
+      "psych up"
+    ],
+    [
+      1,
+      "psychic"
+    ],
+    [
+      1,
+      "future sight"
+    ],
+    [
+      1,
+      "nasty plot"
+    ]
+  ],
+  "KRABBY": [
+    [
+      1,
+      "bubble"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "vice grip"
+    ],
+    [
+      5,
+      "harden"
+    ],
+    [
+      12,
+      "bubble beam"
+    ],
+    [
+      18,
+      "mud shot"
+    ],
+    [
+      25,
+      "stomp"
+    ],
+    [
+      31,
+      "metal claw"
+    ],
+    [
+      37,
+      "protect"
+    ],
+    [
+      43,
+      "crabhammer"
+    ],
+    [
+      50,
+      "guillotine"
+    ]
+  ],
+  "KINGLER": [
+    [
+      1,
+      "bubble"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "vice grip"
+    ],
+    [
+      1,
+      "harden"
+    ],
+    [
+      1,
+      "bubble beam"
+    ],
+    [
+      1,
+      "mud shot"
+    ],
+    [
+      1,
+      "stomp"
+    ],
+    [
+      1,
+      "metal claw"
+    ],
+    [
+      1,
+      "protect"
+    ],
+    [
+      1,
+      "crabhammer"
+    ],
+    [
+      1,
+      "guillotine"
+    ]
+  ],
+  "VOLTORB": [
+    [
+      1,
+      "charge"
+    ],
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "sonic boom"
+    ],
+    [
+      9,
+      "spark"
+    ],
+    [
+      17,
+      "rollout"
+    ],
+    [
+      21,
+      "screech"
+    ],
+    [
+      27,
+      "thunder wave"
+    ],
+    [
+      33,
+      "light screen"
+    ],
+    [
+      39,
+      "swift"
+    ],
+    [
+      43,
+      "self-destruct"
+    ],
+    [
+      49,
+      "thunder"
+    ],
+    [
+      55,
+      "explosion"
+    ]
+  ],
+  "ELECTRODE": [
+    [
+      1,
+      "charge"
+    ],
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "sonic boom"
+    ],
+    [
+      1,
+      "spark"
+    ],
+    [
+      1,
+      "rollout"
+    ],
+    [
+      1,
+      "screech"
+    ],
+    [
+      1,
+      "thunder wave"
+    ],
+    [
+      1,
+      "light screen"
+    ],
+    [
+      1,
+      "swift"
+    ],
+    [
+      1,
+      "self-destruct"
+    ],
+    [
+      1,
+      "thunder"
+    ],
+    [
+      1,
+      "explosion"
+    ]
+  ],
+  "EXEGGCUTE": [
+    [
+      1,
+      "uproar"
+    ],
+    [
+      1,
+      "hypnosis"
+    ],
+    [
+      1,
+      "reflect"
+    ],
+    [
+      7,
+      "leech seed"
+    ],
+    [
+      13,
+      "bullet seed"
+    ],
+    [
+      19,
+      "stun spore"
+    ],
+    [
+      25,
+      "poison powder"
+    ],
+    [
+      31,
+      "sleep powder"
+    ],
+    [
+      37,
+      "solar beam"
+    ],
+    [
+      43,
+      "worry seed"
+    ]
+  ],
+  "EXEGGUTOR": [
+    [
+      1,
+      "uproar"
+    ],
+    [
+      1,
+      "hypnosis"
+    ],
+    [
+      1,
+      "reflect"
+    ],
+    [
+      1,
+      "leech seed"
+    ],
+    [
+      1,
+      "bullet seed"
+    ],
+    [
+      1,
+      "stun spore"
+    ],
+    [
+      1,
+      "poison powder"
+    ],
+    [
+      1,
+      "sleep powder"
+    ],
+    [
+      1,
+      "solar beam"
+    ],
+    [
+      1,
+      "worry seed"
+    ],
+    [
+      1,
+      "egg bomb"
+    ]
+  ],
+  "CUBONE": [
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "bone club"
+    ],
+    [
+      5,
+      "leer"
+    ],
+    [
+      9,
+      "headbutt"
+    ],
+    [
+      13,
+      "focus energy"
+    ],
+    [
+      17,
+      "bonemerang"
+    ],
+    [
+      21,
+      "rage"
+    ],
+    [
+      25,
+      "false swipe"
+    ],
+    [
+      33,
+      "bone rush"
+    ],
+    [
+      41,
+      "thrash"
+    ]
+  ],
+  "MAROWAK": [
+    [
+      1,
+      "growl"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "bone club"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "headbutt"
+    ],
+    [
+      1,
+      "focus energy"
+    ],
+    [
+      1,
+      "bonemerang"
+    ],
+    [
+      1,
+      "rage"
+    ],
+    [
+      1,
+      "false swipe"
+    ],
+    [
+      33,
+      "bone rush"
+    ],
+    [
+      41,
+      "thrash"
+    ],
+    [
+      48,
+      "double-edge"
+    ]
+  ],
+  "HITMONLEE": [
+    [
+      1,
+      "double kick"
+    ],
+    [
+      1,
+      "meditate"
+    ],
+    [
+      1,
+      "rolling kick"
+    ],
+    [
+      6,
+      "jump kick"
+    ],
+    [
+      11,
+      "focus energy"
+    ],
+    [
+      16,
+      "high jump kick"
+    ],
+    [
+      26,
+      "mind reader"
+    ],
+    [
+      31,
+      "foresight"
+    ],
+    [
+      36,
+      "mega kick"
+    ],
+    [
+      41,
+      "quick attack"
+    ],
+    [
+      46,
+      "close combat"
+    ]
+  ],
+  "HITMONCHAN": [
+    [
+      1,
+      "comet punch"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      6,
+      "bide"
+    ],
+    [
+      11,
+      "counter"
+    ],
+    [
+      16,
+      "agility"
+    ],
+    [
+      21,
+      "bullet punch"
+    ],
+    [
+      26,
+      "feint"
+    ],
+    [
+      31,
+      "mach punch"
+    ],
+    [
+      36,
+      "detect"
+    ],
+    [
+      41,
+      "focus punch"
+    ],
+    [
+      46,
+      "close combat"
+    ]
+  ],
+  "LICKITUNG": [
+    [
+      1,
+      "lick"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      7,
+      "supersonic"
+    ],
+    [
+      13,
+      "disable"
+    ],
+    [
+      25,
+      "slam"
+    ],
+    [
+      31,
+      "rollout"
+    ],
+    [
+      37,
+      "screech"
+    ],
+    [
+      43,
+      "defense curl"
+    ],
+    [
+      51,
+      "stomp"
+    ],
+    [
+      59,
+      "body slam"
+    ]
+  ],
+  "KOFFING": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "smog"
+    ],
+    [
+      1,
+      "smokescreen"
+    ],
+    [
+      9,
+      "sludge"
+    ],
+    [
+      17,
+      "self-destruct"
+    ],
+    [
+      21,
+      "haze"
+    ],
+    [
+      27,
+      "sludge bomb"
+    ],
+    [
+      33,
+      "explosion"
+    ],
+    [
+      39,
+      "destiny bond"
+    ],
+    [
+      45,
+      "memento"
+    ]
+  ],
+  "WEEZING": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "smog"
+    ],
+    [
+      1,
+      "smokescreen"
+    ],
+    [
+      1,
+      "sludge"
+    ],
+    [
+      1,
+      "self-destruct"
+    ],
+    [
+      1,
+      "haze"
+    ],
+    [
+      1,
+      "sludge bomb"
+    ],
+    [
+      1,
+      "explosion"
+    ],
+    [
+      1,
+      "destiny bond"
+    ],
+    [
+      1,
+      "memento"
+    ]
+  ],
+  "RHYHORN": [
+    [
+      1,
+      "horn attack"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "fury attack"
+    ],
+    [
+      10,
+      "scary face"
+    ],
+    [
+      20,
+      "stomp"
+    ],
+    [
+      30,
+      "rock blast"
+    ],
+    [
+      40,
+      "horn drill"
+    ],
+    [
+      50,
+      "take down"
+    ],
+    [
+      60,
+      "earthquake"
+    ]
+  ],
+  "RHYDON": [
+    [
+      1,
+      "horn attack"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "fury attack"
+    ],
+    [
+      1,
+      "scary face"
+    ],
+    [
+      1,
+      "stomp"
+    ],
+    [
+      1,
+      "rock blast"
+    ],
+    [
+      1,
+      "horn drill"
+    ],
+    [
+      1,
+      "take down"
+    ],
+    [
+      1,
+      "earthquake"
+    ],
+    [
+      68,
+      "megahorn"
+    ]
+  ],
+  "CHANSEY": [
+    [
+      1,
+      "pound"
+    ],
+    [
+      1,
+      "growl"
+    ],
+    [
+      5,
+      "tail whip"
+    ],
+    [
+      9,
+      "refresh"
+    ],
+    [
+      13,
+      "soft-boiled"
+    ],
+    [
+      17,
+      "double slap"
+    ],
+    [
+      23,
+      "minimize"
+    ],
+    [
+      29,
+      "sing"
+    ],
+    [
+      33,
+      "egg bomb"
+    ],
+    [
+      39,
+      "defense curl"
+    ],
+    [
+      45,
+      "light screen"
+    ],
+    [
+      51,
+      "double-edge"
+    ]
+  ],
+  "TANGELA": [
+    [
+      1,
+      "ingrain"
+    ],
+    [
+      1,
+      "constrict"
+    ],
+    [
+      1,
+      "absorb"
+    ],
+    [
+      7,
+      "sleep powder"
+    ],
+    [
+      13,
+      "vine whip"
+    ],
+    [
+      21,
+      "bind"
+    ],
+    [
+      27,
+      "mega drain"
+    ],
+    [
+      33,
+      "slam"
+    ],
+    [
+      42,
+      "stun spore"
+    ],
+    [
+      48,
+      "nature power"
+    ],
+    [
+      54,
+      "wring out"
+    ]
+  ],
+  "KANGASKHAN": [
+    [
+      1,
+      "comet punch"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      7,
+      "fake out"
+    ],
+    [
+      13,
+      "tail whip"
+    ],
+    [
+      15,
+      "bite"
+    ],
+    [
+      23,
+      "double hit"
+    ],
+    [
+      31,
+      "mega punch"
+    ],
+    [
+      39,
+      "rage"
+    ],
+    [
+      43,
+      "dizzy punch"
+    ],
+    [
+      49,
+      "outrage"
+    ],
+    [
+      59,
+      "hyper beam"
+    ]
+  ],
+  "HORSEA": [
+    [
+      1,
+      "bubble"
+    ],
+    [
+      1,
+      "smokescreen"
+    ],
+    [
+      8,
+      "leer"
+    ],
+    [
+      15,
+      "water gun"
+    ],
+    [
+      22,
+      "focus energy"
+    ],
+    [
+      29,
+      "bubble beam"
+    ],
+    [
+      36,
+      "agility"
+    ],
+    [
+      43,
+      "hydro pump"
+    ],
+    [
+      50,
+      "dragon dance"
+    ]
+  ],
+  "SEADRA": [
+    [
+      1,
+      "bubble"
+    ],
+    [
+      1,
+      "smokescreen"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "water gun"
+    ],
+    [
+      1,
+      "focus energy"
+    ],
+    [
+      1,
+      "bubble beam"
+    ],
+    [
+      1,
+      "agility"
+    ],
+    [
+      1,
+      "hydro pump"
+    ],
+    [
+      1,
+      "dragon dance"
+    ]
+  ],
+  "GOLDEEN": [
+    [
+      1,
+      "peck"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "water sport"
+    ],
+    [
+      7,
+      "supersonic"
+    ],
+    [
+      17,
+      "horn attack"
+    ],
+    [
+      24,
+      "flail"
+    ],
+    [
+      31,
+      "water pulse"
+    ],
+    [
+      38,
+      "agility"
+    ],
+    [
+      45,
+      "megahorn"
+    ],
+    [
+      52,
+      "soak"
+    ]
+  ],
+  "SEAKING": [
+    [
+      1,
+      "peck"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "water sport"
+    ],
+    [
+      1,
+      "supersonic"
+    ],
+    [
+      1,
+      "horn attack"
+    ],
+    [
+      1,
+      "flail"
+    ],
+    [
+      1,
+      "water pulse"
+    ],
+    [
+      1,
+      "agility"
+    ],
+    [
+      1,
+      "megahorn"
+    ],
+    [
+      1,
+      "soak"
+    ]
+  ],
+  "STARYU": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "harden"
+    ],
+    [
+      6,
+      "water gun"
+    ],
+    [
+      10,
+      "rapid spin"
+    ],
+    [
+      14,
+      "recover"
+    ],
+    [
+      20,
+      "psywave"
+    ],
+    [
+      25,
+      "swift"
+    ],
+    [
+      30,
+      "camouflage"
+    ],
+    [
+      35,
+      "bubble beam"
+    ],
+    [
+      40,
+      "cosmic power"
+    ],
+    [
+      45,
+      "power gem"
+    ],
+    [
+      50,
+      "hydro pump"
+    ]
+  ],
+  "STARMIE": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "harden"
+    ],
+    [
+      1,
+      "water gun"
+    ],
+    [
+      1,
+      "rapid spin"
+    ],
+    [
+      1,
+      "recover"
+    ],
+    [
+      1,
+      "psywave"
+    ],
+    [
+      1,
+      "swift"
+    ],
+    [
+      1,
+      "camouflage"
+    ],
+    [
+      1,
+      "bubble beam"
+    ],
+    [
+      1,
+      "cosmic power"
+    ],
+    [
+      1,
+      "power gem"
+    ],
+    [
+      1,
+      "hydro pump"
+    ],
+    [
+      1,
+      "confuse ray"
+    ]
+  ],
+  "MR_MIME": [
+    [
+      1,
+      "confusion"
+    ],
+    [
+      1,
+      "pound"
+    ],
+    [
+      1,
+      "encore"
+    ],
+    [
+      4,
+      "confusion"
+    ],
+    [
+      8,
+      "light screen"
+    ],
+    [
+      11,
+      "meditate"
+    ],
+    [
+      15,
+      "double slap"
+    ],
+    [
+      19,
+      "mimic"
+    ],
+    [
+      22,
+      "psybeam"
+    ],
+    [
+      26,
+      "reflect"
+    ],
+    [
+      29,
+      "psych up"
+    ],
+    [
+      33,
+      "substitute"
+    ],
+    [
+      36,
+      "psybeam"
+    ],
+    [
+      40,
+      "trick"
+    ],
+    [
+      43,
+      "psychic"
+    ],
+    [
+      47,
+      "role play"
+    ],
+    [
+      50,
+      "baton pass"
+    ],
+    [
+      54,
+      "safeguard"
+    ]
+  ],
+  "SCYTHER": [
+    [
+      1,
+      "vacuum wave"
+    ],
+    [
+      1,
+      "quick attack"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      9,
+      "focus energy"
+    ],
+    [
+      17,
+      "pursuit"
+    ],
+    [
+      25,
+      "false swipe"
+    ],
+    [
+      33,
+      "agility"
+    ],
+    [
+      41,
+      "wing attack"
+    ],
+    [
+      49,
+      "slash"
+    ],
+    [
+      57,
+      "swords dance"
+    ],
+    [
+      65,
+      "air slash"
+    ]
+  ],
+  "JYNX": [
+    [
+      1,
+      "pound"
+    ],
+    [
+      1,
+      "lick"
+    ],
+    [
+      1,
+      "lovely kiss"
+    ],
+    [
+      9,
+      "powder snow"
+    ],
+    [
+      13,
+      "double slap"
+    ],
+    [
+      18,
+      "ice punch"
+    ],
+    [
+      22,
+      "mean look"
+    ],
+    [
+      27,
+      "fake tears"
+    ],
+    [
+      33,
+      "blizzard"
+    ],
+    [
+      38,
+      "perish song"
+    ],
+    [
+      43,
+      "psychic"
+    ]
+  ],
+  "ELECTABUZZ": [
+    [
+      1,
+      "quick attack"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      9,
+      "thunder shock"
+    ],
+    [
+      13,
+      "low kick"
+    ],
+    [
+      18,
+      "swift"
+    ],
+    [
+      22,
+      "shock wave"
+    ],
+    [
+      27,
+      "thunder wave"
+    ],
+    [
+      33,
+      "thunder punch"
+    ],
+    [
+      38,
+      "light screen"
+    ],
+    [
+      43,
+      "thunder"
+    ],
+    [
+      48,
+      "fire punch"
+    ]
+  ],
+  "MAGMAR": [
+    [
+      1,
+      "ember"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "smokescreen"
+    ],
+    [
+      9,
+      "smog"
+    ],
+    [
+      13,
+      "fire punch"
+    ],
+    [
+      18,
+      "confuse ray"
+    ],
+    [
+      22,
+      "feint attack"
+    ],
+    [
+      27,
+      "flame wheel"
+    ],
+    [
+      33,
+      "sunny day"
+    ],
+    [
+      38,
+      "flamethrower"
+    ],
+    [
+      43,
+      "fire blast"
+    ],
+    [
+      48,
+      "ice punch"
+    ]
+  ],
+  "PINSIR": [
+    [
+      1,
+      "vice grip"
+    ],
+    [
+      1,
+      "focus energy"
+    ],
+    [
+      9,
+      "bind"
+    ],
+    [
+      17,
+      "seismic toss"
+    ],
+    [
+      21,
+      "harden"
+    ],
+    [
+      25,
+      "revenge"
+    ],
+    [
+      29,
+      "guillotine"
+    ],
+    [
+      33,
+      "storm throw"
+    ],
+    [
+      37,
+      "slash"
+    ],
+    [
+      41,
+      "thrash"
+    ],
+    [
+      45,
+      "superpower"
+    ],
+    [
+      49,
+      "swords dance"
+    ]
+  ],
+  "TAUROS": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "rage"
+    ],
+    [
+      1,
+      "horn attack"
+    ],
+    [
+      21,
+      "stomp"
+    ],
+    [
+      28,
+      "pursuit"
+    ],
+    [
+      35,
+      "scary face"
+    ],
+    [
+      44,
+      "rest"
+    ],
+    [
+      51,
+      "double-edge"
+    ],
+    [
+      58,
+      "giga impact"
+    ]
+  ],
+  "MAGIKARP": [
+    [
+      1,
+      "splash"
+    ],
+    [
+      15,
+      "tackle"
+    ],
+    [
+      30,
+      "flail"
+    ]
+  ],
+  "GYARADOS": [
+    [
+      1,
+      "thrash"
+    ],
+    [
+      1,
+      "splash"
+    ],
+    [
+      1,
+      "bite"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      20,
+      "dragon rage"
+    ],
+    [
+      25,
+      "leer"
+    ],
+    [
+      30,
+      "hyper beam"
+    ],
+    [
+      35,
+      "bite"
+    ],
+    [
+      40,
+      "dragon dance"
+    ],
+    [
+      45,
+      "aqua tail"
+    ],
+    [
+      50,
+      "blizzard"
+    ],
+    [
+      55,
+      "hyper beam"
+    ]
+  ],
+  "EEVEE": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      8,
+      "helping hand"
+    ],
+    [
+      15,
+      "sand attack"
+    ],
+    [
+      22,
+      "growl"
+    ],
+    [
+      29,
+      "quick attack"
+    ],
+    [
+      36,
+      "bite"
+    ],
+    [
+      43,
+      "baton pass"
+    ],
+    [
+      50,
+      "last resort"
+    ]
+  ],
+  "VAPOREON": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "helping hand"
+    ],
+    [
+      1,
+      "water gun"
+    ],
+    [
+      1,
+      "quick attack"
+    ],
+    [
+      1,
+      "bite"
+    ],
+    [
+      36,
+      "aurora beam"
+    ],
+    [
+      44,
+      "acid armor"
+    ],
+    [
+      51,
+      "hydro pump"
+    ],
+    [
+      58,
+      "haze"
+    ]
+  ],
+  "JOLTEON": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "helping hand"
+    ],
+    [
+      1,
+      "thunder shock"
+    ],
+    [
+      1,
+      "quick attack"
+    ],
+    [
+      1,
+      "bite"
+    ],
+    [
+      36,
+      "pin missile"
+    ],
+    [
+      44,
+      "agility"
+    ],
+    [
+      51,
+      "thunder"
+    ],
+    [
+      58,
+      "light screen"
+    ]
+  ],
+  "FLAREON": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "tail whip"
+    ],
+    [
+      1,
+      "helping hand"
+    ],
+    [
+      1,
+      "ember"
+    ],
+    [
+      1,
+      "quick attack"
+    ],
+    [
+      1,
+      "bite"
+    ],
+    [
+      36,
+      "fire spin"
+    ],
+    [
+      44,
+      "scary face"
+    ],
+    [
+      51,
+      "flamethrower"
+    ],
+    [
+      58,
+      "smog"
+    ]
+  ],
+  "PORYGON": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "conversion"
+    ],
+    [
+      1,
+      "sharpen"
+    ],
+    [
+      4,
+      "psybeam"
+    ],
+    [
+      12,
+      "recover"
+    ],
+    [
+      19,
+      "agility"
+    ],
+    [
+      26,
+      "tri attack"
+    ],
+    [
+      33,
+      "thunder wave"
+    ],
+    [
+      40,
+      "lock-on"
+    ],
+    [
+      47,
+      "zap cannon"
+    ]
+  ],
+  "OMANYTE": [
+    [
+      1,
+      "water gun"
+    ],
+    [
+      1,
+      "withdraw"
+    ],
+    [
+      13,
+      "horn attack"
+    ],
+    [
+      19,
+      "leer"
+    ],
+    [
+      28,
+      "mud shot"
+    ],
+    [
+      37,
+      "protect"
+    ],
+    [
+      46,
+      "ancient power"
+    ],
+    [
+      55,
+      "rock blast"
+    ],
+    [
+      64,
+      "hydro pump"
+    ]
+  ],
+  "OMASTAR": [
+    [
+      1,
+      "water gun"
+    ],
+    [
+      1,
+      "withdraw"
+    ],
+    [
+      1,
+      "horn attack"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "mud shot"
+    ],
+    [
+      1,
+      "protect"
+    ],
+    [
+      1,
+      "ancient power"
+    ],
+    [
+      1,
+      "rock blast"
+    ],
+    [
+      1,
+      "hydro pump"
+    ]
+  ],
+  "KABUTO": [
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "harden"
+    ],
+    [
+      13,
+      "absorb"
+    ],
+    [
+      19,
+      "leer"
+    ],
+    [
+      28,
+      "mud shot"
+    ],
+    [
+      37,
+      "protect"
+    ],
+    [
+      46,
+      "ancient power"
+    ],
+    [
+      55,
+      "mega drain"
+    ],
+    [
+      64,
+      "aqua jet"
+    ]
+  ],
+  "KABUTOPS": [
+    [
+      1,
+      "scratch"
+    ],
+    [
+      1,
+      "harden"
+    ],
+    [
+      1,
+      "absorb"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "mud shot"
+    ],
+    [
+      1,
+      "protect"
+    ],
+    [
+      1,
+      "ancient power"
+    ],
+    [
+      1,
+      "mega drain"
+    ],
+    [
+      1,
+      "aqua jet"
+    ]
+  ],
+  "AERODACTYL": [
+    [
+      1,
+      "wing attack"
+    ],
+    [
+      1,
+      "agility"
+    ],
+    [
+      1,
+      "bite"
+    ],
+    [
+      1,
+      "scary face"
+    ],
+    [
+      25,
+      "ancient power"
+    ],
+    [
+      33,
+      "crunch"
+    ],
+    [
+      41,
+      "take down"
+    ],
+    [
+      49,
+      "supersonic"
+    ],
+    [
+      57,
+      "hyper beam"
+    ]
+  ],
+  "SNORLAX": [
+    [
+      1,
+      "tackle"
+    ],
+    [
+      1,
+      "amnesia"
+    ],
+    [
+      1,
+      "defense curl"
+    ],
+    [
+      1,
+      "lick"
+    ],
+    [
+      9,
+      "rest"
+    ],
+    [
+      17,
+      "yawn"
+    ],
+    [
+      25,
+      "body slam"
+    ],
+    [
+      33,
+      "sleep talk"
+    ],
+    [
+      41,
+      "belly drum"
+    ],
+    [
+      49,
+      "snore"
+    ],
+    [
+      57,
+      "block"
+    ],
+    [
+      65,
+      "hyper beam"
+    ]
+  ],
+  "ARTICUNO": [
+    [
+      1,
+      "gust"
+    ],
+    [
+      1,
+      "powder snow"
+    ],
+    [
+      1,
+      "mist"
+    ],
+    [
+      1,
+      "ice shard"
+    ],
+    [
+      13,
+      "mind reader"
+    ],
+    [
+      25,
+      "ancient power"
+    ],
+    [
+      37,
+      "agility"
+    ],
+    [
+      49,
+      "ice beam"
+    ],
+    [
+      61,
+      "reflect"
+    ],
+    [
+      73,
+      "hail"
+    ],
+    [
+      85,
+      "blizzard"
+    ]
+  ],
+  "ZAPDOS": [
+    [
+      1,
+      "peck"
+    ],
+    [
+      1,
+      "thunder shock"
+    ],
+    [
+      1,
+      "thunder wave"
+    ],
+    [
+      1,
+      "light screen"
+    ],
+    [
+      13,
+      "ancient power"
+    ],
+    [
+      25,
+      "charge"
+    ],
+    [
+      37,
+      "agility"
+    ],
+    [
+      49,
+      "thunderbolt"
+    ],
+    [
+      61,
+      "rain dance"
+    ],
+    [
+      73,
+      "drill peck"
+    ],
+    [
+      85,
+      "thunder"
+    ]
+  ],
+  "MOLTRES": [
+    [
+      1,
+      "wing attack"
+    ],
+    [
+      1,
+      "ember"
+    ],
+    [
+      1,
+      "fire spin"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      13,
+      "ancient power"
+    ],
+    [
+      25,
+      "agility"
+    ],
+    [
+      37,
+      "endure"
+    ],
+    [
+      49,
+      "flamethrower"
+    ],
+    [
+      61,
+      "sunny day"
+    ],
+    [
+      73,
+      "air slash"
+    ],
+    [
+      85,
+      "fire blast"
+    ]
+  ],
+  "DRATINI": [
+    [
+      1,
+      "wrap"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "thunder wave"
+    ],
+    [
+      11,
+      "dragon rage"
+    ],
+    [
+      20,
+      "slam"
+    ],
+    [
+      30,
+      "agility"
+    ],
+    [
+      40,
+      "dragon tail"
+    ],
+    [
+      50,
+      "aqua tail"
+    ],
+    [
+      60,
+      "dragon dance"
+    ]
+  ],
+  "DRAGONAIR": [
+    [
+      1,
+      "wrap"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "thunder wave"
+    ],
+    [
+      1,
+      "dragon rage"
+    ],
+    [
+      20,
+      "slam"
+    ],
+    [
+      30,
+      "agility"
+    ],
+    [
+      40,
+      "dragon tail"
+    ],
+    [
+      50,
+      "aqua tail"
+    ],
+    [
+      60,
+      "dragon dance"
+    ],
+    [
+      70,
+      "hyper beam"
+    ]
+  ],
+  "DRAGONITE": [
+    [
+      1,
+      "wrap"
+    ],
+    [
+      1,
+      "leer"
+    ],
+    [
+      1,
+      "thunder wave"
+    ],
+    [
+      1,
+      "dragon rage"
+    ],
+    [
+      1,
+      "slam"
+    ],
+    [
+      1,
+      "agility"
+    ],
+    [
+      1,
+      "dragon tail"
+    ],
+    [
+      1,
+      "aqua tail"
+    ],
+    [
+      1,
+      "dragon dance"
+    ],
+    [
+      55,
+      "extreme speed"
+    ],
+    [
+      70,
+      "hyper beam"
+    ]
+  ],
+  "MEWTWO": [
+    [
+      1,
+      "confusion"
+    ],
+    [
+      1,
+      "disable"
+    ],
+    [
+      1,
+      "mist"
+    ],
+    [
+      1,
+      "safeguard"
+    ],
+    [
+      11,
+      "psych up"
+    ],
+    [
+      11,
+      "swift"
+    ],
+    [
+      21,
+      "future sight"
+    ],
+    [
+      21,
+      "amnesia"
+    ],
+    [
+      31,
+      "recover"
+    ],
+    [
+      31,
+      "barrier"
+    ],
+    [
+      41,
+      "psychic"
+    ],
+    [
+      41,
+      "psych up"
+    ],
+    [
+      51,
+      "mist"
+    ],
+    [
+      51,
+      "me first"
+    ],
+    [
+      61,
+      "psych up"
+    ],
+    [
+      61,
+      "hyper beam"
+    ],
+    [
+      71,
+      "safeguard"
+    ]
+  ],
+  "MEW": [
+    [
+      1,
+      "pound"
+    ],
+    [
+      10,
+      "transform"
+    ],
+    [
+      20,
+      "mega punch"
+    ],
+    [
+      30,
+      "metronome"
+    ],
+    [
+      40,
+      "psychic"
+    ]
+  ]
+}

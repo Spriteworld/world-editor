@@ -1,0 +1,15 @@
+{
+  "castform": ["Hail", "Normal", "Rain", "Sunny"], 
+  "darmanitan": ["Standard", "Zen"], 
+  "deoxys": ["Attack", "Defense", "Normal", "Speed"], 
+  "eevee": ["Partner"], 
+  "keldeo": ["Resolute"], 
+  "kyurem": ["Black", "White"], 
+  "landorus": ["Incarnate", "Therian"], 
+  "meloetta": ["Aria", "Pirouette"], 
+  "mr mime": ["Galar"], 
+  "pikachu": ["Partner"], 
+  "thundurus": ["Incarnate", "Therian"], 
+  "tornadus": ["Incarnate", "Therian"], 
+  "unown": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", "!", "?"]
+}

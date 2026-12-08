@@ -1,0 +1,28 @@
+{
+  "name": "@spriteworld/worldeditor",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "tauri:build-win": "vite build && cargo xwin build --release --target x86_64-pc-windows-msvc --features custom-protocol --manifest-path src-tauri/Cargo.toml",
+    "python:fetch": "node scripts/fetch-python.mjs",
+    "python:fetch-win": "node scripts/fetch-python.mjs --target x86_64-pc-windows-msvc"
+  },
+  "dependencies": {
+    "@spriteworld/pokemon-data": "../data",
+    "@tauri-apps/api": "^2",
+    "@tailwindcss/vite": "^4.2.2",
+    "tailwindcss": "^4.2.2",
+    "vue": "3.5.13"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@vitejs/plugin-vue": "^5.2.4",
+    "vite": "^6.4.1"
+  }
+}

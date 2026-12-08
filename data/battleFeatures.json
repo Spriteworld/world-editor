@@ -1,0 +1,610 @@
+[
+  {
+    "key": "physicalSpecialSplit",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Physical or special by the move's category instead of its type",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "critStages",
+    "values": [
+      "gen1",
+      "gen2",
+      "gen3",
+      "gen6",
+      "gen7"
+    ],
+    "description": "Critical-hit chance: gen1 by base Speed; gen2, gen3, gen6, gen7 by stage tables",
+    "defaults": {
+      "1": "gen1",
+      "2": "gen2",
+      "3": "gen3",
+      "4": "gen3",
+      "5": "gen3",
+      "6": "gen6",
+      "7": "gen7",
+      "8": "gen7",
+      "9": "gen7"
+    }
+  },
+  {
+    "key": "typeChart",
+    "values": [
+      "gen1",
+      "gen2",
+      "modern"
+    ],
+    "description": "gen1: the Gen 1 chart; gen2: the Gen 2–5 chart (Steel, Dark); modern: the Gen 6+ chart with Fairy and Fairy typings",
+    "defaults": {
+      "1": "gen1",
+      "2": "gen2",
+      "3": "gen2",
+      "4": "gen2",
+      "5": "gen2",
+      "6": "modern",
+      "7": "modern",
+      "8": "modern",
+      "9": "modern"
+    }
+  },
+  {
+    "key": "abilities",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Pokémon have abilities",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "heldItems",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Held items work in battle",
+    "defaults": {
+      "1": false,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "retargetFaintedTargets",
+    "values": [
+      true,
+      false
+    ],
+    "description": "A one-target move whose target fainted: true hits another foe, false fails",
+    "defaults": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "criticalCapture",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Critical captures",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "catchExp",
+    "values": [
+      true,
+      false
+    ],
+    "description": "EXP for catching a Pokémon",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "expShare",
+    "values": [
+      "hold-item",
+      "key-item",
+      "toggle",
+      "always-on"
+    ],
+    "description": "Exp. Share: hold-item (held, splits the EXP); key-item (party-wide while the key item is in the bag and switched on); toggle (party-wide while switched on, no item); always-on (party-wide)",
+    "defaults": {
+      "1": "hold-item",
+      "2": "hold-item",
+      "3": "hold-item",
+      "4": "hold-item",
+      "5": "hold-item",
+      "6": "key-item",
+      "7": "key-item",
+      "8": "always-on",
+      "9": "always-on"
+    }
+  },
+  {
+    "key": "badgeBoosts",
+    "values": [
+      "gen1",
+      "gen2",
+      "gen3",
+      "none"
+    ],
+    "description": "Badge stat boosts for the player's Pokémon (from player.badges): gen1 / gen2 ×9/8 on the staged stat, gen3 ×1.1, each with its own badge-to-stat table; none: off",
+    "defaults": {
+      "1": "gen1",
+      "2": "gen2",
+      "3": "gen3",
+      "4": "none",
+      "5": "none",
+      "6": "none",
+      "7": "none",
+      "8": "none",
+      "9": "none"
+    }
+  },
+  {
+    "key": "pickupTable",
+    "values": [
+      "emerald",
+      "frlg"
+    ],
+    "description": "Items Pickup finds after a win: emerald (by level, with rare rolls) or frlg (berries, one table)",
+    "defaults": {
+      "1": "emerald",
+      "2": "emerald",
+      "3": "emerald",
+      "4": "emerald",
+      "5": "emerald",
+      "6": "emerald",
+      "7": "emerald",
+      "8": "emerald",
+      "9": "emerald"
+    }
+  },
+  {
+    "key": "blackoutMoney",
+    "values": [
+      "half",
+      "badges"
+    ],
+    "description": "Money lost on a blackout (charged by the game): half (half the money; Gen 1–3, RSE) or badges (highest level × the badge-count table; FRLG, Gen 4+)",
+    "defaults": {
+      "1": "half",
+      "2": "half",
+      "3": "half",
+      "4": "badges",
+      "5": "badges",
+      "6": "badges",
+      "7": "badges",
+      "8": "badges",
+      "9": "badges"
+    }
+  },
+  {
+    "key": "canTrainerMonBeShiny",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Trainer Pokémon can be shiny at the normal odds (the games never allow it: pokeemerald OT_ID_RANDOM_NO_SHINY). A team entry marked shiny is shiny either way",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": false,
+      "7": false,
+      "8": false,
+      "9": false
+    }
+  },
+  {
+    "key": "useModernCritMultiplier",
+    "values": [
+      true,
+      false
+    ],
+    "description": "A critical hit does ×1.5 instead of ×2",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "useModernSpreadMultiplier",
+    "values": [
+      true,
+      false
+    ],
+    "description": "A spread move with two or more defenders up does ×0.75 instead of ×0.5",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "useModernBurnDamage",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Burn does 1/16 a turn instead of 1/8",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": false,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "useModernParalysisSpeed",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Paralysis halves Speed instead of quartering it",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": false,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "useModernSleepTurns",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Sleep lasts 1–3 turns (else the generation's own; Gen 4's 1–4 from Gen 5 on)",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "useModernConfusionSelfHit",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Confusion self-hit chance 1/3 instead of 1/2",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": false,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "useModernAbilityWeather",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Drizzle / Drought / Sand Stream weather lasts 5 turns instead of until replaced",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "useModernSandstormSpDef",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Rock types get Sp. Def ×1.5 in a sandstorm (Gen 4+; pokeemerald-expansion B_SANDSTORM_SPDEF_BOOST)",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "useModernBlizzard",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Blizzard never misses in hail or snow (Gen 4+; pokeemerald-expansion B_BLIZZARD_HAIL)",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "iceWeather",
+    "values": [
+      "HAIL",
+      "SNOW"
+    ],
+    "description": "The weather Snow Warning and the Hail move set: hail, or Gen 9 snow (no damage, Ice types Def ×1.5; pokeemerald-expansion B_SNOW_WARNING / B_PREFERRED_ICE_WEATHER)",
+    "defaults": {
+      "1": "HAIL",
+      "2": "HAIL",
+      "3": "HAIL",
+      "4": "HAIL",
+      "5": "HAIL",
+      "6": "HAIL",
+      "7": "HAIL",
+      "8": "HAIL",
+      "9": "SNOW"
+    }
+  },
+  {
+    "key": "useModernMultiHitOdds",
+    "values": [
+      true,
+      false
+    ],
+    "description": "2–5 hit moves: 35/35/15/15% instead of 3/8 3/8 1/8 1/8",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "useModernSpreadTargets",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Any move hitting two or more targets is a spread move (else only moves hitting both foes)",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "useModernSpikes",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Spikes stack to 3 layers (1/8, 1/6, 1/4) instead of 1 layer (1/8)",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "useModernScaledExp",
+    "values": [
+      true,
+      false
+    ],
+    "description": "EXP scaled by the level difference (Gen 5, Gen 7+) instead of flat",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": true,
+      "6": false,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "useModernExpSplit",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Every participant gets the full EXP and an Exp. Share holder half of it, instead of sharing it out (Gen 6+)",
+    "defaults": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  {
+    "key": "abilityGen",
+    "description": "Abilities behave as they did in generation N (3 = Gen 3 … 9 = the latest), whatever the battle's generation: from 4 Static / Cute Charm … trigger 30% of the time, Volt Absorb blocks status moves and Lightning Rod draws allies' Electric moves; from 5 Lightning Rod / Storm Drain absorb (Sp. Atk +1), Sturdy survives a hit from full HP and Synchronize passes on Toxic. Passives only get abilities from generation N or earlier",
+    "defaults": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 4,
+      "5": 5,
+      "6": 6,
+      "7": 7,
+      "8": 8,
+      "9": 9
+    }
+  },
+  {
+    "key": "expMultiplier",
+    "description": "EXP from a defeated Pokémon ×N, after every other boost (a world rule: 2 = double EXP, 0 = none); a non-zero grant stays at least 1. EVs and stat exp are not changed",
+    "defaults": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1
+    }
+  },
+  {
+    "key": "faithfulBugsGen1",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Gen 1 cartridge bugs (Focus Energy, 1/256 miss, Ghost vs Psychic, …)",
+    "defaults": {
+      "1": true,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": false,
+      "7": false,
+      "8": false,
+      "9": false
+    }
+  },
+  {
+    "key": "faithfulBugsGen2",
+    "values": [
+      true,
+      false
+    ],
+    "description": "Gen 2 cartridge bugs (catch status bonus, Moon / Love Ball, Foresight accuracy, …)",
+    "defaults": {
+      "1": false,
+      "2": true,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": false,
+      "7": false,
+      "8": false,
+      "9": false
+    }
+  }
+]

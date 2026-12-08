@@ -1,0 +1,158 @@
+{
+  "POKEMON_BLUE": {
+    "id": "POKEMON BLUE",
+    "generation": 1
+  },
+  "POKEMON_RED": {
+    "id": "POKEMON RED",
+    "generation": 1
+  },
+  "POKEMON_GREEN": {
+    "id": "POKEMON GREEN",
+    "generation": 1
+  },
+  "POKEMON_YELLOW": {
+    "id": "POKEMON YELL",
+    "generation": 1
+  },
+  "POKEMON_GOLD": {
+    "id": "POKEMON_GLDA",
+    "generation": 2
+  },
+  "POKEMON_SILVER": {
+    "id": "POKEMON_SLVA",
+    "generation": 2
+  },
+  "POKEMON_CRYSTAL": {
+    "id": "PM_CRYSTAL",
+    "generation": 2
+  },
+  "POKEMON_RUBY": {
+    "id": "POKEMON RUBY",
+    "generation": 3
+  },
+  "POKEMON_SAPPHIRE": {
+    "id": "POKEMON SAPP",
+    "generation": 3
+  },
+  "POKEMON_FIRE_RED": {
+    "id": "POKEMON FIRE",
+    "generation": 3
+  },
+  "POKEMON_LEAF_GREEN": {
+    "id": "POKEMON LEAF",
+    "generation": 3
+  },
+  "POKEMON_EMERALD": {
+    "id": "POKEMON EMER",
+    "generation": 3
+  },
+  "POKEMON_DIAMOND": {
+    "id": "POKEMON D",
+    "generation": 4
+  },
+  "POKEMON_PEARL": {
+    "id": "POKEMON P",
+    "generation": 4
+  },
+  "POKEMON_PLATINUM": {
+    "id": "POKEMON PL",
+    "generation": 4
+  },
+  "POKEMON_HEART_GOLD": {
+    "id": "POKEMON HG",
+    "generation": 4
+  },
+  "POKEMON_SOUL_SILVER": {
+    "id": "POKEMON SS",
+    "generation": 4
+  },
+  "POKEMON_BLACK": {
+    "id": "POKEMON B",
+    "generation": 5
+  },
+  "POKEMON_WHITE": {
+    "id": "POKEMON W",
+    "generation": 5
+  },
+  "POKEMON_BLACK_2": {
+    "id": "POKEMON B2",
+    "generation": 5
+  },
+  "POKEMON_WHITE_2": {
+    "id": "POKEMON W2",
+    "generation": 5
+  },
+  "POKEMON_X": {
+    "id": "POKEMON X",
+    "generation": 6
+  },
+  "POKEMON_Y": {
+    "id": "POKEMON Y",
+    "generation": 6
+  },
+  "POKEMON_OMEGA_RUBY": {
+    "id": "POKEMON OR",
+    "generation": 6
+  },
+  "POKEMON_ALPHA_SAPPHIRE": {
+    "id": "POKEMON AS",
+    "generation": 6
+  },
+  "POKEMON_SUN": {
+    "id": "POKEMON S",
+    "generation": 7
+  },
+  "POKEMON_MOON": {
+    "id": "POKEMON M",
+    "generation": 7
+  },
+  "POKEMON_ULTRA_SUN": {
+    "id": "POKEMON USUN",
+    "generation": 7
+  },
+  "POKEMON_ULTRA_MOON": {
+    "id": "POKEMON UMOON",
+    "generation": 7
+  },
+  "POKEMON_LETS_GO_PIKACHU": {
+    "id": "POKEMON LGPI",
+    "generation": 7
+  },
+  "POKEMON_LETS_GO_EEVEE": {
+    "id": "POKEMON LGEV",
+    "generation": 7
+  },
+  "POKEMON_SWORD": {
+    "id": "POKEMON SW",
+    "generation": 8
+  },
+  "POKEMON_SHIELD": {
+    "id": "POKEMON SH",
+    "generation": 8
+  },
+  "POKEMON_BRILLIANT_DIAMOND": {
+    "id": "POKEMON BD",
+    "generation": 8
+  },
+  "POKEMON_SHINING_PEARL": {
+    "id": "POKEMON SP",
+    "generation": 8
+  },
+  "POKEMON_LEGENDS_ARCEUS": {
+    "id": "POKEMON LA",
+    "generation": 8
+  },
+  "POKEMON_SCARLET": {
+    "id": "POKEMON SCARLET",
+    "generation": 9
+  },
+  "POKEMON_VIOLET": {
+    "id": "POKEMON VIOLET",
+    "generation": 9
+  },
+  "POKEMON_CHAMPIONS": {
+    "id": "POKEMON CHAMP",
+    "generation": 9
+  }
+}
