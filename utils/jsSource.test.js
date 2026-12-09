@@ -5,7 +5,7 @@ import {
   findDefaultExportObject, skipBalanced,
 } from './jsSource.js';
 
-const SRC = `import { GAMES } from '@spriteworld/pokemon-data';
+const SRC = `import { GAMES } from '@spriteworld/data';
 
 export default {
   /** The id. */
@@ -134,7 +134,7 @@ describe('serializeGameDefSource / formatJsValue', () => {
   test('a new file parses back', () => {
     const d = { id: 'x', game: 'GAMES.POKEMON_FIRE_RED', startTile: { x: 0, y: 0 }, starterMon: [1, 4, 7], battleFeatures: {} };
     const src = serializeGameDefSource(d);
-    expect(src.startsWith("import { GAMES } from '@spriteworld/pokemon-data';")).toBe(true);
+    expect(src.startsWith("import { GAMES } from '@spriteworld/data';")).toBe(true);
     expect(src).toContain('  game: GAMES.POKEMON_FIRE_RED,');
     expect(parseGameDefSource(src)).toEqual(d);
   });

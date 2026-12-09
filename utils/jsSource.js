@@ -351,7 +351,7 @@ export function patchGameDefSource(src, next) {
   const orig = parseGameDefSource(src);
   const out = patchObjectSource(src, open, orig, next);
   if (/\bGAMES\./.test(out) && !/import\s*\{[^}]*\bGAMES\b[^}]*\}/.test(out)) {
-    return `import { GAMES } from '@spriteworld/pokemon-data';\n\n${out}`;
+    return `import { GAMES } from '@spriteworld/data';\n\n${out}`;
   }
   return out;
 }
@@ -360,6 +360,6 @@ export function patchGameDefSource(src, next) {
 export function serializeGameDefSource(obj) {
   const entries = Object.entries(obj).filter(([, v]) => v !== undefined);
   const body = entries.map(([k, v]) => `  ${formatKey(k)}: ${formatJsValue(v, '  ')},`).join('\n');
-  const head = /\bGAMES\./.test(body) ? "import { GAMES } from '@spriteworld/pokemon-data';\n\n" : '';
+  const head = /\bGAMES\./.test(body) ? "import { GAMES } from '@spriteworld/data';\n\n" : '';
   return `${head}export default {\n${body}${body ? '\n' : ''}};\n`;
 }

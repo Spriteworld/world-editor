@@ -14,7 +14,7 @@
     "python:fetch-win": "node scripts/fetch-python.mjs --target x86_64-pc-windows-msvc"
   },
   "dependencies": {
-    "@spriteworld/pokemon-data": "../data",
+    "@spriteworld/data": "../data",
     "@tauri-apps/api": "^2",
     "@tailwindcss/vite": "^4.2.2",
     "tailwindcss": "^4.2.2",

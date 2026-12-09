@@ -2,8 +2,8 @@
 const path = require('path');
 const fs = require('fs');
 
-// The data project's built (CommonJS) output, by package name: @spriteworld/pokemon-data/dist.
-const data = (file) => require(`@spriteworld/pokemon-data/dist/${file}`);
+// The data project's built (CommonJS) output, by package name: @spriteworld/data/dist.
+const data = (file) => require(`@spriteworld/data/dist/${file}`);
 const outDir = path.resolve(__dirname, '../data');
 
 const TYPES = data('types/definitions.js');

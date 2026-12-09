@@ -62,7 +62,7 @@ pub fn create_world(name: String) -> Result<(), String> {
     fs::write(dir.join("pokedex.js"), empty_export).map_err(|e| e.to_string())?;
     fs::write(dir.join("sounds.json"), "{}\n").map_err(|e| e.to_string())?;
     let gamedef = format!(
-        "import {{ GAMES }} from '@spriteworld/pokemon-data';\n\nexport default {{\n  id: {:?},\n  name: {:?},\n}};\n",
+        "import {{ GAMES }} from '@spriteworld/data';\n\nexport default {{\n  id: {:?},\n  name: {:?},\n}};\n",
         name, name
     );
     fs::write(dir.join("gameDef.js"), gamedef).map_err(|e| e.to_string())?;
@@ -358,7 +358,7 @@ pub fn put_flags(world: String, categories: Vec<js_parse::FlagCategory>) -> Resu
 // ── Items ───────────────────────────────────────────────────────────────────
 
 /// A new world's items.js: the standard layout (utils/itemsSource.js generateItemsSource({})).
-const EMPTY_ITEMS_JS: &str = "import { Items, ITEM_IDS } from '@spriteworld/pokemon-data';\n\nconst entries = [\n];\n\n// Each entry is keyed at registration by its string id (instance.getId()),\n// e.g. 'potion' \u{2014} see ITEM_IDS in @spriteworld/pokemon-data.\nconst items = entries.map(({ cls, ...overrides }) => ({ instance: new cls(), ...overrides }));\n\nexport default {\n  items,\n};\n";
+const EMPTY_ITEMS_JS: &str = "import { Items, ITEM_IDS } from '@spriteworld/data';\n\nconst entries = [\n];\n\n// Each entry is keyed at registration by its string id (instance.getId()),\n// e.g. 'potion' \u{2014} see ITEM_IDS in @spriteworld/data.\nconst items = entries.map(({ cls, ...overrides }) => ({ instance: new cls(), ...overrides }));\n\nexport default {\n  items,\n};\n";
 
 /// Raw sources; the client parses and patches them (utils/itemsSource.js) so comments survive.
 #[derive(Serialize)]

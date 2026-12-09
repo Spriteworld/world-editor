@@ -428,7 +428,7 @@ watch(() => props.world, load, { immediate: true });
     <div v-else-if="activeTab === 'world'">
       <p class="text-[10px] text-gray-500 mb-3">
         Items defined by this world (story and key items), one class per file in
-        <span class="font-mono">worlds/{{ world }}/items/</span>. Items from <span class="font-mono">@spriteworld/pokemon-data</span>
+        <span class="font-mono">worlds/{{ world }}/items/</span>. Items from <span class="font-mono">@spriteworld/data</span>
         are edited in the data project.
       </p>
       <div class="space-y-3">

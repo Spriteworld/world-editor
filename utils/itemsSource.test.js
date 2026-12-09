@@ -5,7 +5,7 @@ import {
   parseItemClass, patchItemClass, generateItemClass, classNameFromName, itemIdFromName,
 } from './itemsSource.js';
 
-const SRC = `import { Items, ITEM_IDS } from '@spriteworld/pokemon-data';
+const SRC = `import { Items, ITEM_IDS } from '@spriteworld/data';
 
 // Story items.
 import Tea from './items/Tea.js';
@@ -135,7 +135,7 @@ describe('patchItemsSource', () => {
 });
 
 describe('world item classes', () => {
-  const TEA = `import { BaseItem } from '@spriteworld/pokemon-data';
+  const TEA = `import { BaseItem } from '@spriteworld/data';
 
 export default class Tea extends BaseItem {
   constructor() {

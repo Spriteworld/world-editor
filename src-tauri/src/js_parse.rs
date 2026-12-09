@@ -136,7 +136,7 @@ pub fn serialize_gamedef_file(obj: &Value) -> String {
     };
 
     let mut lines = vec![
-        "import { GAMES } from '@spriteworld/pokemon-data';".to_string(),
+        "import { GAMES } from '@spriteworld/data';".to_string(),
         String::new(),
         "export default {".to_string(),
     ];

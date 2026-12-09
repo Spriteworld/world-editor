@@ -4,7 +4,7 @@
  *
  * items.js (the format worlds/kanto/items.js uses):
  *
- *   import { Items, ITEM_IDS } from '@spriteworld/pokemon-data';
+ *   import { Items, ITEM_IDS } from '@spriteworld/data';
  *   import Tea from './items/Tea.js';               // world item classes
  *   const entries = [
  *     // Medicine — HP                                  (comments kept)
@@ -90,15 +90,15 @@ export function parseItemsSource(src) {
 export function generateItemsSource({ entries = [], worldImports = {}, defaultMartItems = null }) {
   const imports = Object.entries(worldImports).map(([id, file]) => `import ${id} from './items/${file}';`);
   const lines = [
-    "import { Items, ITEM_IDS } from '@spriteworld/pokemon-data';",
-    ...(imports.length ? ['', '// World items — defined in this world, not in @spriteworld/pokemon-data.', ...imports] : []),
+    "import { Items, ITEM_IDS } from '@spriteworld/data';",
+    ...(imports.length ? ['', '// World items — defined in this world, not in @spriteworld/data.', ...imports] : []),
     '',
     'const entries = [',
     ...entries.map(e => `  ${formatEntry(e)},`),
     '];',
     '',
     '// Each entry is keyed at registration by its string id (instance.getId()),',
-    "// e.g. 'potion' — see ITEM_IDS in @spriteworld/pokemon-data.",
+    "// e.g. 'potion' — see ITEM_IDS in @spriteworld/data.",
     'const items = entries.map(({ cls, ...overrides }) => ({ instance: new cls(), ...overrides }));',
     '',
     'export default {',
@@ -247,7 +247,7 @@ export function generateItemClass(className, fields) {
     .filter(k => fields[k] !== undefined && fields[k] !== '' && !(Array.isArray(fields[k]) && !fields[k].length))
     .map(k => `      ${k}: ${formatJsValue(fields[k], '      ')},`)
     .join('\n');
-  return `import { BaseItem } from '@spriteworld/pokemon-data';
+  return `import { BaseItem } from '@spriteworld/data';
 
 export default class ${className} extends BaseItem {
   constructor() {

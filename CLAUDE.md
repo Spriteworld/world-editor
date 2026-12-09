@@ -14,7 +14,7 @@ npm run tauri:build  # Tauri desktop app (release)
 npx vitest run --globals          # Run all tests
 npx vitest run --globals utils/parseScript.test.js  # Single test file
 
-# Rebuild static data files in data/ from @spriteworld/pokemon-data/dist (the data project, linked as a dependency; build it first)
+# Rebuild static data files in data/ from @spriteworld/data/dist (the data project, linked as a dependency; build it first)
 node scripts/build-base-data.cjs
 
 # Portable Python (+ Pillow) for the desktop app to run worlds/_mapbuild/update_maps.py (docs: character's docs/master-maps.md)
