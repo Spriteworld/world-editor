@@ -7,6 +7,7 @@ import FieldEnum from './fields/FieldEnum.vue';
 import FieldList from './fields/FieldList.vue';
 import FieldSearchSelect from './fields/FieldSearchSelect.vue';
 import FieldParallelBranches from './fields/FieldParallelBranches.vue';
+import FieldClassList from './fields/FieldClassList.vue';
 import TrainerPokemonEditor from './TrainerPokemonEditor.vue';
 import { displayName, DESCRIPTIONS, REQUIRED_FIELDS } from '../utils/commandMeta.js';
 
@@ -96,6 +97,22 @@ function onExtraInput(str) {
   const next = { ...props.command };
   for (const k of Object.keys(extraFields.value)) delete next[k];
   emit('update:command', { ...next, ...parsed });
+}
+
+/**
+ * The class a list field's entries are, when the schema names a data class for them
+ * (start_battle.items: `inventory-entry`). Tiled stores it as the type of the member's
+ * template entry. Command classes are scripts, not data, so they don't count.
+ */
+function classListType(member) {
+  const t = Array.isArray(member.value) ? member.value[0]?.propertyType : null;
+  return t && !t.startsWith('cmd-') && typeRegistry.objSchemas.has(t) ? t : null;
+}
+
+function isClassList(member) {
+  const t = classListType(member);
+  const val = props.command[member.name];
+  return !!t && (val == null || (Array.isArray(val) && val.every(item => item?.propertytype === t && item?.type === 'class')));
 }
 
 /** A list field holds commands (edited as a script) unless it holds anything else. */
@@ -217,6 +234,12 @@ function onClassFieldInput(name, str) {
           />
           <TrainerPokemonEditor
             v-else-if="member.type === 'list' && member.name === 'team'"
+            :modelValue="command[member.name] ?? []"
+            @update:modelValue="updateField(member.name, $event)"
+          />
+          <FieldClassList
+            v-else-if="member.type === 'list' && isClassList(member)"
+            :itemType="classListType(member)"
             :modelValue="command[member.name] ?? []"
             @update:modelValue="updateField(member.name, $event)"
           />

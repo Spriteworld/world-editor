@@ -155,22 +155,47 @@ export function findDefaultExportObject(src) {
 /**
  * Evaluate a JS expression from a world file. `GAMES.X` becomes the string
  * 'GAMES.X' and `ITEM_IDS.X` the string 'ITEM_IDS.X', so they round-trip.
+ * Each name in `refs` (bindings the file imports, such as gameDef's `dex: pokedex`)
+ * becomes `{ $ref: name }`, which formatJsValue writes back as the bare name.
  */
-export function evalLiteral(text) {
+export function evalLiteral(text, refs = []) {
   const constants = prefix => new Proxy({}, { get: (_, k) => `${prefix}.${String(k)}` });
+  const names = refs.filter(n => IDENT_RE.test(n) && !CONSTANT_NAMES.includes(n));
   // eslint-disable-next-line no-new-func
-  return new Function('GAMES', 'ITEM_IDS', `return (${text});`)(constants('GAMES'), constants('ITEM_IDS'));
+  return new Function(...CONSTANT_NAMES, ...names, `return (${text});`)(
+    ...CONSTANT_NAMES.map(constants), ...names.map(n => ({ $ref: n })));
+}
+
+/** The local names a module's `import` statements bind: default, named (`a as b` → b) and namespace imports. */
+export function importedNames(src) {
+  const names = [];
+  for (const m of src.matchAll(/^\s*import\s+([^'";]+?)\s+from\s+['"][^'"]+['"]/gm)) {
+    const clause = m[1];
+    const braces = /\{([^}]*)\}/.exec(clause);
+    if (braces) {
+      for (const part of braces[1].split(',')) {
+        const name = part.trim().split(/\s+as\s+/).pop().trim();
+        if (name) names.push(name);
+      }
+    }
+    const ns = /\*\s+as\s+([A-Za-z_$][\w$]*)/.exec(clause);
+    if (ns) names.push(ns[1]);
+    const def = /^\s*([A-Za-z_$][\w$]*)\s*(,|$)/.exec(clause.replace(/\{[^}]*\}/, ''));
+    if (def) names.push(def[1]);
+  }
+  return names;
 }
 
 /** Parse gameDef.js source to a plain object (null when there is no default export object). */
 export function parseGameDefSource(src) {
   const open = findDefaultExportObject(src);
   if (open < 0) return null;
-  return evalLiteral(src.slice(open, skipBalanced(src, open)));
+  return evalLiteral(src.slice(open, skipBalanced(src, open)), importedNames(src));
 }
 
 // ── Formatting ──────────────────────────────────────────────────────────────
 
+const CONSTANT_NAMES = ['GAMES', 'ITEM_IDS'];
 const CONSTANT_RE = /^(GAMES|ITEM_IDS)\.\w+$/;
 export const IDENT_RE = /^[A-Za-z_$][\w$]*$/;
 
@@ -178,8 +203,18 @@ export function isPlainObject(v) {
   return v !== null && typeof v === 'object' && !Array.isArray(v);
 }
 
+/** `{ $ref: name }`: a reference to an imported binding (see evalLiteral). */
+export function isRef(v) {
+  return isPlainObject(v) && Object.keys(v).length === 1 && typeof v.$ref === 'string' && IDENT_RE.test(v.$ref);
+}
+
 function isPrimitive(v) {
   return v === null || typeof v !== 'object';
+}
+
+/** A value written as one short token: a primitive or a reference. */
+function isInline(v) {
+  return isPrimitive(v) || isRef(v);
 }
 
 export function deepEqual(a, b) {
@@ -207,9 +242,10 @@ export function formatJsValue(v, indent = '') {
   }
   if (v === undefined) return 'undefined';
   if (isPrimitive(v)) return String(v);
+  if (isRef(v)) return v.$ref;
   const inner = indent + '  ';
   if (Array.isArray(v)) {
-    if (v.every(isPrimitive)) {
+    if (v.every(isInline)) {
       const line = `[${v.map(x => formatJsValue(x)).join(', ')}]`;
       if (line.length <= 80) return line;
     }
@@ -218,7 +254,7 @@ export function formatJsValue(v, indent = '') {
   }
   const entries = Object.entries(v).filter(([, x]) => x !== undefined);
   if (!entries.length) return '{}';
-  if (entries.every(([, x]) => isPrimitive(x))) {
+  if (entries.every(([, x]) => isInline(x))) {
     const line = `{ ${entries.map(([k, x]) => `${formatKey(k)}: ${formatJsValue(x)}`).join(', ')} }`;
     if (line.length <= 80) return line;
   }

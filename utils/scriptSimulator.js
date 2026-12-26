@@ -228,6 +228,8 @@ export function cmdSummary(cmd) {
       return `warp player → ${cmd.map || ''} ${cmd.anchor || `(${cmd.x},${cmd.y})`}`;
     case 'cmd-warp_npc':
       return `warp ${cmd.character || '?'} → ${cmd.anchor || `(${cmd.x},${cmd.y})`}`;
+    case 'cmd-warp_to_variant':
+      return `switch to variant ${cmd.variant ? `"${cmd.variant}"` : '(base map)'}`;
     case 'cmd-look':
     case 'cmd-look-npc':
       return `${cmd.target || 'player'} face ${cmd.direction || '?'}`;
@@ -248,6 +250,24 @@ export function cmdSummary(cmd) {
       return `if flag ${cmd.key || '?'}`;
     case 'cmd-wait':
       return `wait ${cmd.ms || cmd.duration || '?'}ms`;
+    case 'cmd-quest_start':
+    case 'cmd-quest_complete':
+    case 'cmd-quest_fail':
+      return `${type.replace('quest_', '')} quest ${cmd.quest || '?'}`;
+    case 'cmd-quest_advance':
+      return `advance quest ${cmd.quest || '?'}${cmd.stage !== undefined && cmd.stage !== '' ? ` → stage ${cmd.stage}` : ''}`;
+    case 'cmd-if_quest':
+      return `if quest ${cmd.quest || '?'}`;
+    case 'cmd-give_money':
+      return `give ₽${cmd.amount ?? '?'}`;
+    case 'cmd-take_money':
+      return `take ₽${cmd.amount ?? '?'}`;
+    case 'cmd-if_money':
+      return `if money ${cmd.comparison || 'gte'} ₽${cmd.amount ?? '?'}`;
+    case 'cmd-rearm_trainer':
+      return `rearm ${cmd.trainer || '?'}`;
+    case 'cmd-trade_item':
+      return `trade ${cmd.give_qty || 1}× ${cmd.give || '?'} → ${cmd.get_qty || 1}× ${cmd.get || '?'}`;
     default:
       return type;
   }

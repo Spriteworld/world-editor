@@ -15,17 +15,15 @@ export function serializeCmd(cmd) {
 
   for (const [k, v] of Object.entries(props)) {
     if (k === 'branches' && _type === 'cmd-parallel' && Array.isArray(v)) {
-      // Flatten array-of-arrays back to Tiled's single-command-per-branch shorthand
-      const flat = [];
+      // A one-command lane is saved as Tiled's shorthand (the command itself); a longer lane
+      // as a `branch` wrapper, so its commands still run in order. Empty lanes are dropped.
+      const lanes = [];
       for (const lane of v) {
-        if (Array.isArray(lane)) {
-          for (const c of lane) {
-            const s = serializeCmd(c);
-            if (s) flat.push(s);
-          }
-        }
+        const cmds = (Array.isArray(lane) ? lane : []).map(serializeCmd).filter(Boolean);
+        if (cmds.length === 1) lanes.push(cmds[0]);
+        else if (cmds.length > 1) lanes.push({ propertytype: 'branch', type: 'class', value: { commands: cmds } });
       }
-      value[k] = flat;
+      value[k] = lanes;
     } else if (Array.isArray(v)) {
       // Normalized commands carry _type; anything else is data kept as loaded.
       value[k] = v

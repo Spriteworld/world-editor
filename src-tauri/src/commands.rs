@@ -134,34 +134,53 @@ pub struct TilesetInfo {
     pub error: Option<String>,
 }
 
+/// `rel` (with `/` or `\\` separators) resolved against `base` by its text, as Node's `path.resolve`
+/// does on the web server: `..` drops the previous component and symlinks are not followed. The OS
+/// would instead resolve `..` after the symlink (worlds/kanto -> ../../worlds/world-kanto, so
+/// `kanto/maps/../../_base` is not worlds/_base), and on Windows not at all in a `\\?\` path.
+pub(crate) fn resolve_lexical(base: &Path, rel: &str) -> PathBuf {
+    use std::path::Component;
+    let rel = PathBuf::from(rel.replace('\\', "/"));
+    let mut out = if rel.is_absolute() { PathBuf::new() } else { base.to_path_buf() };
+    for c in rel.components() {
+        match c {
+            Component::ParentDir => { out.pop(); }
+            Component::CurDir => {}
+            other => out.push(other.as_os_str()),
+        }
+    }
+    out
+}
+
 /// The URL the client loads a tileset image from, as the web server gives it: `/tileset/...` under
 /// `_base/tileset`, `/worlds-assets/...` under the worlds dir (`assets.js` `assetUrl` maps both to files).
-/// Paths are canonicalized on both sides: `safe_path` returns canonical paths (`\\?\C:\...` on Windows,
-/// where `..` is not resolved), so the image path must be too before comparing prefixes.
+/// `abs_img` comes from `resolve_lexical` under `worlds_dir()`, so the prefixes are compared as they are,
+/// not canonicalized (that would follow the world symlinks out of `worlds/`).
 fn tileset_image_url(abs_img: &Path) -> Option<String> {
-    let img = abs_img.canonicalize().ok()?;
+    if !abs_img.is_file() {
+        return None;
+    }
     let to_url = |rel: &Path| {
         rel.components()
             .map(|c| c.as_os_str().to_string_lossy().to_string())
             .collect::<Vec<_>>()
             .join("/")
     };
-    if let Ok(tileset_root) = base_dir().join("tileset").canonicalize() {
-        if let Ok(rel) = img.strip_prefix(&tileset_root) {
-            return Some(format!("/tileset/{}", to_url(rel)));
-        }
+    if let Ok(rel) = abs_img.strip_prefix(base_dir().join("tileset")) {
+        return Some(format!("/tileset/{}", to_url(rel)));
     }
-    let worlds_root = worlds_dir().canonicalize().ok()?;
-    let rel = img.strip_prefix(&worlds_root).ok()?;
+    let rel = abs_img.strip_prefix(worlds_dir()).ok()?;
     Some(format!("/worlds-assets/{}", to_url(rel)))
 }
 
 #[tauri::command]
 pub fn get_tilesets(world: String, file: String) -> Result<Vec<TilesetInfo>, String> {
-    tilesets_for(&safe_path(&maps_dir(&world), &file)?)
+    safe_path(&maps_dir(&world), &file)?;
+    tilesets_for(&resolve_lexical(&maps_dir(&world), &file))
 }
 
-/// The tilesets a map file uses, with image URLs as the client loads them.
+/// The tilesets a map file uses, with image URLs as the client loads them. `map_path` must not be
+/// canonicalized (see `resolve_lexical`): pass the path under `worlds_dir()`, after `safe_path` checked it.
 pub(crate) fn tilesets_for(map_path: &Path) -> Result<Vec<TilesetInfo>, String> {
     let content = fs::read_to_string(&map_path).map_err(|e| e.to_string())?;
     let map_data: Value = serde_json::from_str(&content).map_err(|e| e.to_string())?;
@@ -178,7 +197,7 @@ pub(crate) fn tilesets_for(map_path: &Path) -> Result<Vec<TilesetInfo>, String> 
             None => continue,
         };
 
-        let abs_ts = map_dir.join(source);
+        let abs_ts = resolve_lexical(map_dir, source);
         if !abs_ts.exists() {
             result.push(TilesetInfo {
                 firstgid,
@@ -198,7 +217,7 @@ pub(crate) fn tilesets_for(map_path: &Path) -> Result<Vec<TilesetInfo>, String> 
         let ts_content = fs::read_to_string(&abs_ts).map_err(|e| e.to_string())?;
         let ts_data: Value = serde_json::from_str(&ts_content).map_err(|e| e.to_string())?;
         let image_name = ts_data["image"].as_str().unwrap_or("");
-        let abs_img = abs_ts.parent().unwrap().join(image_name);
+        let abs_img = resolve_lexical(abs_ts.parent().unwrap(), image_name);
         let image_url = tileset_image_url(&abs_img);
         let abs_img_str = abs_img.to_string_lossy().to_string();
 
@@ -607,6 +626,14 @@ mod tests {
                 assert!(url.starts_with("/tileset/") || url.starts_with("/worlds-assets/kanto/"), "{}: {}", map, url);
             }
         }
+    }
+
+    /// `..` is resolved by the text, not after following a symlink; `\\` separators are accepted.
+    #[test]
+    fn relative_paths_resolve_by_their_text() {
+        let base = Path::new("/w/kanto/master/maps");
+        assert_eq!(resolve_lexical(base, "../../../_base/tileset/a.json"), Path::new("/w/_base/tileset/a.json"));
+        assert_eq!(resolve_lexical(base, "./x\\..\\b.json"), Path::new("/w/kanto/master/maps/b.json"));
     }
 
     /// Game sprites come from _base/characters/{sprites,trainer}, as on the web server.

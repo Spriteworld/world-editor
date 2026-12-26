@@ -97,7 +97,7 @@ Commands can have branch fields (arrays containing nested command lists, e.g. `y
 
 Only commands (`isRawCmd`: `propertytype: 'cmd-*'` or a `cmd` key) inside arrays are normalized. Other array items (`start_battle.team` trainer-pokemon classes, Tiled placeholders) are kept verbatim, as are unknown fields (CommandCard shows them in an "other" JSON box). A class field holding a `script` array (`spawn_npc.trigger`) has that script normalized and edited as a list. Item fields may be a string or `{ item }`; CommandCard keeps whichever shape is stored.
 
-`utils/kantoScripts.test.js` round-trips every real Kanto script and checks every command type and field against `objecttypes.json`: keep it passing. Kanto's `maps/*.json` are derived from `kanto/master/maps/` masters by rebuild scripts, so fix Kanto script data in the masters (which the editor now edits directly).
+`utils/worldScripts.test.js` round-trips every script in every world's `maps/` and `master/maps/` (set `WORLDS_DIR` to check other world checkouts) and checks it renders as typed fields: command types and fields in `objecttypes.json`, values of the field's kind, branch entries that are real commands, and list fields whose schema names a data class (`start_battle.items`: `inventory-entry`, edited by `FieldClassList`). Keep it passing. Kanto's `maps/*.json` are derived from `kanto/master/maps/` masters by rebuild scripts, so fix Kanto script data in the masters (which the editor now edits directly).
 
 ### Key components
 
@@ -106,8 +106,8 @@ Only commands (`isRawCmd`: `propertytype: 'cmd-*'` or a `cmd` key) inside arrays
 - **CommandPicker.vue** — categorized command palette (categories defined in `utils/commandMeta.js`)
 - **PropertyEditor.vue** — edits Tiled object properties using objSchemas
 - **MapSettingsEditor.vue** — edits map-settings class properties including encounter tables
-- **MapPreview.vue** — renders the Tiled map with tileset images and object overlays; its Variant picker (for one map: the zone, or in a whole master the selected entry's location, `locationOf`) draws that map as one warp-variant sees it (`utils/mapVariants.js` mirrors the game's variant `only_if` and `if_variant`/`spawn_npc`)
-- **components/fields/** — typed field editors (FieldString, FieldInt, FieldBool, FieldEnum, FieldList, FieldSearchSelect, FieldParallelBranches)
+- **MapPreview.vue** — renders the Tiled map with tileset images and object overlays; its Variant picker (for one map: the zone, or in a whole master the selected entry's location, `locationOf`) draws that map as one warp-variant sees it (`utils/mapVariants.js` mirrors the game's variant `only_if` and `if_variant`/`spawn_npc`, and follows `if_flag` with the world's new-game flags from `api.getFlags`)
+- **components/fields/** — typed field editors (FieldString, FieldInt, FieldBool, FieldEnum, FieldList, FieldSearchSelect, FieldParallelBranches, FieldClassList)
 - **World-level editors** — FlagsEditor, ItemsEditor, PokedexEditor, GameDefEditor
 
 ### Styling

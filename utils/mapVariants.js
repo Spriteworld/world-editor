@@ -2,8 +2,8 @@
  * Map variants, for MapPreview's variant view.
  *
  * A map used by several entrances (a Pokémon Center, Prof. Oak's lab) is entered with a variant: the
- * warp tile's `warp-variant`, or `warp_player`'s `variant`. The game keeps it as `scene.config.variant`,
- * and the map changes with it in two ways:
+ * warp tile's `warp-variant`, or `warp_player`'s `variant`; `warp_to_variant` switches the map the player
+ * is on. The game keeps it as `scene.config.variant`, and the map changes with it in two ways:
  *
  *  - an object whose `only_if` has `type: 'variant'` is placed only in the variants it lists
  *    (`checkOnlyIf` in character/src/utilities/tiles.js);
@@ -11,7 +11,8 @@
  *    that variant (`if_variant` in character/src/scriptrunner/commands/variables.js).
  *
  * The functions here mirror those rules, so the editor can draw the map as each variant sees it.
- * Everything else that depends on the save (flags, map variables) is left as drawn.
+ * Given the world's flags (their new-game values, from flags.js), the script's `if_flag` branches are
+ * followed too; everything else that depends on the save (map variables, a yes/no) is left as drawn.
  */
 import { normalizeScript } from './parseScript.js';
 
@@ -156,19 +157,68 @@ function zoneRect(mapJson, zone) {
 }
 
 /**
+ * Flag values from the flags API's categories (`api.getFlags`): each flag's new-game value. A
+ * commented-out (disabled) flag isn't set in the game, so it is undefined here.
+ * @param {{ flags: { key: string, value: *, disabled?: boolean }[] }[]} categories
+ * @returns {Object<string, *>}
+ */
+export function flagValues(categories) {
+  const out = {};
+  for (const cat of categories ?? []) {
+    for (const f of cat?.flags ?? []) if (f?.key) out[f.key] = f.disabled ? undefined : f.value;
+  }
+  return out;
+}
+
+const NUMERIC_OPS = new Set(['lt', 'lte', 'gte', 'gt']);
+
+/** As character's scriptrunner/compare.js: unset counts as 0, booleans as 0/1. */
+function toNumber(v) {
+  if (v == null || v === '') return 0;
+  if (v === true || v === 'true') return 1;
+  if (v === false || v === 'false') return 0;
+  return Number(v);
+}
+
+/**
+ * Does `if_flag` command `cmd` (normalized) pass with the flag at `flagVal`? The rules of `if_flag` in
+ * character/src/scriptrunner/commands/flags.js: comparison eq (default) / neq / in / nin / lt / lte /
+ * gte / gt, with 'true'/'false' read as booleans and loose equality.
+ */
+export function ifFlagPasses(cmd, flagVal) {
+  const comparison = cmd.comparison ?? 'eq';
+  const targets = Array.isArray(cmd.value) ? cmd.value : (cmd.value != null ? [cmd.value] : []);
+  const coerce = v => { if (v === 'true') return true; if (v === 'false') return false; return v; };
+  /* eslint-disable eqeqeq */
+  if (NUMERIC_OPS.has(comparison)) {
+    const x = toNumber(flagVal);
+    const y = toNumber(coerce(targets[0]));
+    if (Number.isNaN(x) || Number.isNaN(y)) return false;
+    return { lt: x < y, lte: x <= y, gte: x >= y, gt: x > y }[comparison];
+  }
+  if (comparison === 'in') return targets.some(t => flagVal == coerce(t));
+  if (comparison === 'nin') return targets.every(t => flagVal != coerce(t));
+  const target = coerce(targets[0] ?? true);
+  return comparison === 'neq' ? flagVal != target : flagVal == target;
+  /* eslint-enable eqeqeq */
+}
+
+/**
  * Run a map-settings script for `variant` the way ScriptRunner does `if_variant`, and return what it
  * places: a matching `if_variant` runs its `then` and drops the `if_variant`s right after it; one
- * that doesn't match runs its `else`. `spawn_npc` adds a character (a later spawn of the same name
- * replaces it) and `remove_npc` removes one, so a cutscene's walk-on character isn't left standing.
- * The result is what the script leaves on the map. Branches on anything else (flags, map variables, a
- * yes/no) depend on the save and are not followed.
+ * that doesn't match runs its `else`. An `if_flag` on a flag in `flags` runs the branch it picks.
+ * `spawn_npc` adds a character (a later spawn of the same name replaces it) and `remove_npc` removes
+ * one, so a cutscene's walk-on character isn't left standing. The result is what the script leaves on
+ * the map. Branches on anything else (a flag not in `flags`, map variables, a yes/no) depend on the
+ * save and are not followed.
  *
  * @param {object[]} script normalized commands
  * @param {string|null} variant
+ * @param {Object<string, *>|null} [flags] flag values (the world's new-game flags)
  * @returns {{ spawns: object[], removed: Set<string> }} spawns are normalized `spawn_npc` commands;
  *   removed are names of the map's own objects it removes
  */
-export function runVariantScript(script, variant) {
+export function runVariantScript(script, variant, flags = null) {
   const spawns = new Map();
   const removed = new Set();
   const walk = (cmds) => {
@@ -182,6 +232,8 @@ export function runVariantScript(script, variant) {
         } else {
           walk(cmd.else);
         }
+      } else if (cmd._type === 'cmd-if_flag') {
+        if (flags && cmd.key && Object.hasOwn(flags, cmd.key)) walk(ifFlagPasses(cmd, flags[cmd.key]) ? cmd.then : cmd.else);
       } else if (cmd._type === 'cmd-spawn_npc') {
         const key = cmd.name || `#${spawns.size}`;
         spawns.delete(key);
@@ -233,19 +285,20 @@ export function spawnPosition(cmd, mapJson, rect) {
  * @param {object} mapJson
  * @param {string|null} variant
  * @param {string} [zone] a location name; otherwise every zone's script runs
+ * @param {{flags?: Object<string, *>|null}} [opts] flags: flag values for the scripts' `if_flag`s
  * @returns {{
  *   hidden: Set<object>,  objects left out: `only_if` excludes the variant, or a script removes them
  *   spawns: { name, texture, x, y, facing, source, cmd }[],  characters spawned, with the script's source
  *   missing: { name, anchor, source }[],  spawns whose anchor isn't in the zone
  * }}
  */
-export function variantView(mapJson, variant, zone = '') {
+export function variantView(mapJson, variant, zone = '', { flags = null } = {}) {
   const hidden = new Set();
   const spawns = [];
   const missing = [];
   const removedIn = [];
   for (const source of variantSources(mapJson, zone)) {
-    const run = runVariantScript(source.script, variant);
+    const run = runVariantScript(source.script, variant, flags);
     if (run.removed.size) removedIn.push({ rect: source.rect, names: run.removed });
     for (const cmd of run.spawns) {
       const pos = spawnPosition(cmd, mapJson, source.rect);

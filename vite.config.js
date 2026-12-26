@@ -35,4 +35,10 @@ export default defineConfig({
     minify: true,
   },
   clearScreen: false,
+  test: {
+    // worlds/ links to the world repos: their own tests (worlds/<id>/*.test.js) are run by character's Jest, with
+    // its aliases (character docs/world-repos.md), not here.
+    // (vitest runs through npx, not installed here: its default excludes are spelled out.)
+    exclude: ['**/node_modules/**', '**/dist/**', 'worlds/**'],
+  },
 });

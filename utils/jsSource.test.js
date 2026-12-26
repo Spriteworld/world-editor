@@ -2,7 +2,7 @@ import { readFileSync, existsSync } from 'fs';
 import { resolve } from 'path';
 import {
   parseGameDefSource, patchGameDefSource, serializeGameDefSource, formatJsValue, readObject, readArray,
-  findDefaultExportObject, skipBalanced,
+  findDefaultExportObject, skipBalanced, importedNames,
 } from './jsSource.js';
 
 const SRC = `import { GAMES } from '@spriteworld/data';
@@ -47,6 +47,40 @@ describe('parseGameDefSource', () => {
 
   test('no default object → null', () => {
     expect(parseGameDefSource('export const x = 1;')).toBeNull();
+  });
+
+  test('an imported binding is a { $ref } and is written back as its name', () => {
+    const src = `import { GAMES } from '@spriteworld/data';
+import pokedex from './pokedex.js';
+
+export default {
+  game: GAMES.POKEMON_FIRE_RED,
+  dex:  pokedex,
+  id:   'kanto',
+};
+`;
+    const def = parseGameDefSource(src);
+    expect(def).toEqual({ game: 'GAMES.POKEMON_FIRE_RED', dex: { $ref: 'pokedex' }, id: 'kanto' });
+    expect(patchGameDefSource(src, JSON.parse(JSON.stringify(def)))).toBe(src);
+    const out = patchGameDefSource(src, { ...def, id: 'kanto2' });
+    expect(out).toContain('  dex:  pokedex,');
+    expect(parseGameDefSource(out).id).toBe('kanto2');
+    expect(formatJsValue({ dex: { $ref: 'pokedex' } })).toBe('{ dex: pokedex }');
+  });
+
+  test('a name the file does not import is still an error', () => {
+    expect(() => parseGameDefSource('export default { dex: pokedex };')).toThrow(ReferenceError);
+  });
+});
+
+describe('importedNames', () => {
+  test('default, named (with as) and namespace imports', () => {
+    expect(importedNames(`import { GAMES, ITEM_IDS as IDS } from '@spriteworld/data';
+import pokedex from './pokedex.js';
+import dflt, { a } from './x.js';
+import * as ns from './y.js';
+import './side-effect.js';
+`)).toEqual(['GAMES', 'IDS', 'pokedex', 'a', 'dflt', 'ns']);
   });
 });
 

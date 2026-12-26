@@ -1,3 +1,5 @@
+import { readFileSync, existsSync } from 'fs';
+import { resolve } from 'path';
 import {
   CATEGORIES,
   DESCRIPTIONS,
@@ -116,5 +118,48 @@ describe('REQUIRED_FIELDS', () => {
         expect(typeof f).toBe('string');
       }
     }
+  });
+});
+
+describe('the real command schema (objecttypes.json)', () => {
+  const TYPES = resolve(__dirname, '../worlds/_base/tileset/objecttypes.json');
+  const cmdClasses = existsSync(TYPES)
+    ? JSON.parse(readFileSync(TYPES, 'utf8')).filter(t => t.type === 'class' && t.name.startsWith('cmd-')).map(t => t.name)
+    : [];
+
+  it.skipIf(!cmdClasses.length)('puts every command in a picker category, with a description', () => {
+    const categorized = new Set(CATEGORIES.flatMap(c => c.types));
+    expect(cmdClasses.filter(t => !categorized.has(t))).toEqual([]);
+    expect(cmdClasses.filter(t => !DESCRIPTIONS[t])).toEqual([]);
+  });
+});
+
+describe('warp_to_variant', () => {
+  it('is in the Warp / Teleport group, next to warp_player', () => {
+    const warp = CATEGORIES.find(c => c.label === 'Warp / Teleport');
+    expect(warp.types.indexOf('cmd-warp_to_variant')).toBe(warp.types.indexOf('cmd-warp_player') + 1);
+  });
+
+  it('can be found by searching for "variant"', () => {
+    const found = groupedCommands(['cmd-warp_to_variant', 'cmd-text'], 'variant').flatMap(g => g.types);
+    expect(found).toEqual(['cmd-warp_to_variant']);
+  });
+
+  it('does not mark variant as required: blank means the base map', () => {
+    expect(REQUIRED_FIELDS['cmd-warp_to_variant']).toBeUndefined();
+    expect(DESCRIPTIONS['cmd-warp_to_variant']).toMatch(/blank = base map/);
+  });
+});
+
+describe('quest commands', () => {
+  it('have their own picker group, and need the quest named', () => {
+    const quests = CATEGORIES.find(c => c.label === 'Quests');
+    expect(quests.types).toContain('cmd-quest_start');
+    expect(quests.types).toContain('cmd-if_quest');
+    expect(REQUIRED_FIELDS['cmd-quest_start']).toEqual(['quest']);
+  });
+
+  it('does not require a filter on if_party_has: blank means any Pokémon', () => {
+    expect(REQUIRED_FIELDS['cmd-if_party_has']).toBeUndefined();
   });
 });

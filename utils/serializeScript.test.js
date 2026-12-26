@@ -1,4 +1,5 @@
 import { serializeCmd, serializeScript } from './serializeScript.js';
+import { normalizeScript } from './parseScript.js';
 
 describe('serializeCmd', () => {
   it('converts internal format to Tiled class format', () => {
@@ -35,7 +36,7 @@ describe('serializeCmd', () => {
     expect(result.value.else[0].value.text).toBe('No');
   });
 
-  it('serializes parallel branches by flattening array-of-arrays', () => {
+  it('serializes one-command lanes as commands and longer lanes as branch wrappers', () => {
     const cmd = {
       _id: 'test-4',
       _type: 'cmd-parallel',
@@ -48,12 +49,12 @@ describe('serializeCmd', () => {
       ],
     };
     const result = serializeCmd(cmd);
-    // Flattened: 3 commands total in the branches list
-    expect(result.value.branches).toHaveLength(3);
+    expect(result.value.branches).toHaveLength(2);
     expect(result.value.branches[0].propertytype).toBe('cmd-text');
     expect(result.value.branches[0].value.text).toBe('Lane A cmd 1');
-    expect(result.value.branches[1].value.text).toBe('Lane B cmd 1');
-    expect(result.value.branches[2].value.text).toBe('Lane B cmd 2');
+    // Lane B stays one lane, its commands in order.
+    expect(result.value.branches[1].propertytype).toBe('branch');
+    expect(result.value.branches[1].value.commands.map(c => c.value.text)).toEqual(['Lane B cmd 1', 'Lane B cmd 2']);
   });
 
   it('handles parallel with empty branches', () => {
@@ -124,5 +125,15 @@ describe('serializeScript', () => {
 
   it('returns empty array for empty array', () => {
     expect(serializeScript([])).toEqual([]);
+  });
+});
+
+describe('warp_to_variant', () => {
+  // The game warns about a warp_to_variant without a variant key, so a blank one must be kept.
+  it.each(['oak_gives_mon', ''])('round-trips variant %j', variant => {
+    const raw = [{ propertytype: 'cmd-warp_to_variant', type: 'class', value: { variant } }];
+    const cmds = normalizeScript(raw);
+    expect(cmds[0]).toMatchObject({ _type: 'cmd-warp_to_variant', variant });
+    expect(serializeScript(cmds)).toEqual(raw);
   });
 });

@@ -4,7 +4,7 @@ import * as api from '../api.js';
 import { assetUrl } from '../assets.js';
 import { simulateScript, cmdSummary, isVisualCmd } from '../utils/scriptSimulator.js';
 import { displayName } from '../utils/commandMeta.js';
-import { ALL_VARIANTS, locationOf, mapVariants, variantView } from '../utils/mapVariants.js';
+import { ALL_VARIANTS, flagValues, locationOf, mapVariants, variantView } from '../utils/mapVariants.js';
 
 const props = defineProps({
   mapJson: { type: Object, default: null },
@@ -136,9 +136,19 @@ const variantZone = computed(() => {
 const variantOptions = computed(() => (
   props.mapJson && variantZone.value !== null ? mapVariants(props.mapJson, variantZone.value) : []
 ));
+/** The world's flags at their new-game values (flags.js), for the variant scripts' if_flag branches. */
+const worldFlags = ref(null);
+watch(() => props.world, async (world) => {
+  worldFlags.value = null;
+  if (!world) return;
+  try {
+    const data = await api.getFlags(world);
+    if (props.world === world) worldFlags.value = flagValues(data?.categories);
+  } catch { /* no flags: if_flag branches are not followed */ }
+}, { immediate: true });
 const variantState = computed(() => (
   props.mapJson && variantOptions.value.length && variant.value !== ALL_VARIANTS
-    ? variantView(props.mapJson, variant.value, variantZone.value) : null
+    ? variantView(props.mapJson, variant.value, variantZone.value, { flags: worldFlags.value }) : null
 ));
 /** The objects drawn and clickable: all of them, or those placed in the chosen variant. */
 const shownObjects = computed(() => {
@@ -859,7 +869,7 @@ watch([() => props.mapJson, () => props.world, () => props.mapFile, () => props.
       @mousedown.stop
       @wheel.stop
     >
-      <span title="The warp-variant the map is entered with: its only_if objects and map-settings spawns">Variant</span>
+      <span title="The warp-variant the map is entered with: its only_if objects and map-settings spawns (if_flag branches follow the world's new-game flags)">Variant</span>
       <span v-if="!zone && variantZone" class="text-gray-200" title="The map the variant applies to: the one holding the selected entry">{{ variantZone }}</span>
       <select
         v-model="variant"

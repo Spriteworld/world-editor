@@ -1,9 +1,12 @@
 import { readFileSync, existsSync } from 'fs';
 import { resolve } from 'path';
-import { objectInVariant, mapVariants, runVariantScript, variantView, spawnPosition, locationOf } from './mapVariants.js';
+import {
+  objectInVariant, mapVariants, runVariantScript, variantView, spawnPosition, locationOf, ifFlagPasses, flagValues,
+} from './mapVariants.js';
 import { normalizeScript } from './parseScript.js';
 
 const KANTO_INSIDE = resolve(__dirname, '../worlds/kanto/master/maps/kanto_inside.json');
+const KANTO_FLAGS = resolve(__dirname, '../worlds/kanto/flags.js');
 
 const cls = (type, value) => ({ propertytype: `cmd-${type}`, type: 'class', value });
 const spawn = (name, anchor, extra = {}) => cls('spawn_npc', { name, anchor, texture: name.toLowerCase(), ...extra });
@@ -80,6 +83,38 @@ describe('runVariantScript', () => {
   });
 });
 
+describe('if_flag in variant scripts', () => {
+  const script = normalizeScript([
+    ifVariant('gives', [
+      cls('if_flag', { key: 'has_pokemon', value: 'true', then: [spawn('Oak', 'desk')], else: [spawn('Oak', 'door')] }),
+      cls('if_flag', { key: 'unknown_flag', value: 'true', then: [spawn('Never', 'x')], else: [spawn('Never', 'y')] }),
+    ]),
+  ]);
+  const oak = flags => runVariantScript(script, 'gives', flags).spawns.map(s => `${s.name}@${s.anchor}`);
+
+  it('follows the branch the flag picks', () => {
+    expect(oak({ has_pokemon: false })).toEqual(['Oak@door']);
+    expect(oak({ has_pokemon: true })).toEqual(['Oak@desk']);
+  });
+  it('without flags, or for a flag it does not know, follows neither branch', () => {
+    expect(oak(null)).toEqual([]);
+    expect(oak({})).toEqual([]);
+  });
+  it('compares like the game\'s if_flag', () => {
+    expect(ifFlagPasses({ key: 'f' }, true)).toBe(true); // no value: is it true
+    expect(ifFlagPasses({ key: 'f', value: 'false' }, false)).toBe(true);
+    expect(ifFlagPasses({ key: 'f', value: 'true', comparison: 'neq' }, undefined)).toBe(true);
+    expect(ifFlagPasses({ key: 'f', value: ['a', 'b'], comparison: 'in' }, 'b')).toBe(true);
+    expect(ifFlagPasses({ key: 'f', value: ['a', 'b'], comparison: 'nin' }, 'b')).toBe(false);
+    expect(ifFlagPasses({ key: 'f', value: '3', comparison: 'gte' }, 3)).toBe(true);
+    expect(ifFlagPasses({ key: 'f', value: 'x', comparison: 'lt' }, 1)).toBe(false); // not a number
+  });
+  it('reads the flags API\'s categories; a disabled flag is unset', () => {
+    expect(flagValues([{ flags: [{ key: 'a', value: true }, { key: 'b', value: false, disabled: true }] }]))
+      .toEqual({ a: true, b: undefined });
+  });
+});
+
 describe('mapVariants / variantView', () => {
   const map = testMap(
     [ifVariant('gives', [spawn('Oak', 'oakAnchor', { facing: 'down' })]), ifVariant('other', [cls('remove_npc', { name: 'aide' })])],
@@ -128,23 +163,35 @@ describe('mapVariants / variantView', () => {
   });
 });
 
-describe.skipIf(!existsSync(KANTO_INSIDE))('the real Kanto lab', () => {
+describe.skipIf(!existsSync(KANTO_INSIDE) || !existsSync(KANTO_FLAGS))('the real Kanto lab', () => {
   const master = JSON.parse(readFileSync(KANTO_INSIDE, 'utf8'));
-  const people = v => variantView(master, v, 'ProfLab').spawns.map(s => s.name).sort();
+  let flags;
+  beforeAll(async () => { flags = (await import(KANTO_FLAGS)).default; });
+  const view = (v, f = flags) => variantView(master, v, 'ProfLab', { flags: f });
+  const people = v => view(v).spawns.map(s => s.name).sort();
+  const oakAt = (v, f) => { const oak = view(v, f).spawns.find(s => s.name === 'Oak'); return oak && [oak.x, oak.y]; };
 
   it('has the lab variants', () => {
-    expect(mapVariants(master, 'ProfLab')).toEqual(['null', 'oak_gives_mon', 'oak_gives_dex', 'oak_checks_dex']);
+    expect(mapVariants(master, 'ProfLab')).toEqual(['null', 'oak_gives_mon', 'oak_after_starter', 'oak_gives_dex', 'oak_checks_dex']);
   });
-  it('spawns each variant\'s characters inside the lab', () => {
+  it('spawns each variant\'s characters inside the lab (new-game flags)', () => {
     expect(people('null')).toEqual(['Gary', 'pokeball1', 'pokeball2', 'pokeball3']);
     expect(people('oak_gives_mon')).toEqual(['Gary', 'Oak', 'pokeball1', 'pokeball2', 'pokeball3']);
+    // With no rival_has_* flag set, no ball is left on the table.
+    expect(people('oak_after_starter')).toEqual(['Oak']);
     // The dex cutscene walks Gary in and out again: only Oak is left.
     expect(people('oak_gives_dex')).toEqual(['Oak']);
     expect(people('oak_checks_dex')).toEqual(['Oak']);
-    const lab = variantView(master, 'oak_gives_mon', 'ProfLab');
-    expect(lab.missing).toEqual([]);
-    const oak = lab.spawns.find(s => s.name === 'Oak');
-    expect([oak.x, oak.y]).toEqual([224, 832]);
+    for (const v of mapVariants(master, 'ProfLab')) expect(view(v).missing, v).toEqual([]);
+  });
+  it('places Oak by has_pokemon when he brings the player in', () => {
+    expect(oakAt('oak_gives_mon')).toEqual([224, 1088]); // new game: he walks in behind the player (oakEntryAnchor)
+    expect(oakAt('oak_gives_mon', { ...flags, has_pokemon: true })).toEqual([224, 832]); // at his desk (oakAnchor)
+    expect(oakAt('oak_gives_mon', null)).toBeUndefined(); // no flags: the if_flag isn't followed
+  });
+  it('leaves the ball the rival did not take', () => {
+    expect(view('oak_after_starter', { ...flags, rival_has_charmander: true }).spawns.map(s => s.name).sort())
+      .toEqual(['Oak', 'pokeball2']);
   });
   it('lists the Pokémon Center towns', () => {
     expect(mapVariants(master, 'PokemonCenter')).toContain('viridian');

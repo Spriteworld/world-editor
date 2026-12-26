@@ -2,7 +2,7 @@
 //! from, and the run of `worlds/_mapbuild/update_maps.py` that generates them after a save. The web server's
 //! equivalents are in `server/worldsApi.js`; see `docs/master-maps.md`.
 
-use crate::commands::{safe_path, tilesets_for, TilesetInfo};
+use crate::commands::{resolve_lexical, safe_path, tilesets_for, TilesetInfo};
 use crate::worlds_dir;
 use serde::Serialize;
 use serde_json::Value;
@@ -160,7 +160,8 @@ pub fn write_master(world: String, file: String, text: String, stamp: String) ->
 #[tauri::command]
 pub fn get_master_tilesets(world: String, file: String) -> Result<Vec<TilesetInfo>, String> {
     check_file_name(&file)?;
-    tilesets_for(&safe_path(&masters_dir(&world), &file)?)
+    safe_path(&masters_dir(&world), &file)?;
+    tilesets_for(&resolve_lexical(&masters_dir(&world), &file))
 }
 
 // ── Rebuild hook ────────────────────────────────────────────────────────────
